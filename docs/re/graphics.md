@@ -10,9 +10,9 @@ images), plus all 11 movies at one frame per 6 seconds and all 32 maps. Every el
 | G3 | System menu | same sheet | label about 64x16, 全体マップ 64x16 | ターン終了 ユニット一覧 セーブ ロード ワープ 集合 全体マップ 環境設定 | End Turn, Unit List, Save, Load, Warp, Gather, Full Map, Settings | redraw | done: `gfx.menu_sheet()` |
 | G4 | Attack range marks | same sheet | 16x16 each | 直 間 (直接 / 間接) with a slash | melee / ranged; the item text spells it out | redraw | done: `gfx.menu_sheet()`, a sword and a bow (D18) |
 | G5 | Staff roll, 16 pages | `MAP/MAP8.IMG` + `.CEL` glyph cells placed by script 186 (op 33) | 8bpp 16x16 cells on a 32x32 map | all names and roles (`tools/credits_pages.py work/credits`) | translate (D3) | new glyph cells + new op 33 list | done: `gfx.staff_roll()`, text in `gfx/staff.txt` |
-| G6 | Opening movie narration | `STR/SINE01.STR` | in the video, vertical | narration beginning 凶星 天に出で | subtitles, or cover and redraw the frames | video | text done: `SINE01_01`-`05` in `script/movies.json`; drawn at run time (D12), phase 7 |
-| G7 | Opening movie title card | `STR/SINE01.STR` | in the video | the G1 logo | same art as G1 | video | art done (G1); phase 7 draws it over the card, 36.5-40.5 s |
-| G8 | Spoken movies SINE02-SINE11, about 17 min | `STR/*.STR` | voice only, nothing drawn | - | English subtitles (skill default) | video | text done: `script/movies.json`; drawn at run time (D12), phase 7 |
+| G6 | Opening movie narration | `STR/SINE01.STR` | in the video, vertical | narration beginning 凶星 天に出で | subtitles, or cover and redraw the frames | video | done: subtitles `SINE01_01`-`05` below, drawn at run time (D12); the vertical Japanese stays (D19) |
+| G7 | Opening movie title card | `STR/SINE01.STR` | in the video | the G1 logo | same art as G1 | video | done: `subtitles.card()`, drawn over the card at run time |
+| G8 | Spoken movies SINE02-SINE11, about 17 min | `STR/*.STR` | voice only, nothing drawn | - | English subtitles (skill default) | video | done: `script/movies.json`, drawn at run time (D12) |
 
 Icons on the G2 sheet (arrows, hand, heart, sword, frame) hold no text. 攻／回 attacks, or heals when a healer
 picks it; ためる spends the turn to charge the next, special attack (debug.md, Menus).

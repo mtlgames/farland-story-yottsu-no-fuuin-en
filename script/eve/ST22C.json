@@ -53,7 +53,7 @@
   "speaker": "ルシーダ",
   "box": "event_lower",
   "jp": "「途中で起きちゃったから、[k40]今年は雪が降るの遅れるかもね」",
-  "en": "She did wake up halfway, so [k40]the snow may come late this year."
+  "en": "She did wake up partway through, so [k40]the snow may come late this year."
  },
  {
   "id": "ST22C_09",
@@ -88,7 +88,7 @@
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「それだけのために、[k90]これだけの城を？[k60]他には何もないのかな？」",
-  "en": "All this castle, [k90]just for that? [k60]Isn't there anything else to it?"
+  "en": "A castle this size, [k90]just for that? [k60]Isn't there anything else to it?"
  },
  {
   "id": "ST22C_14",

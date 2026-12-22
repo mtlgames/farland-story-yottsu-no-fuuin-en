@@ -33,5 +33,7 @@ holds the single word `None.`; what is good goes in the assessment (a script rea
   speaks, `SINE..` are cutscene subtitles; the English shows both.
 - In some scenes the same line stands once per hero who may say it (ST11C, ST04): those are alternatives, not a conversation. Events that end
   in a lost battle (one hero down, "You're weak!") are alternatives to the scene of the won one.
+- This is the third read. Settled, not to be raised again: "Arc's move" on the turn banner (`8002070c`), and a wording that is
+  sound but could also be put another way. Report a Minor only for a slip: wrong sense, wrong speaker's voice, a contradiction, bad English.
 - The chapter "Spoken only" is the shopkeepers' greetings, each file (`STxxSyy`) by itself; "Menus and tables" is
   menus, items, classes, attacks and stage titles: judge terms and tone, not a plot.

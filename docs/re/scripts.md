@@ -9,9 +9,10 @@ After an event's `FFFF` can come subroutines, called with `07 pc` and left with 
 ## Opcodes that matter here
 | Op | Meaning | State |
 |---|---|---|
-| 01 v,x / 04 v,.. / 05 / 06 n / 0C / 0D | set variable / if / switch / loop / begin / end | verified |
+| 01 v,x / 04 v,.. / 05 / 0C / 0D | set variable / if / switch / begin / end | verified |
+| 06 n | do the next op, or the next 0C..0D block, n times | verified: with it the stops of the scripts equal the stops of the EVE files in 171 of 184; the other 13 branch |
 | 04's test | `04 v op n`: op 10 v <= n, 11 v >= n, 12 not equal, 13 v > n, 14 v < n, 15 equal (`80031F04`) | verified from the code |
-| 2A | next line, reading on without the box closing (guess); used instead of 25 inside a speech | guess |
+| 2A | like 25, but the line is skipped, not played (branches: a line for another hero) | verified from the code (player state 6) |
 | 2F v | v = the unit that set the event off, 0-based | verified in the emulator |
 | 07 pc, 08 | call, return | verified |
 | 0A n | wait n frames | verified |
@@ -25,7 +26,7 @@ After an event's `FFFF` can come subroutines, called with `07 pc` and left with 
 | 36 n | music (guess) | guess |
 | 1B unit,pose / 20 unit,x,y / 22 unit,x,y | show a unit's sprite / walk it / place it | verified from the handlers |
 | 1E | stop the music; the stage loader waits for it | verified |
-| 2B | wait until the line is read | verified in the emulator |
+| 2B | wait until the voice is over, or circle; the English engine adds time to read (engine.md) | verified in the emulator |
 | 46, 47 | hide the map (black behind the dialogue), show it | verified in the emulator (event 53) |
 | 38 | the stage is won | verified in the emulator |
 | 0F, 1D, 37, 3D, 3E, 4D, 4F, 50, 55, 69 | fades, palette... | unnamed |
@@ -48,6 +49,5 @@ ending in `FFFF`; conditions are tested at `8002BD58`.
 ## Reaching a scene
 Any event, stage, menu, shop or battle by name: [debug.md](debug.md).
 
-A line in a script is `06 2, 25, 2B`: stop skipping, start the next EVE line, wait until it is read. The first 25 after
-`24 n` only gets the file ready. Start and circle skip forward to the next `06`. (verified: the `eve` scene builds its
-script this way)
+A line in a script is `06 2, 25, 2B`: play the EVE file's next two stops (portrait and text; voice), wait for the voice. The
+first 25 after `24 n` only gets the file ready. (verified: the `eve` scene builds its script this way)

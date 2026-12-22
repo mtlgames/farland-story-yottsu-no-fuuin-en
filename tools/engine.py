@@ -2,12 +2,13 @@
 
     python -X utf8 tools/engine.py        # assemble, place what script/ has, print how full the string pools are
 
-The EXE is made longer, up to POOL_END: the console loads the free RAM behind the game's variables with it (files.md,
+The EXE is made longer, up to EXE_END: the console loads the free RAM behind the game's variables with it (files.md,
 Free space). There stand the engine with its fonts, then the strings:
 
     DIRECT_LO  strings with codes that only the game's printer knows ([c], [k30], ...). Copied as they are.
     TOK_LO     all others. Where the game copies one of these into a buffer, the engine writes a 3-byte token instead,
                so no buffer cuts a long name (engine.md).
+    MOVIE_LO   the movies' subtitles (tools/subtitles.py)
 
 A string's old place is filled with zeros: a reference that was missed shows as nothing at all, not as Japanese.
 """
@@ -20,10 +21,12 @@ from pathlib import Path
 sys.path.append(str(Path(__file__).resolve().parent))
 import english  # noqa: E402
 import font  # noqa: E402
+import subtitles  # noqa: E402
 from exeasm import DATA, DELTA  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
-ENGINE, DIRECT_LO, TOK_LO, POOL_END = 0x800E0420, 0x800E2000, 0x800E2C00, 0x800E7000
+ENGINE, DIRECT_LO, TOK_LO, POOL_END = 0x800E0420, 0x800E2600, 0x800E2C00, 0x800E7000
+MOVIE_LO, EXE_END = 0x800EE900, 0x800F1000      # the movies' subtitles, behind the battle overlays; there the heap begins
 EVENT_LINE = 768                        # bytes of a dialogue line, with its NUL
 IN_TOKEN = re.compile(r"[fp]\d|l\d+,\d+|@\d+|_|sp")        # codes draw_string knows
 JAPANESE = re.compile(r"[\u3041-\u30ff\u4e00-\u9fff\uff66-\uff9f\uff01-\uff5e]")
@@ -50,12 +53,12 @@ def assemble():
     """The longer EXE with the engine in it, and its labels."""
     folder = ROOT / "work/build/engine"
     folder.mkdir(parents=True, exist_ok=True)
-    exe = bytearray(DATA) + bytes(POOL_END - DELTA - len(DATA))
-    struct.pack_into("<I", exe, 0x1C, POOL_END - 0x80010000)
+    exe = bytearray(DATA) + bytes(EXE_END - DELTA - len(DATA))
+    struct.pack_into("<I", exe, 0x1C, EXE_END - 0x80010000)
     (folder / "exe.bin").write_bytes(exe)
     (folder / "fonts.bin").write_bytes(font.table("big") + font.table("small"))
     values = {"ENGINE": ENGINE, "ENGINE_END": DIRECT_LO, "TOK_LO": TOK_LO, "TOK_HI": POOL_END, "EVENT_BYTES": EVENT_LINE,
-              "SPACE_BIG": font.SPACE["big"], "SPACE_SMALL": font.SPACE["small"]}
+              "SPACE_BIG": font.SPACE["big"], "SPACE_SMALL": font.SPACE["small"], **subtitles.symbols()}
     args = [x for k, v in values.items() for x in ("-equ", k, f"0x{v:X}")]
     args += ["-strequ", "EXE_FILE", "exe.bin", "-strequ", "FONT_FILE", "fonts.bin"]
     r = subprocess.run([ROOT / "tools/armips/armips.exe", ROOT / "asm/engine.asm", "-root", folder, "-sym", "engine.sym",
@@ -207,7 +210,9 @@ def place(exe_rows, battle_rows, overlays, field="en"):
                 continue
             for ref in refs[o]:
                 set_ref(data, base, ref, direct.put(new))
-    return bytes(exe), {n: bytes(d) for n, d in out.items()}, (direct, token)
+    movie = Pool(exe, MOVIE_LO, EXE_END, "subtitle")
+    subtitles.install(exe, DELTA, labels, (movie, token))
+    return bytes(exe), {n: bytes(d) for n, d in out.items()}, (direct, token, movie)
 
 
 def main():

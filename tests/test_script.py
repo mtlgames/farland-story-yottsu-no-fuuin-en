@@ -75,10 +75,11 @@ class ScriptTest(unittest.TestCase):
 
     def test_a_longer_line_goes_in(self):
         from formats import eve_parse
-        rows = self.s.load()["eve/ST01A.json"]
+        script = self.s.load()
+        rows = script["eve/ST01A.json"]
         rows[0]["en"], rows[-1]["en"] = "A line " * 30, "x"
         path = "EVE/ST01A.EVE"
-        new = eve_parse(self.s.game_files({"eve/ST01A.json": rows})[path])
+        new = eve_parse(self.s.game_files(script)[path])
         old = eve_parse(self.s.original(path))
         texts = [d for kind, _, d, _ in new if kind == 3]
         lines = texts[0][:-1].split(b"\n")              # the build breaks dialogue into lines of the box
@@ -87,7 +88,7 @@ class ScriptTest(unittest.TestCase):
         self.assertEqual([c[:3] for c in new if c[0] != 3], [c[:3] for c in old if c[0] != 3])
         rows[0]["en"] = "x" * 768
         with self.assertRaises(ValueError):
-            self.s.game_files({"eve/ST01A.json": rows})
+            self.s.game_files(script)
 
     def test_exe_has_no_other_text(self):
         """Every kana pair and every kanji word of the EXE lies in a script entry or in the unused copy of the names."""

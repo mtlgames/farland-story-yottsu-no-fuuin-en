@@ -222,7 +222,7 @@
   "speaker": "フェリオ",
   "box": "movie",
   "jp": "魔界の者が何の用です",
-  "en": "What does the Demon World want?"
+  "en": "What do you of the Demon World want?"
  },
  {
   "id": "SINE02_13",
@@ -276,7 +276,7 @@
   "speaker": "黒騎士",
   "box": "movie",
   "jp": "おっと。おい、丁重にお二人をお連れしろ",
-  "en": "Ah... No matter. You there! Escort the ladies, with all courtesy."
+  "en": "Ah, I have said too much. You there! Escort the ladies, with all courtesy."
  },
  {
   "id": "SINE02_19",
@@ -456,7 +456,7 @@
   "speaker": "ランティア",
   "box": "movie",
   "jp": "それは違うぞ、ディヴァ。アークはお前に勝つために努力した",
-  "en": "You're wrong, Deva. Arc worked hard to be able to beat you."
+  "en": "You're wrong, Deva. Arc worked for it, so he could beat you."
  },
  {
   "id": "SINE04_09",
@@ -501,7 +501,7 @@
   "speaker": "ディーノ",
   "box": "movie",
   "jp": "そんなことない！兄さんは俺の誇りだ！",
-  "en": "No! I've always been proud of you, Brother!"
+  "en": "You're not pathetic! I've always been proud of you, Brother!"
  },
  {
   "id": "SINE04_14",
@@ -546,7 +546,7 @@
   "speaker": "アーク",
   "box": "movie",
   "jp": "バカな、まだ鍵は揃っていないだろ",
-  "en": "That can't be! She doesn't have every key!"
+  "en": "That can't be! She doesn't have all the keys yet!"
  },
  {
   "id": "SINE04_19",
@@ -600,7 +600,7 @@
   "speaker": "ディヴァ",
   "box": "movie",
   "jp": "生身でもう一度、剣を交えたかったな",
-  "en": "I'd have liked to cross swords once more, as just a man."
+  "en": "I wish we could've crossed swords once more, as men of flesh and blood."
  },
  {
   "id": "SINE04_25",
@@ -609,7 +609,7 @@
   "speaker": "ディーノ",
   "box": "movie",
   "jp": "兄さん！兄さん！兄さーん！",
-  "en": "Brother! Brother! Brotheeer!"
+  "en": "Brother! Brother! Brother!!"
  },
  {
   "id": "SINE05_01",
@@ -753,7 +753,7 @@
   "speaker": "エレノア",
   "box": "movie",
   "jp": "余計なことしないで。私はあなたたちの敵よ",
-  "en": "Mind your own business. I'm your enemy."
+  "en": "I didn't ask for your help. I'm your enemy."
  },
  {
   "id": "SINE06_07",
@@ -834,7 +834,7 @@
   "speaker": "エレノア",
   "box": "movie",
   "jp": "鍵は壁についてるから、右に回せば扉が開くわ",
-  "en": "The key is on the wall. Turn it right, and it opens."
+  "en": "The key is on the wall. Turn it right, and the door opens."
  },
  {
   "id": "SINE06_16",
@@ -897,7 +897,7 @@
   "speaker": "アーク",
   "box": "movie",
   "jp": "さあ、女王のところに行くぞ",
-  "en": "Now, on to the Queen!"
+  "en": "All right. Let's go to the Queen."
  },
  {
   "id": "SINE06_23",
@@ -915,7 +915,7 @@
   "speaker": "女王",
   "box": "movie",
   "jp": "まだだ、まだ負けん",
-  "en": "Not yet! I'm not beaten yet!"
+  "en": "Not yet! I am not beaten yet!"
  },
  {
   "id": "SINE07_02",
@@ -933,7 +933,7 @@
   "speaker": "女王",
   "box": "movie",
   "jp": "私を、魔物との間にできた子供と蔑んできた人間たちに、恨みを晴らすまでは死ねん",
-  "en": "I won't die until I've had revenge on the humans who scorned me as a monster's child!"
+  "en": "I cannot die until I've had revenge on the humans who scorned me as a monster's child!"
  },
  {
   "id": "SINE07_04",
@@ -969,7 +969,7 @@
   "speaker": "ランティア",
   "box": "movie",
   "jp": "不器用なお方だったからな",
-  "en": "He was never one to show his feelings."
+  "en": "He was always clumsy with his feelings."
  },
  {
   "id": "SINE07_08",
@@ -1167,7 +1167,7 @@
   "speaker": "ザヴェル",
   "box": "movie",
   "jp": "人間ごときに・・・！",
-  "en": "By mere humans...!"
+  "en": "To a mere human...!"
  },
  {
   "id": "SINE08_02",
@@ -1410,7 +1410,7 @@
   "speaker": "ライア",
   "box": "movie",
   "jp": "今ここで戦わないと、一生後悔します",
-  "en": "If I don't fight here, I'll regret it all my life."
+  "en": "If I don't fight here and now, I'll regret it all my life."
  },
  {
   "id": "SINE09_26",
@@ -1473,7 +1473,7 @@
   "speaker": "アーク",
   "box": "movie",
   "jp": "そんなことは問題じゃない！みんなを苦しめるお前が許せないだけだ！",
-  "en": "That doesn't matter! You make everyone suffer, and I just can't let that go!"
+  "en": "That doesn't matter! You make everyone suffer, and I'll never forgive you for it!"
  },
  {
   "id": "SINE10_04",
@@ -1563,7 +1563,7 @@
   "speaker": "ドカティ",
   "box": "movie",
   "jp": "復活したら、また斬ってやるまでじゃ",
-  "en": "Bah! We'll just cut you down again!"
+  "en": "Bah! Come back, and we'll just cut you down again!"
  },
  {
   "id": "SINE11_05",
@@ -1734,7 +1734,7 @@
   "speaker": "ゴダール",
   "box": "movie",
   "jp": "アーク殿、よかったですな",
-  "en": "I'm so happy for you, Arc-dono, indeed I am!"
+  "en": "I'm truly happy for you, Arc-dono, if I may say so!"
  },
  {
   "id": "SINE11_24",
@@ -1833,7 +1833,7 @@
   "speaker": "ウィル",
   "box": "movie",
   "jp": "かもしれません。ああいうお方だから、一緒に戦えたのですし",
-  "en": "Perhaps. He's the sort of person one gladly fights beside."
+  "en": "Perhaps. It's because he's that sort of person that we could fight beside him."
  },
  {
   "id": "SINE11_35",

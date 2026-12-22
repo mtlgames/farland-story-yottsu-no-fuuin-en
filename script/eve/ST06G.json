@@ -67,7 +67,7 @@
   "speaker": "パミラ",
   "box": "event_upper",
   "jp": "「アリーナさま、[k30]下がって下さいの！」",
-  "en": "Alina-sama, [k30]stand back, if you please!"
+  "en": "Alina-sama, [k30]do stand back, I beg of you!"
  },
  {
   "id": "ST06G_11",
@@ -95,6 +95,6 @@
   "speaker": "パミラ",
   "box": "event_upper",
   "jp": "「気をつけて下さいの！[k60]ゴーレムは魔法の攻撃を受け付けないんですの！」",
-  "en": "Do be careful, if you please! [k60]Magic attacks simply have no effect on a Golem!"
+  "en": "Do be careful, I must insist! [k60]Magic attacks simply have no effect on a Golem!"
  }
 ]

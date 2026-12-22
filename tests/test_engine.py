@@ -74,7 +74,7 @@ class PlaceTest(unittest.TestCase):
     def test_the_program_covers_the_pools(self):
         import engine
         size = struct.unpack_from("<I", self.exe, 0x1C)[0]
-        self.assertEqual((0x80010000 + size, len(self.exe) % 2048), (engine.POOL_END, 0))
+        self.assertEqual((0x80010000 + size, len(self.exe) % 2048), (engine.EXE_END, 0))
 
     def test_every_reference_leads_to_its_english(self):
         """Follow the pointer words the way the game does."""

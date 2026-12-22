@@ -728,15 +728,25 @@ if SCENE and SCENE ~= "" then
     while not log_at do coroutine.yield() end -- the tables below are only there once the program is loaded
     S[SCENE]()
     L.log("WARP " .. SCENE .. " frame " .. frame)
+    if RUNOUT then -- tools/runs.py --out-to-end: no button pressed until the event's script is over
+      local t, n0, lines = r32(SCRIPT), frame, #texts
+      while script_on() and r32(SCRIPT) == t do coroutine.yield() end
+      L.log(string.format("PLAYED %s %d frames, %d lines", SCENE, frame - n0, #texts - lines))
+      L.stop()
+    end
     if HOLD then while true do tap("circle", 20) end end
   end)
 end
-local last, held, ended = nil, 0, nil
+local last, held, ended, loaded = nil, 0, nil, 0
 L.on_frame(function(n)
   frame = n
   if not log_at then
-    -- the program loads from low to high addresses: its last word (800B3A78) says that it is complete
-    if r32(0x800B3A78) == 0x5BFF0006 and r32(0x800297C0) == 0x00804021 and n > 260 then install() end
+    -- the program loads from low to high addresses: its last word (800B3A78) says that it is complete; the English one goes
+    -- on to 800F1000 and would load over the hook, so give it a second more
+    if r32(0x800B3A78) == 0x5BFF0006 and r32(0x800297C0) == 0x00804021 and n > 260 then
+      loaded = loaded + 1
+      if loaded > 60 then install() end
+    end
   else
     read_log(n)
     if GOD then for i = 0, 15 do if r8(U(i) + 5) ~= 0 then w16(U(i) + 0x12, r16(U(i) + 0x10)) end end end

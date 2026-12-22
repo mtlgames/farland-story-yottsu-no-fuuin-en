@@ -81,7 +81,7 @@
   "speaker": "エレノア",
   "box": "event_lower",
   "jp": "「なんですって！[k50]お母さまを利用するだけしておいて！」",
-  "en": "How dare you! [k50]You used my mother for all she was worth!"
+  "en": "How dare you! [k50]You used my mother for all she was worth, and now you say that!?"
  },
  {
   "id": "ST23D_13",
@@ -130,7 +130,7 @@
   "speaker": "女王",
   "box": "event_upper",
   "jp": "「お願い！[k50]わたしの犯した過ちを、[k110]繰り返さないで・・・」",
-  "en": "Please! [k50]The mistakes I made... [k110]don't let them happen again..."
+  "en": "Please! [k50]The mistakes I made... [k110]never repeat them..."
  },
  {
   "id": "ST23D_20",

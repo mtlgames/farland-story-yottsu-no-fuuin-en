@@ -7,7 +7,7 @@
   "speaker": "黒騎士",
   "box": "event_lower",
   "jp": "だが、もう遅い！",
-  "en": "But you are too late!"
+  "en": "But it is already too late!"
  },
  {
   "id": "ST01S01_v01",
@@ -97,7 +97,7 @@
   "speaker": "店の人",
   "box": "event_lower",
   "jp": "彼らがいるからここら辺は魔軍が少ないんだ",
-  "en": "Thanks to them, we don't get much of the demon army around here."
+  "en": "Thanks to them, you don't see many of the demon army around here."
  },
  {
   "id": "ST02S03_v01",
@@ -297,7 +297,7 @@
   "speaker": "デミトス",
   "box": "event_lower",
   "jp": "不覚！",
-  "en": "Verily, I was careless!"
+  "en": "Alas! I am undone!"
  },
  {
   "id": "ST05S01_v01",
@@ -797,7 +797,7 @@
   "speaker": "店の人",
   "box": "event_lower",
   "jp": "昔、ドワーフたちが住んでいたらしい",
-  "en": "Dwarves used to live here long ago, or so I hear."
+  "en": "there were Dwarves living here long ago, or so I hear."
  },
  {
   "id": "ST12S01_v01",
@@ -867,7 +867,7 @@
   "speaker": "騎士",
   "box": "event_lower",
   "jp": "魔物が城に突入しようとしております！",
-  "en": "Monsters are trying to storm the castle, sir!"
+  "en": "Your Majesty! Monsters are trying to storm the castle!"
  },
  {
   "id": "ST14D_v14",
@@ -877,7 +877,7 @@
   "speaker": "騎士",
   "box": "event_lower",
   "jp": "はい！",
-  "en": "Yes, sir!"
+  "en": "Yes, Your Majesty!"
  },
  {
   "id": "ST14E_v07",
@@ -997,7 +997,7 @@
   "speaker": "店の人",
   "box": "event_lower",
   "jp": "魔王は倒されたというのに",
-  "en": "And after the Demon King was defeated, too."
+  "en": "Even though the Demon King was defeated!"
  },
  {
   "id": "ST17S01_v01",
@@ -1167,7 +1167,7 @@
   "speaker": "ギル",
   "box": "event_lower",
   "jp": "このままあなた方を地獄に送って差し上げます。これ以上邪魔されてはかないませんのでね",
-  "en": "I'm sending you all straight to hell. I can't have you getting in my way any more, you know."
+  "en": "Allow me to send you all straight to hell. I can't have you getting in my way any more, you know."
  },
  {
   "id": "ST19E_v15",
@@ -1287,7 +1287,7 @@
   "speaker": "ギル",
   "box": "event_lower",
   "jp": "そうはいきませんよ。もうちょっとで復活の方法がわかるんですから。あなた方のお相手は、こいつが代わりにしますから",
-  "en": "Oh, I can't have that. I'm this close to learning how the revival is done.[k40][c]This fellow will be keeping you company in my place."
+  "en": "Oh, I can't have that. I'm this close to learning how to revive the Demon King.[k40][c]This fellow will be keeping you company in my place."
  },
  {
   "id": "ST22B_v05",
@@ -1487,7 +1487,7 @@
   "speaker": "ギル",
   "box": "event_lower",
   "jp": "その通り！そしてね、この騎士たちは、フェルサリアの剣でしか、とどめをさせませんのよ",
-  "en": "Quite right! And, you know, only the Sword of Felsaria can finish off these knights of mine."
+  "en": "Quite right! And, you know, only the Sword of Felsaria can finish off these knights."
  },
  {
   "id": "ST24B_v08",
@@ -1637,7 +1637,7 @@
   "speaker": "イマイラ",
   "box": "event_lower",
   "jp": "まったく、ザヴェルといい、ギルといい、役に立たん。仕方あるまい。魔界の王イマイラが、自らお前たちを殺して、復活の足掛かりにしてやろう",
-  "en": "Really. First Zavel, now Gil. Useless, both of them. It can't be helped.[k40][c]I, Imaira, king of the Demon World, shall kill you myself and make you a foothold for my revival."
+  "en": "Really. First Zavel, now Gil. Useless, both of them. Very well.[k40][c]I, Imaira, king of the Demon World, shall kill you myself and make your deaths the first step to my revival."
  },
  {
   "id": "ST25A_v01",

@@ -74,14 +74,14 @@
   "speaker": "カイ",
   "box": "event_lower",
   "jp": "「魔族に連れて行かれた友だちがたくさんいるんです。[k90][c]それなのに、[k20]ぼくだけが帰るわけにはいきません！」",
-  "en": "The demons took away lots of my friends.[k90][c]I can't be [k20]the only one who goes home!"
+  "en": "The demons still have lots of my friends.[k90][c]I can't be [k20]the only one who goes home!"
  },
  {
   "id": "ST08D_12",
   "speaker": "ドカティ",
   "box": "event_upper",
   "jp": "「男の子じゃな。」",
-  "en": "Spoken like a brave lad, eh?"
+  "en": "Ha, there's a brave lad for you!"
  },
  {
   "id": "ST08D_13",

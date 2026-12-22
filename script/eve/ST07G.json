@@ -67,14 +67,14 @@
   "speaker": "ルシーダ",
   "box": "event_lower",
   "jp": "「種族の族長しか知らないことを知ったわけね。[k90][c]それで、[k30]わたししか知らないはずの場所に魔族が来たのよ」",
-  "en": "So you learned what only the chiefs of the tribes know.[k90][c]And that is why [k30]demons came to a place known only to me."
+  "en": "So you learned what only the chiefs of the tribes know.[k90][c]Then that's why [k30]demons came to a place only I should have known."
  },
  {
   "id": "ST07G_11",
   "speaker": "ウィル",
   "box": "event_upper",
   "jp": "「そうです。[k40]そして、[k20]それに気づいたとたんにこのありさま・・・[k60][c]世界がおかしくなったのは、[k30]わたしのせいなんです・・・」",
-  "en": "Yes. [k40]And [k20]the moment I realized it, I ended up like this...[k60][c]If the world has gone wrong, [k30]I am the one to blame..."
+  "en": "Yes. [k40]And [k20]the moment I realized it, this is what became of me...[k60][c]The world going wrong... [k30]It's all my fault..."
  },
  {
   "id": "ST07G_12",

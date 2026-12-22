@@ -18,14 +18,14 @@
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「誰だおまえは！」",
-  "en": "Who are you!"
+  "en": "Who are you!?"
  },
  {
   "id": "ST14A_04",
   "speaker": "ザヴェル",
   "box": "event_upper",
   "jp": "「魔の一族の統率者ザヴェル。[k160][c]　『フェルサリアの剣』を奪って、[k80]そちらの世界に行ってやる」",
-  "en": "Zavel, ruler of the demon race.[k160][c]I shall seize the Sword of Felsaria [k80]and cross into your world!"
+  "en": "Zavel, ruler of the demons.[k160][c]I shall seize the Sword of Felsaria [k80]and cross into your world!"
  },
  {
   "id": "ST14A_05",

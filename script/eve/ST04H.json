@@ -95,7 +95,7 @@
   "speaker": "ルシーダ",
   "box": "event_lower",
   "jp": "「その前に行くところがあるわ。[k40]封印の鍵は全部で４つあるの。[k90][c]その内『翠玉の指輪』は盗まれてしまったわ。[k160][c]精霊界との扉を開いたところを見ると[k90][c]『水上の鏡』も向こうの手にあるでしょうね」",
-  "en": "There's somewhere to go first. [k40]There are four keys to the seals.[k90][c]One of them, the Emerald Ring, has been stolen.[k160][c]And since they opened the door to the spirit world,[k90][c]the Mirror of the Waters must be in their hands, too."
+  "en": "There's somewhere you must go first. [k40]There are four keys to the seals.[k90][c]One of them, the Emerald Ring, has been stolen.[k160][c]And since they opened the door to the spirit world,[k90][c]the Mirror of the Waters must be in their hands, too."
  },
  {
   "id": "ST04H_15",

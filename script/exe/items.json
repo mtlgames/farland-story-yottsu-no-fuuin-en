@@ -727,7 +727,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "雷神の宿った槍。離れた敵に電撃で攻撃することができる。",
-  "en": "A spear in which a thunder god dwells. Strikes\ndistant enemies with lightning."
+  "en": "A spear in which the thunder god dwells.\nStrikes distant enemies with lightning."
  },
  {
   "id": "80023078",
@@ -1993,7 +1993,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "知識の書",
-  "en": "Book of Wisdom"
+  "en": "Book of Knowledge"
  },
  {
   "id": "80098e58",
@@ -2253,7 +2253,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "黒水晶の杖",
-  "en": "Dark Crystal Staff"
+  "en": "Black Crystal Staff"
  },
  {
   "id": "80098fac",

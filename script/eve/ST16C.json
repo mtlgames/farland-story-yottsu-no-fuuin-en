@@ -11,7 +11,7 @@
   "speaker": "アリシア",
   "box": "event_lower",
   "jp": "「ヴァ、ヴァンパイア！？」",
-  "en": "V-Vampire!?"
+  "en": "A v-vampire!?"
  },
  {
   "id": "ST16C_03",
@@ -39,13 +39,13 @@
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「なんだと！[k50]どう言う意味だ！」",
-  "en": "What! [k50]What do you mean!"
+  "en": "What!? [k50]What do you mean by that!?"
  },
  {
   "id": "ST16C_07",
   "speaker": "カイゼル",
   "box": "event_upper",
   "jp": "「ふふ、[k60]あなたがたが知る必要はありませんよ。[k120]ここで死ぬんですからね！」",
-  "en": "Heh heh, [k60]you have no need to know. [k120]For you are going to die here!"
+  "en": "Heh heh, [k60]there is no need for you to know. [k120]You are about to die here, after all!"
  }
 ]

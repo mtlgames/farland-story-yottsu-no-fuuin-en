@@ -11,7 +11,7 @@
   "speaker": "エレノア",
   "box": "event_upper",
   "jp": "「ちがうわ！[k50]これはただの抜け殻よ。[k110][c]騎士になりたい人間は、この抜け殻と戦うの。[k120][c]勝てば、[k30]魔の力を手に入れられるわ・・・」",
-  "en": "No! [k50]This is only an empty shell.[k110][c]Humans who wish to be his knights must fight these shells.[k120][c]If they win, [k30]demonic power is theirs..."
+  "en": "No! [k50]This is only an empty shell.[k110][c]Humans who wish to become knights must fight these shells.[k120][c]If they win, [k30]demonic power is theirs..."
  },
  {
   "id": "ST24B_03",
@@ -81,7 +81,7 @@
   "speaker": "ドカティ",
   "box": "event_upper",
   "jp": "「そうか！[k60]エレノア殿も王家の血を引く者でしたな」",
-  "en": "Of course! [k60]Eleanor-dono is of the royal blood too, by my beard!"
+  "en": "Of course! [k60]Eleanor-dono, too, is of the royal blood!"
  },
  {
   "id": "ST24B_13",

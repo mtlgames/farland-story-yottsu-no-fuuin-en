@@ -11,7 +11,7 @@
   "speaker": "ドカティ",
   "box": "event_lower",
   "jp": "「まったくじゃ。[k90][c]こんなヤツらがうようよいるんだ、[k70]魔王復活が近いのかもしれん」",
-  "en": "He was that.[k90][c]With his sort crawling all over, [k70]the Demon King's revival may be near."
+  "en": "He was that.[k90][c]With his sort crawling all over the place, [k70]the Demon King's revival may be near."
  },
  {
   "id": "ST10D_03",
@@ -67,7 +67,7 @@
   "speaker": "ゴダール",
   "box": "event_lower",
   "jp": "「それで小さな魔物たちが増えたわけですな」",
-  "en": "And hence the small monsters have been multiplying, I daresay."
+  "en": "So that is why the small monsters have been multiplying, I daresay!"
  },
  {
   "id": "ST10D_11",
@@ -95,7 +95,7 @@
   "speaker": "ウィル",
   "box": "event_lower",
   "jp": "つまり、[k30]魔王を」",
-  "en": "In short, [k30]the Demon King."
+  "en": "Namely, [k30]the Demon King."
  },
  {
   "id": "ST10D_15",

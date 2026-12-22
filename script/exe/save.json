@@ -62,7 +62,7 @@
   ],
   "box": "card_failed",
   "jp": "セーブ中にエラーが発生し、 セーブできませんでした",
-  "en": "An error came up while saving.\nThe game was not saved."
+  "en": "An error occurred while saving.\nThe game was not saved."
  },
  {
   "id": "80020b50",
@@ -71,7 +71,7 @@
   ],
   "box": "card_failed",
   "jp": "ロード中にエラーが発生し、 ロードできませんでした",
-  "en": "An error came up while loading.\nThe game was not loaded."
+  "en": "An error occurred while loading.\nThe game was not loaded."
  },
  {
   "id": "80020b84",

@@ -5,18 +5,21 @@
 under Unicorn. All verified in the emulator with the marker disc (`tools/build.py --markers`).
 
 ## Memory
-The EXE file is longer than the original: the console loads `800B3A80-800E7000` with it, so engine and strings stand in RAM
+The EXE file is longer than the original: the console loads `800B3A80-800F1000` with it, so engine and strings stand in RAM
 the game never uses (files.md, Free space). The variables in between load as zeros. The EXE moves to a new place on the
 disc for that; `SYSTEM.CNF` finds it by name.
 
 | From | What |
 |---|---|
 | `800E0420` | code, both fonts, the dialogue line buffer (768 bytes) |
-| `800E2000` | strings with codes only the game's printer knows (`[c]`, `[k]`, `[w]`, `[n]`), and attack names too long for their overlay |
-| `800E2C00-800E7000` | all other strings ("token pool", 17,408 bytes) |
+| `800E2600` | strings with codes only the game's printer knows (`[c]`, `[k]`, `[w]`, `[n]`), and attack names too long for their overlay |
+| `800E2C00-800E7000` | all other strings ("token pool", 17,408 bytes); subtitles that no longer fit theirs |
 | `800E7000-800E7FFF` | debug tool only |
+| `800E8000-800EE8FF` | zeros in the file: the battle overlays load here |
+| `800EE900-800F1000` | the movies' subtitles and the title card's pixels |
 
-`python -X utf8 tools/engine.py` prints how full the two pools are. Old string slots are zeroed: a missed reference shows
+`python -X utf8 tools/engine.py` prints how full the pools are. `tools/limits.py` holds the list of patched places in the
+game's own code (`HOOKS`): a new hook has to be entered there. Old string slots are zeroed: a missed reference shows
 as nothing, not as Japanese.
 
 ## Letters
@@ -60,19 +63,32 @@ in the buffer no name is cut, and every buffer keeps its size.
 - Dialogue: 113 pixels, 5 lines, 767 bytes. The window can't grow: both portraits can stand beside it in 666 of the 1305
   lines.
 
-## Movies: the plan for subtitles (not built yet)
-Drawn at run time. Movies re-encoded with burnt-in text would put the game's own footage into the patch.
-- `8002F6F4` is the script command: movie number, then `80065848` starts it, `800658FC` tells when it is over.
-- `800655DC` takes the next frame from the stream; its header (at `[sp+14]`) has the frame number at +8: the clock.
-- Pictures are 24 bits per pixel, decoded in columns 16 pixels wide. `800655C0` uploads each one with `LoadImage`
-  (`8007B1CC`): hook there and draw the letters into the column before it goes.
-- The text is in `script/movies.json`: movie, start and end in seconds, speaker, at most two lines (`batches.width_problems`).
-- The title card inside SINE01 (whole at about 39 s; when it fades in is still to be measured) is the same picture as the title
-  screen: paint the English one (`gfx.title()`) over those frames.
+## Movies: subtitles and the title card
+Drawn at run time (`tools/subtitles.py`, tests: `tests/test_movies.py`). Movies re-encoded with burnt-in text would put the
+game's own footage into the patch.
+- `80065848` (`movie_start`) starts a movie; its place on the disc finds the row in `movie_table`. `80065618`
+  (`movie_number`) reads the number of the frame just taken from the stream, 1 = the first: the clock. 15 frames a second.
+- `80065C00` (`movie_frame`): a new frame begins to be shown. A subtitle that starts now is drawn once into two bitmaps
+  (letters; letters with outline) behind the player's own block of memory, which is allocated larger for it.
+- Pictures are 24 bits per pixel, decoded in columns 16 pixels wide. `800655C0` (`movie_column`) puts letters and outline into
+  each column before `LoadImage` sends it. Row 196 on, SMALL font, at most two lines of 224 pixels, one line in the lower row.
+- The title card in SINE01 is the title screen's logo 8 pixels lower. Frame 558-571: the kana fade in; 572-576 shield and
+  四つの封印; cut after 611. The engine copies the bare crystal ball at frame 553-557, puts the copy over the kana, and blends
+  the English title in over 5 frames.
+- Texts: `script/movies.json`, start and end in seconds. `tools/subtitles.py` lists those above 21 letters a second.
 
-## Lines the game only speaks: the plan (not built yet)
+## Lines the game only speaks
 `script/voice.json` (D16): 169 spoken pieces of the event files that the Japanese game shows nowhere: most of Gil and Imaira, last
-words, and the 44 shop greetings (events 132-176, D13). `after` says how many texts of the file come before the voice.
-- In events the file already has a dialogue window: put a text chunk in front of the voice chunk when the EVE file is packed, and
-  the event's script needs the commands that show a text (`24 n`, `25`, `26`) at that place, as the debug tool's `eve` scene does.
-- The shop greetings are voice on the plain map; they need the window opened and closed as well.
+words, and the 44 shop greetings (events 132-176, D13). `tools/spoken.py` puts a portrait and a text in front of each when the
+EVE file is packed (tests: `tests/test_spoken.py`; the list with sides: run it).
+- The scripts need no change. The event player (state `80097A0E`) stops after every chunk and waits for op 25, except behind a
+  portrait. The voice, a stop of its own before, gets the flag `4000` in its second half-word: `chain_state` (`8004EC14`)
+  plays such a chunk right behind the one before, and skips it with it.
+- Portraits come from the disc: the speaker's usual side, the height the other portrait leaves free. Speakers without one have
+  their name in front of the line.
+
+## Time to read
+English takes longer to read than the voice takes to speak. `line_busy` (op 2B, `8002EA14`) keeps a line after its voice,
+`page_read` a page before `[c]`, until 1.5 frames a letter and 20 more have passed since the last letter. Circle ends the
+wait at once. All 177 dialogue events run to their end untouched, 3.3% longer than in Japanese, 12 seconds in the worst one
+(`tools/runs.py OUT --events`, on both discs).

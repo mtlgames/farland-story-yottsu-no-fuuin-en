@@ -11,14 +11,14 @@
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「なんてことだ。[k50]魔物は全部いなくなったはずなのに」",
-  "en": "This is awful. [k50]The monsters were supposed to be all gone."
+  "en": "This is awful. [k50]The monsters were all supposed to be gone."
  },
  {
   "id": "ST15A_03",
   "speaker": "ウィル",
   "box": "event_upper",
   "jp": "「かと言って、回り道をしている時間はない」",
-  "en": "That said, we have no time to go around it, I'm afraid."
+  "en": "That said, we have no time to go around the village, I'm afraid."
  },
  {
   "id": "ST15A_04",
@@ -137,6 +137,6 @@
   "speaker": "ドカティ",
   "box": "event_lower",
   "jp": "「やれやれ・・・」",
-  "en": "Good grief..."
+  "en": "Bah, these youngsters..."
  }
 ]

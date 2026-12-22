@@ -9,6 +9,8 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/farland_en.cue --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='name'" --frames 4000 --sheet` (scenes: `tools/debug/scenes.tsv`; string viewer, save editor and how it works: `docs/re/debug.md`; never ask the user to play to a scene)
 - Scenes:   `python -X utf8 tools/scenes.py` (proves every warp and edited save; states and shots in `work/states/`; about 15 min when `warp.lua` changed, else under a minute; `--only REGEX` for a few)
 - Boxes:    `python -X utf8 tools/box_shots.py` (after `build.py --markers`: one picture per text box in `work/qa/shots/`; about 10 min; compare with the original's in `work/states/`), then `python -X utf8 tools/boxes_check.py --shots`
+- Events:   `python -X utf8 tools/runs.py work/qa/ends --events` (every dialogue event untouched to its end; about 2 min), or `tools/runs.py OUT SCENE:FRAMES:EVERY ..` (shots of several scenes at once)
+- Inserted: `python -X utf8 tools/inserted.py` (build, smoke, every test, and `tools/limits.py`: nothing on the disc differs from the original but what may; about 1 min)
 - Script:   `python -X utf8 tools/translated.py` (all English, reviewed, graphics redrawn; after a text change run `python -X utf8 tools/review.py story` first: it reviews the changed chapters)
 - Graphics: `python -X utf8 tools/gfx.py` (redrawn pictures beside the originals in `work/gfx/`; the build makes them itself). Speech: `tools/voices.py` (every voice as .wav, transcripts)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (xdelta patch against track 1 + verify; written in phase 9; never publish without the user)

@@ -46,13 +46,13 @@
   "speaker": "ルシーダ",
   "box": "event_lower",
   "jp": "「前にも言ったでしょ。[k50]精霊は、倒しても精霊界に還るだけだって」",
-  "en": "You've been told before, haven't you? [k50]Beat a spirit, and it only goes back to the spirit world."
+  "en": "You've been told before, haven't you? [k50]Beat a spirit, and it only goes home to the spirit world."
  },
  {
   "id": "ST20C_08",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「そうだった。[k60]それなら心置きなく行くぞ！！」",
-  "en": "That's right! [k60]Then we don't have to hold back. Let's go!!"
+  "en": "Oh, that's right! [k60]Then we don't have to hold back. Let's go!!"
  }
 ]

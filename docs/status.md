@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check is next. The whole script is in English and `build/farland_en.bin` holds it, with the title, command menus, range marks and staff roll redrawn. Not on screen yet: the lines the game only speaks and the movie subtitles.
+- **Phase:** 8. QA in the emulator is next. `build/farland_en.bin` holds everything: the script, the redrawn graphics, the lines the Japanese game only speaks, the movie subtitles and the English title card. The text is final (`docs/polish.md` is ticked).
 - **Done:**
   - Phase 0 (2026-12-22): repo wired, tools fetched, original disc boots to the title menu, guard hook active.
   - Phase 1 (2026-12-22): recon written up in `docs/re/` (start at its README). `tests/test_recon.py` proves the facts marked (test) on the original disc; it extracts the disc to `work/disc/tree` when that is missing.
@@ -13,12 +13,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Phase 5 (2026-12-22): the English text engine (`asm/engine.asm`, `tools/engine.py`; how it works: `docs/re/engine.md`): proportional fonts, strings of any length, tokens in place of cut names. `tools/build.py --markers` makes a disc where every untranslated string shows its id; its tours reached every box, and `docs/boxes.tsv` holds each box's size with a picture (`work/qa/shots/`, made by `tools/box_shots.py`, not in git). 18 new debug scenes force the rare messages (memory card errors, refusals, class change). The 160 menu and system strings are in English already.
   - Phase 6 (2026-12-23): all 2448 lines are in English: 1305 event lines, names, items, attacks, messages, and two new files made by listening: `script/voice.json` (169 lines the Japanese game speaks without showing them, D16) and `script/movies.json` (233 timed subtitles). Every batch and every chapter was read by an independent reviewer (`tools/review.py`); what they found is fixed. `tools/translated.py` checks it all; its story verdicts are in `work/qa/story/`, not in git (a fresh clone has to run `tools/review.py story` first).
   - The graphics text is redrawn by `tools/gfx.py` when the disc is built (`docs/re/graphics.md`).
-- **Next:** phase 7:
-  - Show `script/voice.json` in the game: a dialogue window with each spoken line (plan: `docs/re/engine.md`, "Lines the game only speaks"). The plot can't be followed without it: Gil's whole part is spoken only.
-  - Draw the subtitles of `script/movies.json` over the movies at run time, and the English title card in SINE01 (plan: `docs/re/engine.md`, D12).
-  - Time: long lines may type on after the voice, and the `[k40][c]` page breaks added to long spoken lines are guesses. Check them in the game.
-  - `docs/polish.md`: 56 small wording points from the second story read. Enter them as a TSV with `tools/batches.py fix FILE --since none`; a changed line makes its chapter's verdict void, so run `tools/review.py story` afterwards. Mind the subtitles' reading speed (at most about 17 letters a second).
-  - Then the one-command check with `romdiff`-style limits on what the build may change.
+  - Phase 7 (2026-12-23): spoken-only lines stand in the dialogue box with portrait or name (`tools/spoken.py`), subtitles and the English title card are drawn over the movies at run time (`tools/subtitles.py`), and a line stays until there was time to read it (`docs/re/engine.md`, last three sections; D19-D22). All 177 dialogue events play to their end untouched (`tools/runs.py OUT --events`), 3.3% longer than on the original. `tools/inserted.py` is the phase's check; its `tools/limits.py` compares every sector of the disc and every changed word of the EXE with the original.
+- **Next:** phase 8:
+  - Visual QA by sheets and `qa_gate.py` (skill, `references/emulator-qa.md`). `tools/runs.py OUT SCENE:FRAMES:EVERY ..` shoots several scenes at once.
+  - Look with care at what is new since the last tour: events with spoken-only lines (`python -X utf8 tools/spoken.py` lists them), the shop greetings (events 132-176), subtitles over bright pictures.
+  - Not looked at yet: the page breaks `[k40][c]` inside long spoken-only lines, against the voice. No picture shows them; listen, or compare the voice's length.
+  - A changed line makes its chapter's story verdict void: run `tools/review.py story`, then `tools/translated.py`.
 - **Known hard parts for later phases:**
   - Dialogue: 113 pixels, 5 lines a page, about 115 letters; lines are voiced and timed.
   - Attack names follow "X casts a spell!" directly: each starts with `\n[_][_]` (the lint checks it).

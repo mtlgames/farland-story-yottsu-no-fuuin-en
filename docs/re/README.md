@@ -13,7 +13,7 @@ file offset = address - `8000F800`. `tests/test_recon.py` proves the facts marke
 |---|---|---|
 | [files.md](files.md) | Disc, the EXE's file table, containers, LZSS, image and map formats, memory map, free space | verified; free space partly guessed |
 | [text.md](text.md) | Encoding, control codes, where every string lives and what points at it, printer, fonts | verified |
-| [engine.md](engine.md) | The English text engine: proportional fonts, string pools, tokens, rules for special strings, plan for movie subtitles | verified on the marker disc; subtitles are a plan |
+| [engine.md](engine.md) | The English text engine: proportional fonts, string pools, tokens, rules for special strings, movie subtitles, spoken lines, time to read | verified on the marker disc and by tests |
 | [scripts.md](scripts.md) | Scenario bytecode: which event shows which scene, how to start any event | decoding verified; some opcodes unnamed |
 | [debug.md](debug.md) | The debug warp, string viewer, save editor; game state, units, menus, battles, save layout | verified by 445 scenes |
 | [graphics.md](graphics.md) | Survey of all Japanese drawn as graphics, incl. movies and the staff roll | complete for every image on the disc |

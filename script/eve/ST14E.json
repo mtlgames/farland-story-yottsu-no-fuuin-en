@@ -46,14 +46,14 @@
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「くそっ！[k50]こっちはおとりだったのか」",
-  "en": "Damn! [k50]So this was the decoy!"
+  "en": "Damn! [k50]So this was just a decoy!"
  },
  {
   "id": "ST14E_08",
   "speaker": "ドカティ",
   "box": "event_upper",
   "jp": "「とにかく追いましょう。[k40]うまくすれば追いつける」",
-  "en": "After them, at any rate! [k40]With luck we'll catch them yet."
+  "en": "Never mind that, after them! [k40]With luck we'll catch them yet."
  },
  {
   "id": "ST14E_09",

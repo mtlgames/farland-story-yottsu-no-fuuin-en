@@ -295,8 +295,8 @@ def put(data, o, raw, new, who):
     data[o:o + len(raw)] = new.ljust(len(raw), b"\0")
 
 
-def event_file(name, rows, field, coder):
-    """EVE/<name>.EVE with field of every line that has one."""
+def event_file(name, rows, field, coder, spoken=lambda chunks: chunks):
+    """EVE/<name>.EVE with field of every line that has one; spoken adds the texts of voices that had none."""
     chunks, lines = eve_parse(original(f"EVE/{name}.EVE")), iter(rows)
     for i, (kind, sub, data, _) in enumerate(chunks):
         if kind == EVE_TEXT and (text := (e := next(lines)).get(field)):
@@ -305,7 +305,7 @@ def event_file(name, rows, field, coder):
                 raise ValueError(f"{e['id']}: {len(raw)} bytes, the line buffer holds {EVE_MAX}")
             if raw + b"\0" != data:
                 chunks[i] = kind, sub, raw + b"\0", b""
-    return eve_build(chunks)
+    return eve_build(spoken(chunks))
 
 
 def original_files(script):
@@ -337,9 +337,12 @@ def game_files(script):
     """{path on disc: bytes} of the English game: event files, the EXE with the text engine, battle overlays."""
     import boxes_check
     import english
-    out = {f"EVE/{Path(name).stem}.EVE": event_file(Path(name).stem, rows, "en",
-                                                    lambda text: english.encode(boxes_check.flow(text, "event_lower")))
-           for name, rows in script.items() if name.startswith("eve/")}
+    import spoken
+    texts = {Path(name).stem: rows for name, rows in script.items() if name.startswith("eve/")}
+    out = {f"EVE/{name}.EVE": event_file(name, texts.get(name, []), "en",
+                                         lambda text: english.encode(boxes_check.flow(text, "event_lower")),
+                                         lambda chunks, name=name: spoken.add(name, chunks)[0])
+           for name in sorted({*texts, *spoken.lines()})}
     exe, overlays, _ = place_all(script)
     return out | {EXE: exe} | {f"BIN/{n}.BIN": data for n, data in overlays.items()}
 

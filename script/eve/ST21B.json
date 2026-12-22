@@ -67,7 +67,7 @@
   "speaker": "ウィル",
   "box": "event_lower",
   "jp": "「お雪ちゃん・・・[k50]さん、[k30]人が悪いですよ・・・」",
-  "en": "Oyuki-chan... [k50]I mean, Oyuki-san, [k30]that was rather wicked of you..."
+  "en": "Oyuki-chan... [k50]I mean, Oyuki-san, [k30]you might have told us sooner..."
  },
  {
   "id": "ST21B_11",
@@ -130,7 +130,7 @@
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「あぁ。[k70]でも、[k30]なんだかすがすがしい光だよ」",
-  "en": "Yes. [k70]But somehow [k30]it's such a fresh, clear light."
+  "en": "Yes. [k70]But somehow [k30]that light feels so pure and refreshing."
  },
  {
   "id": "ST21B_20",
@@ -144,7 +144,7 @@
   "speaker": "お雪ちゃん",
   "box": "event_upper",
   "jp": "「これ？[k50]これはライトセプターってゆうヨ。[k100][c]よいコなセーレーたちのチカラをひとつにまとめたつえネ。[k110][c]セーレーいがいでつかえるのは・・・[k90]かみさまにつかえてるヒトくらいヨ」",
-  "en": "This? [k50]This is called Light Scepter, yes.[k100][c]Is staff that puts power of all good little spirits together.[k110][c]Only spirits can use it... [k90]and maybe people who serve God, yes."
+  "en": "This? [k50]This is called Light Scepter, yes.[k100][c]Is staff that puts power of all good little spirits together.[k110][c]Only spirits can use it... [k90]and maybe people who serve the gods, yes."
  },
  {
   "id": "ST21B_22",

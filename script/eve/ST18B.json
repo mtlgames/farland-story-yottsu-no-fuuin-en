@@ -32,7 +32,7 @@
   "speaker": "ライア",
   "box": "event_upper",
   "jp": "「数日前に、[k50]わたしの許嫁のウォルターがこの街に来たはずなんですが、",
-  "en": "A few days ago, [k50]my fiance Walter should have come to this town,"
+  "en": "A few days ago, [k50]my fiance Walter came to this town,"
  },
  {
   "id": "ST18B_06",
@@ -102,7 +102,7 @@
   "speaker": "ゴダール",
   "box": "event_upper",
   "jp": "「ここにいるのは確実なんじゃろ？[k50]ならば見つかるまで一緒に行けばいい」",
-  "en": "You're certain he's here, eh? [k50]Then come along with us till we find him!"
+  "en": "You're certain he's here, my lady? [k50]Then by all means, come along with us till we find him!"
  },
  {
   "id": "ST18B_16",
