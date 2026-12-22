@@ -14,9 +14,11 @@ file offset = address - `8000F800`. `tests/test_recon.py` proves the facts marke
 | [files.md](files.md) | Disc, the EXE's file table, containers, LZSS, image and map formats, memory map, free space | verified; free space partly guessed |
 | [text.md](text.md) | Encoding, control codes, where every string lives and what points at it, printer, fonts, boxes | verified; a few screens' boxes unmeasured |
 | [scripts.md](scripts.md) | Scenario bytecode: which event shows which scene, how to start any event | decoding verified; some opcodes unnamed |
+| [debug.md](debug.md) | The debug warp, string viewer, save editor; game state, units, menus, battles, save layout | verified by 445 scenes |
 | [graphics.md](graphics.md) | Survey of all Japanese drawn as graphics, incl. movies and the staff roll | complete for every image on the disc |
 | [names.md](names.md) | Cast, name sources, earlier versions and patches | sources listed; spellings are proposals |
 
 Tools: `tools/disc.py` (extract, file table), `tools/exeasm.py` (disassembly, xrefs), `tools/exe_strings.py`,
 `tools/formats.py` (containers, LZSS, images; `sweep DIR` renders everything), `tools/scripts_dis.py`,
-`tools/credits_pages.py`, `tools/debug/event.lua` (start any event), `tools/debug/canary.lua` (is this RAM free?).
+`tools/credits_pages.py`, `tools/decomp.py` (a function as pseudo-C), `tools/scenes.py` and `tools/debug/warp.lua`
+(any scene), `tools/debug/save.py` (memory cards), `tools/debug/canary.lua` (is this RAM free?).

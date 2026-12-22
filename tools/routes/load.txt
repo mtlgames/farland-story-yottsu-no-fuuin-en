@@ -1,0 +1,15 @@
+# Cold boot -> title menu -> 続きから (Continue, the default) -> first save -> はい (yes) -> stage card -> the map.
+# Needs a card with a save: --sav work/saves/st05.mcd (tools/debug/save.py fixtures makes it).
+1200 -
+6 start
+194 -
+6 start
+120 -
+6 circle
+500 -
+6 circle
+120 -
+6 circle
+900 -
+6 circle
+500 -

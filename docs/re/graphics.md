@@ -14,15 +14,16 @@ images), plus all 11 movies at one frame per 6 seconds and all 32 maps. Every el
 | G7 | Opening movie title card | `STR/SINE01.STR` | in the video | the G1 logo | same art as G1 | video |
 | G8 | Spoken movies SINE02-SINE11, about 17 min | `STR/*.STR` | voice only, nothing drawn | - | English subtitles (skill default) | video |
 
-Icons on the G2 sheet (arrows, hand, heart, sword, frame) hold no text. Check what 攻／回 and ためる do in play before
-fixing their English (攻／回 is read as attack / recover).
+Icons on the G2 sheet (arrows, hand, heart, sword, frame) hold no text. 攻／回 attacks, or heals when a healer
+picks it; ためる spends the turn to charge the next, special attack (debug.md, Menus).
 
 ## Looked at, no Japanese
 - 139 portraits, 22 battle backgrounds (`BG`), 509 effect frames (`EF`), 1,366 battle frames (`SP`), map tilesets 0-7
   (tileset 5 and 6 hold unused PC-FX logos), `MAP_CHAR.PAC`, `MAP_KAO.SPT`.
 - `HIT.SP3`: "HP" and digits. Game Over (map 29) and The End (map 27): English already.
-- Map 26 and 28 (NEC logo, PC-FX title "FARLAND STORY FX" with ファーランドストーリー): leftovers. Script 187 loads both
-  maps in a branch; **check in phase 2 that it never runs** on the PlayStation. If it does, map 28 becomes row G9.
+- Map 26 and 28 (NEC logo, PC-FX title "FARLAND STORY FX" with ファーランドストーリー): leftovers. Only script
+  187 loads them, and nothing starts it: events start from the stage tables, the shop rows, the turn dispatcher (190) and
+  Game Over (188), and none names 187 (verified: every caller of `8002A4B0` read, every table searched). Leave them.
 
 ## Drawn with the font, so script work, not graphics
 Title menu (最初から / 続きから, `800211F4`), stage cards, turn banner, status, item, shop, save screens, dialogue.

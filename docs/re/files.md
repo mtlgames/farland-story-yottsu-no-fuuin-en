@@ -11,7 +11,7 @@ id is the index. `tools/disc.py table` prints it with names. STR and XA sizes co
 | id | Files |
 |---|---|
 | 000 | `TITLE.SP3` |
-| 001-0B1 | `EVE/*.EVE` (177; event script n mostly opens file n) |
+| 001-0B1 | `EVE/*.EVE` (177; event script n mostly opens file n + 1) |
 | 0B2-0BD | `STR/SINE01..11.STR`, then `SINE01` again |
 | 0BE-0C0 | `BGM/BGM00..02.XA` |
 | 0C1-0C4 | `MAP/MAP_CHAR.PAC`, `MAP_KAO.SPT`, `MAPCNS.SP3`, `MAP.DAT` |
@@ -68,8 +68,8 @@ LZSS needs a compressor before any image can go back in; none written yet (phase
 ## Free space
 | Where | Size | State |
 |---|---|---|
-| RAM `800E0420-800E8000` | 7BE0 (31 KB) | filled with A5 for 8000 frames of opening + stage 1 and 6000 of the ending: untouched, no static reference. libc's `InitHeap` (`8007ED4C`) gets this area but no `malloc` use was seen. **Not yet tested in a battle, shop or save screen**: run `canary.lua` there before use |
-| RAM `800EE900-800F1000` | 2700 (9.9 KB) | same test (opening + stage 1), same caveat |
+| RAM `800E0420-800E8000` | 7BE0 (31 KB) | filled with A5 for 8000 frames of opening + stage 1 and 6000 of the ending: untouched, no static reference. libc's `InitHeap` (`8007ED4C`) gets this area but no `malloc` use was seen. Phase 2 repeated the test (`canary.lua`) in a battle with special attacks, a shop, a save and an event: untouched, verified. The debug tool uses `800E7000-800E7FFF` |
+| RAM `800EE900-800F1000` | 2700 (9.9 KB) | same tests, untouched: verified |
 | Heap start | any | raising the constant at `800257E0` gives a resident block; the heap is 1.07 MB, its peak use is unmeasured |
 | EXE `80021BF0-80022000` | ~400 | **guess**: strings of a developer battle-test menu (先攻撃側...); translate or prove unreachable first |
 | EXE `80099CC8-80099E20` | 158 | second copy of the person names; no reference in the EXE or any overlay |
