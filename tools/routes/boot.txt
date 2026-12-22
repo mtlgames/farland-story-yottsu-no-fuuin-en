@@ -1,0 +1,7 @@
+# Cold boot -> title menu (original disc). TGL logo ~f1000, opening movie from ~f1100 (runs to ~f3400 when not
+# skipped). Start skips the movie, a second Start opens the title menu.
+1200 -
+6 start
+194 -
+6 start
+294 -

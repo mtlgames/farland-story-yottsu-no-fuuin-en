@@ -1,2 +1,6 @@
 # SHA-1 of the supported dump, in sha1sum format (`sha1sum -c rom.sha1` works too). One line per file for discs.
-<sha1>  rom/<file>
+0da0028dfc68043ab508e4ecc1515c44979c9e45  rom/Farland Story - Yottsu no Fuuin (Japan) (Track 1).bin
+0a026bdf66488458e00228eea7aab2ddc6c76034  rom/Farland Story - Yottsu no Fuuin (Japan) (Track 2).bin
+2c505ce9e2bf2888e85d5408c531b850b1fa05f3  rom/Farland Story - Yottsu no Fuuin (Japan) (Track 3).bin
+e85221ca96ddd94d9438d88c4ac56d91d29f1de6  rom/Farland Story - Yottsu no Fuuin (Japan) (Track 4).bin
+7faa7db6161ba8139ab5c7c51722b0685438df62  rom/Farland Story - Yottsu no Fuuin (Japan) (Track 5).bin
