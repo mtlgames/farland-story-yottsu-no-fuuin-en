@@ -295,8 +295,9 @@ def problems(entry, en, terms):
     # only right after a glossary name: お疲れさん, みなさん, 許さん are no honorifics (52 false hits on guardian);
     # a glossary row for name + honorific (a title: 海賊王様 | Pirate King) rules that pair itself
     names = [j for jps, _, _ in terms for j in jps]
+    here = [n for n in names if n and n in jp_plain]  # a pattern for every name and line outruns re's cache: 36 s
     for jp_form, en_form in HONORIFICS.items():
-        if (any(n and (m := re.search(re.escape(n) + jp_form, jp_plain)) and m[0] not in names for n in names)
+        if (any((m := re.search(re.escape(n) + jp_form, jp_plain)) and m[0] not in names for n in here)
                 and en_form.lower() not in en.lower()):
             out.append(f"honorific {jp_form} needs {en_form}")
     if entry.get("box") in LISTS and len(lines(en)) != len(lines(jp)):  # a reflow joined records: blank rows in game

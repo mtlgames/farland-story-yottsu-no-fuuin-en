@@ -17,7 +17,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Show `script/voice.json` in the game: a dialogue window with each spoken line (plan: `docs/re/engine.md`, "Lines the game only speaks"). The plot can't be followed without it: Gil's whole part is spoken only.
   - Draw the subtitles of `script/movies.json` over the movies at run time, and the English title card in SINE01 (plan: `docs/re/engine.md`, D12).
   - Time: long lines may type on after the voice, and the `[k40][c]` page breaks added to long spoken lines are guesses. Check them in the game.
-  - `docs/polish.md`: what is still unticked.
+  - `docs/polish.md`: 56 small wording points from the second story read. Enter them as a TSV with `tools/batches.py fix FILE --since none`; a changed line makes its chapter's verdict void, so run `tools/review.py story` afterwards. Mind the subtitles' reading speed (at most about 17 letters a second).
   - Then the one-command check with `romdiff`-style limits on what the build may change.
 - **Known hard parts for later phases:**
   - Dialogue: 113 pixels, 5 lines a page, about 115 letters; lines are voiced and timed.

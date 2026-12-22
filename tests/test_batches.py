@@ -23,6 +23,16 @@ class Adapter(unittest.TestCase):
         for jp, en in bad:
             self.assertTrue(batches.timing(jp, en), (jp, en))
 
+    def test_honorific_after_a_name(self):
+        terms = [(["アーク"], ["Arc"], [])]
+        entry = {"id": "x", "box": "event_lower", "jp": "「アークさん」"}
+        self.assertEqual(batches.problems(entry, "Arc-san.", terms), [])
+        self.assertEqual(len(batches.problems(entry, "Arc.", terms)), 1)
+
+    def test_brackets_alone_need_english(self):
+        self.assertTrue(batches.needs_english({"jp": "「！！」"}))
+        self.assertFalse(batches.needs_english({"jp": "[k20]"}))
+
     def test_subtitles_have_two_lines(self):
         entry = {"id": "x", "box": "movie"}
         self.assertEqual(batches.width_problems(entry, "It ends here."), [])

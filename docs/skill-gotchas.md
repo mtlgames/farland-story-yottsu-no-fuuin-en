@@ -45,3 +45,6 @@ One line each: the skill reference file it belongs in, then the fact. A retro gr
 - `graphics.md`: a staff roll made of map cells: the script's cell commands can be dealt out anew over the pages as long as their total stays, so a page may need more cells than its Japanese one had.
 - `graphics.md`: a survey row that names the size of a mark can be wrong (16x16 for two 8x16 cells the game composes): shoot the redraw in the game before drawing the next.
 - `assets/batches.py`: `split` goes by script file; spoken lines kept in a file of their own need the story order of the synopsis, or a translator gets the answers without the questions.
+- `assets/batches.py`: `problems()` compiles one honorific pattern per glossary name and line; past 512 patterns `re`'s cache thrashes and the lint took 36 s. Testing `name in jp` first makes it 1 s (fixed in this repo's copy only).
+- `assets/batches.py`: `needs_english()` skips lines that are only punctuation in Japanese brackets (「！！」), so the build kept the Japanese brackets. The story reviewers found it (fixed in this repo's copy only).
+- `qa_gate.py verdict`: a reviewer's "None. (praise ..)" under Critical counts as a finding and turns the chapter into `issue`. The brief now asks for the single word `None.`
