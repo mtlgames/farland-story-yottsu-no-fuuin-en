@@ -6,7 +6,7 @@
   ],
   "box": "title_menu",
   "jp": "\n 続きから",
-  "en": ""
+  "en": "\n[_]Continue"
  },
  {
   "id": "800211f4",
@@ -15,6 +15,6 @@
   ],
   "box": "title_menu",
   "jp": " 最初から",
-  "en": ""
+  "en": "[_]New Game"
  }
 ]

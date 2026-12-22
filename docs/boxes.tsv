@@ -1,0 +1,63 @@
+# Every box text is drawn in, measured in the game. group = field "box" of script/*.json; wrap px = tools/boxes_check.py checks the pixels.
+# line_max = pixels an English line may take; rows = lines per page; font = the game's font number (0 big, 2 dialogue); centre 1 = centred by hand with [@N]
+# Shots: the marker disc (tools/build.py --markers) at the scene of the same name in tools/debug/scenes.tsv, or the one named in the note.
+# group	wrap	line_max	shot	note	rows	font	centre
+event_upper	px	113	work/qa/shots/event_upper.png	window 70,32,116,66, lines start at x 2; portraits on both sides	5	2	0
+event_lower	px	113	work/qa/shots/event_lower.png	window 70,144,116,66	5	2	0
+attack	px	210	work/qa/shots/attack.png	battle window 2,186,254,38, lines start at x 20, pitch 18; follows "X casts a spell!", so every one starts with \n[_][_]	1	0	0
+battle_map	px	242	work/qa/shots/battle_map.png	window 8,160,242,32; pieces behind a name, a piece that does not fit goes to the next line	2	0	0
+battle_scene	px	234	work/qa/shots/battle_scene.png	battle window; pieces between names and numbers	2	0	0
+person	px	80	work/qa/shots/person.png	trade window 88,112,82,32; unit list: level column at 88	1	0	0
+class	px	150	work/qa/shots/class.png	status 16,40,226,160, value starts at x 72	1	0	0
+class_short	px	64	work/qa/shots/class_short.png	list behind Users: in weapon and shop windows	1	0	0
+item_name	px	104	work/qa/shots/item_name.png	shop list: reach icon and price behind it; item list: count at 136	1	0	0
+item_type	px	224	work/qa/shots/item_list.png	item list 16,72,226,152, third column	1	0	0
+item_list	px	226	work/qa/shots/item_list.png	item list 16,72,226,152	6	0	0
+item_header	px	226	work/qa/shots/item_list.png	window 16,24,226,32	2	0	0
+item_actions	px	32	work/qa/shots/item_actions.png	window 160,48,34,48	3	0	0
+item_message	px	240	work/qa/shots/item_message.png	window 8,144,242,32; pieces behind a name	2	0	0
+item_refused	px	160	work/qa/shots/item_refused.png	window 162 wide, one line	1	0	0
+item_description	px	240	work/qa/shots/item_description.png	windows 8,120,242,96, 8,104,242,112 and 8,144,242,32	2	0	0
+item_effect	px	240	work/qa/shots/item_effect.png	last line of the shop and weapon windows	1	0	0
+sell_question	px	112	work/qa/shots/sell_question.png	window 114x48; choices at 16 and 73	3	0	0
+gather	px	144	work/qa/shots/gather.png	window 56,88,146,32; choices at 24 and 104	2	0	0
+turn_banner	px	112	work/qa/shots/turn_banner.png	window 72,80,114,32	2	0	0
+chest	px	128	work/qa/shots/chest.png	window 64,80,130,32	2	0	0
+chest_gold	px	80	work/qa/shots/chest_gold.png	window 64,80,130,32, behind the amount	1	0	0
+chest_empty	px	160	work/qa/shots/chest_empty.png	window 32,80,162,16	1	0	0
+card_checking	px	192	work/qa/shots/card_checking.png	window 32,64,194,16	1	0	0
+card_missing	px	208	work/qa/shots/card_missing.png	window 24,64,210,16	1	0	0
+card_damaged	px	240	work/qa/shots/card_damaged.png	window 8,96,242,48	3	0	0
+card_format	px	224	work/qa/shots/card_format.png	window 16,64,226,48; the highlight covers the left or the right half of the third line	3	0	0
+card_formatting	px	208	work/qa/shots/card_formatting.png	window 24,96,210,16	1	0	0
+card_format_failed	px	112	work/qa/shots/card_format_failed.png	window 72,64,114,32	2	0	0
+card_no_file	px	176	work/qa/shots/card_no_file.png	window 40,64,178,32	2	0	0
+card_full	px	240	work/qa/shots/card_full.png	window 8,86,242,64	4	0	0
+card_no_room	px	240	work/qa/shots/card_no_room.png	window 8,168,242,32	2	0	0
+card_failed	px	208	work/qa/shots/card_failed.png	window 24,176,210,32	2	0	0
+card_question	px	224	work/qa/shots/card_question.png	window 16,24,226,32	2	0	0
+card_yes_no	px	96	work/qa/shots/card_question.png	window 144,72,98,16; choices at 12 and 60	1	0	0
+card_busy	px	224	work/qa/shots/card_busy.png	window 16,24,226,32	1	0	1
+card_done	px	160	work/qa/shots/card_done.png	window 48,96,162,16	1	0	0
+save_slot	px	176	work/qa/shots/save_slot.png	windows 32+6n,96+32n,178,48; stage name, then two lines the game builds	1	0	0
+setting_value	px	48	work/qa/shots/settings.png	window 48,96,178,48, value column	1	0	0
+settings	px	120	work/qa/shots/settings.png	window 48,96,178,48; value starts at 120	1	0	0
+shop	px	176	work/qa/shots/shop.png	window 8,24,242,80, lines start at x 64	1	0	0
+shop_full	px	144	work/qa/shots/shop_full.png	window 80,y,144,16	1	0	0
+shop_poor	px	128	work/qa/shots/shop_poor.png	window 88,y,128,16	1	0	0
+shop_question	px	96	work/qa/shots/shop_question.png	window 56,88,98,32; choices at 8 and 57	2	0	0
+shop_amount	px	24	work/qa/shots/shop_question.png	window 160,y,82,48 between number and price; ends with [@40], the price column	1	0	0
+stage_card	px	160	work/qa/shots/stage_card.png	window 48,80,162,32, second line	1	0	1
+stage_number	px	128	work/qa/shots/stage_card.png	window 48,80,162,32, first line	1	0	0
+unit_list	px	226	work/qa/shots/unit_list.png	window 16,56,226,168	2	0	0
+unit_header	px	226	work/qa/shots/unit_list.png	window 16,24,226,16	1	0	0
+status	px	226	work/qa/shots/class.png	window 16,40,226,160; labels end before the next column	10	0	0
+title_menu	px	80	work/qa/shots/title_menu.png	window 88,156,82,32	2	0	0
+weapon_actions	px	48	work/qa/shots/weapon_actions.png	window 160,y,50,16 or 32	1	0	0
+class_change	px	240	work/qa/shots/class_change.png	pieces of one sentence; window 16,120,242,32 (16 high in the original)	2	0	0
+weapon_users	px	240	work/qa/shots/item_description.png	windows 8,120,242,96 and 8,104,242,112	1	0	0
+weapon_header	px	160	work/qa/shots/class_short.png	window 8,104,242,112, behind a name	1	0	0
+weapon_none	px	176	work/qa/shots/weapon_none.png	window 8,24,242,64, lines start at x 64	4	0	0
+trade_question	px	240	work/qa/shots/person.png	window 8,184,242,16	1	0	0
+trade_refused	px	240	work/qa/shots/trade_refused.png	window 8,184,242,16	1	0	0
+weapon_refused	px	80	work/qa/shots/weapon_refused.png	window 82 wide, two lines	2	0	0

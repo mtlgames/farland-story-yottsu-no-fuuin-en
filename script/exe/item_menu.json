@@ -7,7 +7,7 @@
   "box": "item_type",
   "copy": 7,
   "jp": "  特殊",
-  "en": ""
+  "en": "[@180]Special"
  },
  {
   "id": "8001fc9c",
@@ -17,7 +17,7 @@
   "box": "item_type",
   "copy": 7,
   "jp": "  復活",
-  "en": ""
+  "en": "[@180]Revive"
  },
  {
   "id": "8001fca4",
@@ -27,7 +27,7 @@
   "box": "item_type",
   "copy": 7,
   "jp": "  回復",
-  "en": ""
+  "en": "[@180]Heal"
  },
  {
   "id": "8001fcb0",
@@ -36,7 +36,7 @@
   ],
   "box": "item_message",
   "jp": "は気がついた",
-  "en": ""
+  "en": " came to."
  },
  {
   "id": "8001fcc0",
@@ -45,7 +45,7 @@
   ],
   "box": "item_message",
   "jp": "を使う相手がいません",
-  "en": ""
+  "en": " can't be used on anyone."
  },
  {
   "id": "8001fcd8",
@@ -54,7 +54,7 @@
   ],
   "box": "item_message",
   "jp": "は眠ってしまった・・・",
-  "en": ""
+  "en": " fell asleep..."
  },
  {
   "id": "8001fcf0",
@@ -63,7 +63,7 @@
   ],
   "box": "item_message",
   "jp": "はちょっといい気分になった！",
-  "en": ""
+  "en": " feels rather good!"
  },
  {
   "id": "8001fd10",
@@ -78,7 +78,7 @@
    ]
   ],
   "jp": "の魔法防御力が00増えた",
-  "en": ""
+  "en": "'s Magic Defense rose by 00."
  },
  {
   "id": "8001fd28",
@@ -93,7 +93,7 @@
    ]
   ],
   "jp": "の知力が00増えた",
-  "en": ""
+  "en": "'s Intelligence rose by 00."
  },
  {
   "id": "8001fd3c",
@@ -108,7 +108,7 @@
    ]
   ],
   "jp": "の防御力が00増えた",
-  "en": ""
+  "en": "'s Defense rose by 00."
  },
  {
   "id": "8001fd50",
@@ -123,7 +123,7 @@
    ]
   ],
   "jp": "の攻撃力が00増えた",
-  "en": ""
+  "en": "'s Attack rose by 00."
  },
  {
   "id": "8001fd64",
@@ -138,7 +138,7 @@
    ]
   ],
   "jp": "の敏捷さが00増えた",
-  "en": ""
+  "en": "'s Agility rose by 00."
  },
  {
   "id": "8001fd78",
@@ -153,7 +153,7 @@
    ]
   ],
   "jp": "の体力最大値が00増えた",
-  "en": ""
+  "en": "'s maximum HP rose by 00."
  },
  {
   "id": "8001fd90",
@@ -162,7 +162,7 @@
   ],
   "box": "item_message",
   "jp": "は体力が満タンなので使えない",
-  "en": ""
+  "en": " already has full HP."
  },
  {
   "id": "8001fdb0",
@@ -177,7 +177,7 @@
    ]
   ],
   "jp": "の体力が000 回復した",
-  "en": ""
+  "en": " recovered 000 HP."
  },
  {
   "id": "8001fdc8",
@@ -187,7 +187,7 @@
   "box": "item_list",
   "copy": 27,
   "jp": "\n\n\n\n\n[x09]持ち物はありません\n\n\n\n",
-  "en": ""
+  "en": "\n\n\n\n\n[@72]No items\n\n\n\n"
  },
  {
   "id": "8001fde8",
@@ -197,7 +197,7 @@
   "box": "item_list",
   "copy": 28,
   "jp": "  名前          個数  種類 ",
-  "en": ""
+  "en": "[@16]Item[@136]Count[@180]Type"
  },
  {
   "id": "8001fe10",
@@ -216,7 +216,7 @@
    ]
   ],
   "jp": "       000/000",
-  "en": ""
+  "en": "[l7,1]000/000"
  },
  {
   "id": "8001fe20",
@@ -234,7 +234,7 @@
   ],
   "box": "item_message",
   "jp": "　",
-  "en": ""
+  "en": "\n"
  },
  {
   "id": "8001fe28",
@@ -277,7 +277,7 @@
    ]
   ],
   "jp": "道具を選んでください  0/0\n      所持金   00000ゴールド",
-  "en": ""
+  "en": "Choose an item.[@176]0/0\n[@120]Gold[@176]00000"
  },
  {
   "id": "800949dc",
@@ -293,16 +293,16 @@
    ]
   ],
   "jp": "道具はありません          \n      所持金   00000ゴールド",
-  "en": ""
+  "en": "You have no items.\n[@120]Gold[@176]00000"
  },
  {
   "id": "80094a14",
   "refs": [
    "C80032f80"
   ],
-  "box": "item_header",
+  "box": "item_actions",
   "jp": "使う見る売る",
-  "en": ""
+  "en": "Use\nLook\nSell"
  },
  {
   "id": "80094a24",
@@ -312,7 +312,7 @@
    "C80034134+0",
    "C80034370+0"
   ],
-  "box": "item_header",
+  "box": "sell_question",
   "numbers": [
    [
     0,
@@ -320,15 +320,15 @@
    ]
   ],
   "jp": "0000ｺﾞｰﾙﾄﾞです\n 売りますか？  は い  いいえ",
-  "en": ""
+  "en": "0000 Gold.\nSell it?\n[@16]Yes[@73]No"
  },
  {
   "id": "80094a50",
   "refs": [
    "C8003417c"
   ],
-  "box": "item_header",
+  "box": "item_refused",
   "jp": "その道具は売れません",
-  "en": ""
+  "en": "That can't be sold."
  }
 ]

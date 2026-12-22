@@ -4,50 +4,50 @@
   "refs": [
    "P80098128"
   ],
-  "box": "settings",
+  "box": "setting_value",
   "copy": 6,
   "jp": " ＯＮ ",
-  "en": ""
+  "en": "[_]On"
  },
  {
   "id": "80021500",
   "refs": [
    "P80098124"
   ],
-  "box": "settings",
+  "box": "setting_value",
   "copy": 6,
   "jp": "ＯＦＦ",
-  "en": ""
+  "en": "[_]Off"
  },
  {
   "id": "80021508",
   "refs": [
    "P80098134"
   ],
-  "box": "settings",
+  "box": "setting_value",
   "copy": 6,
   "jp": " 遅い ",
-  "en": ""
+  "en": "[_]Slow"
  },
  {
   "id": "80021510",
   "refs": [
    "P80098130"
   ],
-  "box": "settings",
+  "box": "setting_value",
   "copy": 6,
   "jp": " 普通 ",
-  "en": ""
+  "en": "[_]Normal"
  },
  {
   "id": "80021518",
   "refs": [
    "P8009812c"
   ],
-  "box": "settings",
+  "box": "setting_value",
   "copy": 6,
   "jp": " 速い ",
-  "en": ""
+  "en": "[_]Fast"
  },
  {
   "id": "80021520",
@@ -67,7 +67,7 @@
   "box": "settings",
   "copy": 89,
   "jp": "高速モード    ",
-  "en": ""
+  "en": "Fast Mode"
  },
  {
   "id": "80098104",
@@ -77,7 +77,7 @@
   "box": "settings",
   "copy": 14,
   "jp": "バトルアニメ  ",
-  "en": ""
+  "en": "Battle Animation"
  },
  {
   "id": "80098114",
@@ -87,6 +87,6 @@
   "box": "settings",
   "copy": 14,
   "jp": "メッセージ速度",
-  "en": ""
+  "en": "Message Speed"
  }
 ]

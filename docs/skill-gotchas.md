@@ -27,4 +27,13 @@ One line each: the skill reference file it belongs in, then the fact. A retro gr
 - `platform-ps1.md`: a jump table entry can start with a 00 byte (`80036B00`); test for a pointer before skipping zeros, or the rest of the table reads as a string.
 - `pipeline.md` §Extract: find the game's number writer and fixed-length copy routine and list all their calls: that gives every digit offset and every silent length limit at once, and a test can demand that no call is left unexplained.
 - `translation.md`: event files that store a portrait before each line give the speaker for free: hash the portraits, look at one contact sheet beside sample lines, and name them once.
+- `platform-ps1.md`: free RAM behind the BSS can be loaded with the program: lengthen the PS-X EXE (t_size) up to it. The start code clears the BSS anyway, `SYSTEM.CNF` finds the file by name, and no loader hook is needed.
+- `platform-ps1.md`: games that copy names into fixed columns and size windows by strlen: put a 3-byte token in the buffer that the printer expands, padded to the cells the text covers. No name is cut and no buffer or window code changes. A token padded inside a list row can still overrun the row's buffer: log each text's length in memory, not only its pixels.
+- `platform-ps1.md`: armips `equ` names and labels share one namespace without regard to case: `ITEM_TEXT equ` and `item_text:` collide with a misleading parse error.
+- `platform-ps1.md`: run new engine routines under Unicorn in a unit test. It raises on unaligned loads, which PCSX-Redux's recompiler lets pass.
+- `emulator-qa.md` §Debug tool: scene checks that look for Japanese bytes, string addresses or fixed boot frames break on the English build. Key them on the window's position and wait for the title menu's own text.
+- `translation.md`: the Write tool strips blanks at line ends too, so TSV texts such as "Stage " lose theirs. Give the script a visible code for an edge blank.
 - `emulator-qa.md` §Debug tool: quick warp before any debug tool exists: from a Lua frame hook, overwrite the New Game event's script pointer with another event's.
+- `pipeline.md` §Marker: put a glyph torture line in the marker build, and test the hooked printer with every character. A MIPS delay slot (`beq a, b, x` / `li b, ..`) sent "/" to the game's code, which looked right in the menu font and was blank only in the dialogue font.
+- `pipeline.md` §Marker: a print call that doesn't clear its window can depend on the Japanese filling the row (the overflow turned the page). A shorter English prompt leaves the cursor in the middle, and the next text starts there.
+- `emulator-qa.md` §Hooks: `emu.py --var` refuses the names of driver globals (`SHOTS`); the run ends at once without a picture, so read its last line.

@@ -55,11 +55,10 @@ characters call each other). It is who is *shown*: エレノア first appears di
   string: field `refs`. Three strings are reached only through the address of their number, minus a constant (`+n`).
 - A register keeps its `lui` value until something else is loaded into it. The phase-1 list ignored that and had 60
   false references, 4 of them to `8002000C`: patching those would have broken code.
-- The event player opens an EVE by id and walks chunks, so lines may grow freely (below 256 bytes, see next).
+- The event player opens an EVE by id and walks chunks, so lines may grow freely (below 768 bytes, see next).
 
-**Fixed sizes to respect**
-- Event line buffer: 256 bytes incl. NUL (context + 5A). The longest original is 217. English lines above 255 bytes
-  need a larger buffer or a split.
+**Fixed sizes in the original** (what the engine does about them: [engine.md](engine.md))
+- Event line buffer: 256 bytes incl. NUL (context + 5A). The engine reads lines into its own, 768 bytes.
 - **Numbers written into strings.** `80040220(where, value, digits)` writes digits (negative count: blanks instead of
   leading zeros). 30 of its 68 calls write at a fixed byte offset inside 15 strings: field `numbers`, call addresses in
   `NUMBERS` in `tools/script.py` (test: all 68 calls accounted for). If the number moves in the English, patch the
@@ -81,7 +80,7 @@ characters call each other). It is who is *shown*: エレノア first appears di
   | the settings rows, `アーク達の行動`, chest messages | 6-32 | see `COPY` in `tools/script.py` |
 
 - The unbounded pair is `8005AD38(to, from)`, which appends and returns the end, and `8005AD70`. Status screen,
-  save slots and unit list use it. Their buffers' sizes are **not measured** yet: phase 5.
+  save slots and unit list use it. The unit list's buffer `800B3C28` has 328 bytes, the class change's `800B3D74` 32.
 - Messages put a name first and the particle phrase after it (`は眠ってしまった`), as separate strings. English word
   order still works for most ("X fell asleep"); the "使った" forms need a look.
 - L and R overlays hold the same strings, and some fighters share attacks: `script/battle.json` has each text once with
@@ -106,16 +105,13 @@ read by the console's own card screen: keep it Shift-JIS full-width.
   | 1 | `80091CE8`, 7 wide | console BIOS | 7 / 16 |
   | 2 | none | EXE: `8007F110` non-kanji, `80081E18` kanji, 11 rows | 8 / 12 |
 
-- ASCII `21-7E` already prints in fonts 0 and 1, so English shows with no engine work, 8 pixels per letter.
-  A proportional font means changing the advance in `80028704` / `80027B8C` and giving font 2 (dialogue) one-byte
-  glyphs. That is the phase-5 spike.
+- ASCII `21-7E` prints in fonts 0 and 1 of the original, 8 pixels per letter; font 2 has no one-byte glyphs. The engine
+  replaces both.
 
 ## Boxes
-| Group | Rect | Cells | State |
-|---|---|---|---|
-| Event dialogue | x 70, y 32 or 144, 116 x 66 px, font 2 | 9 x 4 | verified, `work/qa/can_a/f009000.png`. The screen is 256 px wide with a portrait on each side |
-| Stage card, status, item, shop, card and battle messages | | | not measured: phase 5 (`boxes.py`) |
+`docs/boxes.tsv` has every box with its pixels, lines and a shot; field `box` in `script/` names the box of a string.
+`tools/boxes_check.py` holds the English to it. `tools/debug/warp.lua` logs the box of every string a run prints.
 
-116 px is about 19 letters of a 6-pixel proportional font, ~77 letters a page. The average line is 20 Japanese
-characters (about 45 English letters), so most fit one page, the longest need `/c` pages. Lines are voiced and timed
-with `/kN/`: English pages must keep each line's total time.
+Dialogue: 113 pixels are about 24 letters, a page about 115. The average line is 20 Japanese characters (about 45 English
+letters), so most fit one page, the longest need `[c]` pages. Lines are voiced and timed with `[kN]`: English pages must
+keep each line's total time.

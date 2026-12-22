@@ -6,7 +6,7 @@
   ],
   "box": "gather",
   "jp": "集合をかけますか？ 　はい　 いいえ ",
-  "en": ""
+  "en": "Gather everyone here?\n[@24]Yes[@104]No"
  },
  {
   "id": "800206f0",
@@ -16,7 +16,7 @@
   "box": "turn_banner",
   "copy": 6,
   "jp": "ターン",
-  "en": ""
+  "en": "Turn"
  },
  {
   "id": "800206f8",
@@ -39,7 +39,7 @@
   "box": "turn_banner",
   "copy": 14,
   "jp": "  魔軍の行動  ",
-  "en": ""
+  "en": "[_]Demons' move"
  },
  {
   "id": "8002070c",
@@ -49,7 +49,7 @@
   "box": "turn_banner",
   "copy": 14,
   "jp": "アーク達の行動",
-  "en": ""
+  "en": "[_]Arc's move"
  },
  {
   "id": "800207f8",
@@ -58,7 +58,7 @@
   ],
   "box": "chest",
   "jp": "宝箱をみつけた！",
-  "en": ""
+  "en": "Found a treasure chest!"
  },
  {
   "id": "8002080c",
@@ -68,7 +68,7 @@
   "box": "chest",
   "copy": 16,
   "jp": "を手に入れた",
-  "en": ""
+  "en": "\nobtained!"
  },
  {
   "id": "8002081c",
@@ -78,17 +78,17 @@
   "box": "chest",
   "copy": 32,
   "jp": "しかし、これ以上持てない",
-  "en": ""
+  "en": "But you can't carry\nany more."
  },
  {
   "id": "80020838",
   "refs": [
    "C8003ff30"
   ],
-  "box": "chest",
+  "box": "chest_gold",
   "copy": 8,
   "jp": "ＧＯＬＤ",
-  "en": ""
+  "en": " Gold"
  },
  {
   "id": "80020844",
@@ -98,15 +98,15 @@
   "box": "chest",
   "copy": 16,
   "jp": "     手に入れた",
-  "en": ""
+  "en": "obtained!"
  },
  {
   "id": "80020854",
   "refs": [
    "C800400ec"
   ],
-  "box": "chest",
+  "box": "chest_empty",
   "jp": "宝箱はからっぽだった",
-  "en": ""
+  "en": "The chest was empty."
  }
 ]

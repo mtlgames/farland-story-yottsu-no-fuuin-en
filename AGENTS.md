@@ -3,11 +3,12 @@
 Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.json; other agents: `~/.claude/plugins/marketplaces/retro-translation/skills/translate-retro-game/SKILL.md`; the skill directory is what `python tools/skill.py` prints). Read it before ROM, text or QA work. One-time after cloning: `git config core.hooksPath tools/hooks`.
 
 ## Commands (run from repo root)
-- Build:    `python -X utf8 tools/build.py`        -> build/farland_en.bin + .cue (checks the dump against `rom.sha1` first; `--identity` packs without edits and compares)
+- Build:    `python -X utf8 tools/build.py`        -> build/farland_en.bin + .cue (checks the dump against `rom.sha1` first; `--identity` packs without edits and compares; `--markers` makes build/markers.cue, where every untranslated string shows its id)
 - Check:    `python -X utf8 tools/check.py`  (every `tests/test_*.py` + text lint, run side by side; the pre-commit hook runs this; add test names to run only those)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/farland_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke` (ends on the title menu)
 - Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/farland_en.cue --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='name'" --frames 4000 --sheet` (scenes: `tools/debug/scenes.tsv`; string viewer, save editor and how it works: `docs/re/debug.md`; never ask the user to play to a scene)
 - Scenes:   `python -X utf8 tools/scenes.py` (proves every warp and edited save; states and shots in `work/states/`; about 15 min when `warp.lua` changed, else under a minute; `--only REGEX` for a few)
+- Boxes:    `python -X utf8 tools/box_shots.py` (after `build.py --markers`: one picture per text box in `work/qa/shots/`; about 10 min; compare with the original's in `work/states/`), then `python -X utf8 tools/boxes_check.py --shots`
 - Release:  `python -X utf8 tools/release.py --version X.Y` (xdelta patch against track 1 + verify; written in phase 9; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 - Setup:    `python -X utf8 tools/doctor_check.py` (phase-0 check)
@@ -16,7 +17,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Original disc: `rom/Farland Story - Yottsu no Fuuin (Japan).cue` + 5 `(Track N).bin` files (gitignored; SHA-1s in `rom.sha1`, checked by `tools/check_rom.py`). Track 1 is the data track (MODE2/2352, boots `SLPS_007.97`); tracks 2-5 are CD audio.
 - Emulator: this repo's own PCSX-Redux in `tools/pcsx/` (release `qa-2`, https://github.com/mtlgames/pcsx-redux/releases/download/qa-2/pcsx-redux-qa-70bd9f85-win64.zip; gitignored), BIOS `tools/bios/scph5500.bin`; its default settings work. Disc tools: `tools/mkpsxiso/` (v2.30), `tools/armips/` (v0.11.0), `tools/xdelta3/` (v3.1.0). Refetch any with the skill's `fetch_emu.py`; versions in `tools/*/SOURCE.txt`.
 - Savestates: `work/states/`. Proof shots: `work/qa/shots/`; `docs/screenshots/` holds only the 4 project-page images.
-- Text: `script/*.json`, one entry per string; fields and dump command in the head of `tools/script.py` (a re-dump keeps the English). Glossary: `glossary.md`. RE notes index: `docs/re/README.md`. Fonts and their licences: `docs/fonts.md`.
+- Text: `script/*.json`, one entry per string; fields and commands (dump, enter a TSV) in the head of `tools/script.py`. Codes of the English: head of `tools/english.py`. Limits per box: `docs/boxes.tsv`, checked by `tools/boxes_check.py`. Glossary: `glossary.md`. RE notes index: `docs/re/README.md`. Fonts and their licences: `docs/fonts.md`.
 
 ## Rulings
 - Edit source files (.py .lua .asm .tbl .json) only with the file-edit tool; scripts here read and analyse, never `.replace()` and write back.

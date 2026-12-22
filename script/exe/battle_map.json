@@ -6,7 +6,7 @@
   ],
   "box": "battle_map",
   "jp": "の回復魔法！",
-  "en": ""
+  "en": " casts healing magic![sp]"
  },
  {
   "id": "80021534",
@@ -15,7 +15,7 @@
   ],
   "box": "battle_map",
   "jp": "は行動力を回復した！",
-  "en": ""
+  "en": " can act again!"
  },
  {
   "id": "8002154c",
@@ -24,7 +24,7 @@
   ],
   "box": "battle_map",
   "jp": "は気がついた！！",
-  "en": ""
+  "en": " came to!!"
  },
  {
   "id": "80021560",
@@ -33,7 +33,7 @@
   ],
   "box": "battle_map",
   "jp": "は体力を",
-  "en": ""
+  "en": " recovered[sp]"
  },
  {
   "id": "8002156c",
@@ -42,7 +42,7 @@
   ],
   "box": "battle_map",
   "jp": " 回復した\n",
-  "en": ""
+  "en": " HP.\n"
  },
  {
   "id": "80021578",
@@ -51,7 +51,7 @@
   ],
   "box": "battle_map",
   "jp": "は全快した！！",
-  "en": ""
+  "en": " is fully healed!!"
  },
  {
   "id": "80021588",
@@ -79,7 +79,7 @@
   ],
   "box": "battle_map",
   "jp": "の攻撃！",
-  "en": ""
+  "en": " attacks!"
  },
  {
   "id": "8002159c",
@@ -88,7 +88,7 @@
   ],
   "box": "battle_map",
   "jp": "は攻撃をかわした！",
-  "en": ""
+  "en": " dodged the attack!"
  },
  {
   "id": "800215b0",
@@ -97,7 +97,7 @@
   ],
   "box": "battle_map",
   "jp": "ｸﾘﾃｨｶﾙﾋｯﾄ!! ",
-  "en": ""
+  "en": "Critical hit!![sp]"
  },
  {
   "id": "800215c0",
@@ -107,7 +107,10 @@
   ],
   "box": "battle_map",
   "jp": "は\n",
-  "en": ""
+  "en": " took\n",
+  "en_at": {
+   "C8004d20c": " gained\n"
+  }
  },
  {
   "id": "800215c4",
@@ -116,7 +119,7 @@
   ],
   "box": "battle_map",
   "jp": "のダメージを受けた！",
-  "en": ""
+  "en": " damage!"
  },
  {
   "id": "800215dc",
@@ -125,7 +128,7 @@
   ],
   "box": "battle_map",
   "jp": "は力尽きた！",
-  "en": ""
+  "en": " has fallen!"
  },
  {
   "id": "800215ec",
@@ -134,7 +137,7 @@
   ],
   "box": "battle_map",
   "jp": "の体力\n",
-  "en": ""
+  "en": "'s HP\n"
  },
  {
   "id": "800215f4",
@@ -152,7 +155,7 @@
   ],
   "box": "battle_map",
   "jp": "の経験値を得た",
-  "en": ""
+  "en": " experience!"
  },
  {
   "id": "8002160c",
@@ -161,7 +164,7 @@
   ],
   "box": "battle_map",
   "jp": "はレベルが",
-  "en": ""
+  "en": " reached level[sp]"
  },
  {
   "id": "80021618",
@@ -170,7 +173,7 @@
   ],
   "box": "battle_map",
   "jp": "になった\n",
-  "en": ""
+  "en": "!\n"
  },
  {
   "id": "80021624",
@@ -179,7 +182,7 @@
   ],
   "box": "battle_map",
   "jp": "体力の上限が",
-  "en": ""
+  "en": "Maximum HP rose by[sp]"
  },
  {
   "id": "80021634",
@@ -193,7 +196,7 @@
   ],
   "box": "battle_map",
   "jp": "上がった",
-  "en": ""
+  "en": "."
  },
  {
   "id": "80021640",
@@ -202,7 +205,7 @@
   ],
   "box": "battle_map",
   "jp": "攻撃力が",
-  "en": ""
+  "en": "Attack rose by[sp]"
  },
  {
   "id": "8002164c",
@@ -211,7 +214,7 @@
   ],
   "box": "battle_map",
   "jp": "防御力が",
-  "en": ""
+  "en": "Defense rose by[sp]"
  },
  {
   "id": "80021658",
@@ -220,7 +223,7 @@
   ],
   "box": "battle_map",
   "jp": "知力が",
-  "en": ""
+  "en": "Intelligence rose by[sp]"
  },
  {
   "id": "80021660",
@@ -229,7 +232,7 @@
   ],
   "box": "battle_map",
   "jp": "魔法防御力が",
-  "en": ""
+  "en": "Magic Defense rose by[sp]"
  },
  {
   "id": "80021670",
@@ -238,7 +241,7 @@
   ],
   "box": "battle_map",
   "jp": "敏捷さが",
-  "en": ""
+  "en": "Agility rose by[sp]"
  },
  {
   "id": "8002167c",
@@ -247,7 +250,7 @@
   ],
   "box": "battle_map",
   "jp": "を得た！",
-  "en": ""
+  "en": " obtained!"
  },
  {
   "id": "80021688",
@@ -256,6 +259,6 @@
   ],
   "box": "battle_map",
   "jp": "ＧＯＬＤを得た！",
-  "en": ""
+  "en": " Gold obtained!"
  }
 ]

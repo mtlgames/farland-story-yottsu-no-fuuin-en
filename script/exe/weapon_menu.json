@@ -6,7 +6,7 @@
   ],
   "box": "weapon_actions",
   "jp": "はずす",
-  "en": ""
+  "en": "Remove"
  },
  {
   "id": "80021420",
@@ -15,7 +15,7 @@
   ],
   "box": "weapon_actions",
   "jp": " 装備 ",
-  "en": ""
+  "en": "[_]Equip"
  },
  {
   "id": "80021428",
@@ -24,7 +24,7 @@
   ],
   "box": "weapon_actions",
   "jp": " 売る ",
-  "en": ""
+  "en": "[_]Sell"
  },
  {
   "id": "80021430",
@@ -34,7 +34,7 @@
   "box": "class_change",
   "copy": 2,
   "jp": "は",
-  "en": ""
+  "en": "'s class is now[sp]"
  },
  {
   "id": "80021434",
@@ -44,7 +44,7 @@
   "box": "class_change",
   "copy": 8,
   "jp": "になった",
-  "en": ""
+  "en": "!"
  },
  {
   "id": "80021440",
@@ -108,7 +108,7 @@
   "box": "weapon_users",
   "copy": 30,
   "jp": "全員が使えます",
-  "en": ""
+  "en": "Anyone can use this."
  },
  {
   "id": "80023908",
@@ -118,7 +118,7 @@
   "box": "weapon_users",
   "copy": 30,
   "jp": "誰も使えません",
-  "en": ""
+  "en": "No one can use this."
  },
  {
   "id": "80023918",
@@ -127,7 +127,7 @@
   ],
   "box": "weapon_users",
   "jp": "が使えます",
-  "en": ""
+  "en": "Users:[sp]"
  },
  {
   "id": "80098018",
@@ -136,7 +136,7 @@
   ],
   "box": "weapon_header",
   "jp": "の武器を選んで下さい",
-  "en": ""
+  "en": ": choose a weapon."
  },
  {
   "id": "80098030",
@@ -144,9 +144,9 @@
    "C8004b088",
    "C8004bac0"
   ],
-  "box": "weapon_header",
+  "box": "weapon_none",
   "jp": "\n武器を持っていません\n\n",
-  "en": ""
+  "en": "\n[_]No weapons\n\n"
  },
  {
   "id": "80098048",
@@ -154,18 +154,18 @@
    "C8004a634",
    "C8004ab98"
   ],
-  "box": "weapon_header",
+  "box": "trade_question",
   "jp": " 交換する武器を選んでください ",
-  "en": ""
+  "en": "[_]Choose a weapon to trade."
  },
  {
   "id": "80098068",
   "refs": [
    "C8004a9cc"
   ],
-  "box": "weapon_header",
+  "box": "trade_refused",
   "jp": "聖剣は渡せません！！",
-  "en": ""
+  "en": "The Holy Sword can't be given away!!"
  },
  {
   "id": "80098080",
@@ -173,7 +173,7 @@
    "C8004b6b8",
    "C8004b6b8+0"
   ],
-  "box": "weapon_header",
+  "box": "sell_question",
   "numbers": [
    [
     0,
@@ -181,15 +181,15 @@
    ]
   ],
   "jp": "0000ｺﾞｰﾙﾄﾞです   売りますか？\n は い  いいえ",
-  "en": ""
+  "en": "0000 Gold.\nSell it?\n[@16]Yes[@73]No"
  },
  {
   "id": "800980b0",
   "refs": [
    "C8004b6d0"
   ],
-  "box": "weapon_header",
+  "box": "weapon_refused",
   "jp": "その武器は売れません",
-  "en": ""
+  "en": "That can't\nbe sold."
  }
 ]

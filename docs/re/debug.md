@@ -12,8 +12,12 @@ be read as pseudo-C with `python -X utf8 tools/decomp.py ADDR`.
 | Lines of any EVE file in the dialogue box | `SCENE='eve'`, `EVE='0:4,57:2'` (event number : number of lines; 0 = `ST01A`); shots `eve0001.png`.. |
 | Edited saves | `python -X utf8 tools/debug/save.py show|set|fixtures`; load one with `--sav CARD --route tools/routes/load.txt` |
 
-`OUT/text.tsv` of every run lists each string the game started to print: frame, address, bytes. Other variables: `GOD=1`,
-`FAST=1`, `HOLD=1`, `STAGE=n` (see the head of `warp.lua`). Scene names: `tools/debug/scenes.tsv`; `tests/test_debug.py`
+The warp runs on the original, the English and the marker disc alike (`scenes.py --rom build/markers.cue --out
+work/qa/markers`): scenes are proven by the game's state, the position of a window, or a phrase given in both languages.
+
+`OUT/text.tsv` of every run lists each string the game started to print: frame, address, bytes (the engine's tokens written
+out), box, start column, font and line height, length in memory. Other variables: `GOD=1`, `FAST=1`, `HOLD=1`, `STAGE=n`,
+`TEXTSHOT=n` (see the head of `warp.lua`). Scene names: `tools/debug/scenes.tsv`; `tests/test_debug.py`
 derives the stages, events, shops and classes from the game's tables and fails when one is missing from the list.
 
 ## How the warp works
@@ -35,6 +39,10 @@ derives the stages, events, shops and classes from the game's tables and fails w
   hands on unit 65535 and the game crashes (event 57).
 - **A line or not.** 68 events show no text (`SILENT` in `warp.lua`, checked against the disc by the test): movies, staging,
   and 44 shop greetings that are voice only. Every other event must show a line of its own file to pass.
+- **Memory card messages.** `80067EB4` tells how the card is: -1 fails, 0 fine, 1 not formatted, 2 none, 3 no room. The
+  `card_*` scenes make it return a constant, so the game shows its own window without a special card. `80067DE0` formats,
+  `80067814` looks for a free block, `80044BEC` is the status call while writing.
+- **Refusals.** The holy sword (item 25) and key items (37) have price 0: can't be sold; item 25 can't be traded either.
 - **Winning a stage.** Op 38 sets the win flag `800BC454`. Scripts stop the music with op 1E first; without that the
   loader `80040FC8` waits forever.
 

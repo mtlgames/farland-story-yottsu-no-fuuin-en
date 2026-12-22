@@ -60,7 +60,7 @@ class ScriptTest(unittest.TestCase):
         self.assertEqual((len(ids), len(set(ids))), (2046, 2046))
 
     def test_japanese_rebuilds_every_file(self):
-        files = self.s.game_files(self.s.load(), "jp")
+        files = self.s.original_files(self.s.load())
         self.assertEqual(len(files), 133 + 46 + 1)       # events, 23 fighters' overlays (left and right), the EXE
         for name, data in files.items():
             self.assertEqual(data, self.s.original(name), name)
@@ -81,9 +81,9 @@ class ScriptTest(unittest.TestCase):
         new = eve_parse(self.s.game_files({"eve/ST01A.json": rows})[path])
         old = eve_parse(self.s.original(path))
         texts = [d for kind, _, d, _ in new if kind == 3]
-        self.assertEqual((texts[0], texts[-1]), (b"A line " * 30 + b"\0", b"x\0"))
+        self.assertEqual((texts[0], texts[-1]), (b"A\x1cline\x1c" * 30 + b"\0", b"x\0"))
         self.assertEqual([c[:3] for c in new if c[0] != 3], [c[:3] for c in old if c[0] != 3])
-        rows[0]["en"] = "x" * 256
+        rows[0]["en"] = "x" * 768
         with self.assertRaises(ValueError):
             self.s.game_files({"eve/ST01A.json": rows})
 

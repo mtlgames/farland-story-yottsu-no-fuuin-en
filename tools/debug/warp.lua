@@ -2,12 +2,13 @@
 --   emu.py CUE --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='st05'" --frames 4000 --sheet
 --   options, each --var NAME=1: GOD (the party's HP stays full), FAST (text appears at once), HOLD (after the scene is
 --   reached, keep pressing circle: plays the rest of an event or a menu). STAGE=n: map and party for menus, battles
---   and the viewer (0-24, default 5).
+--   and the viewer (0-24, default 5). TEXTSHOT=n: a shot n frames after each text began, unless the next one came first.
 -- Scenes: the names in tools/debug/scenes.tsv; plus the string viewer, which shows any text in the game's own window:
 --   SCENE='view'  VIEW='80020288,80021044,=hex bytes'  addresses of EXE strings, or raw Shift-JIS after "="
 --   SCENE='eve'   EVE='1,2,40'                         EVE files (event numbers: 0 = ST01A) in the dialogue boxes
 -- Proof: PROOF (800E7FF0) is 1 while the scene's own check holds on the game's state. scenes.tsv tests that byte.
--- OUT/text.tsv: every string the game starts to print: frame, address, bytes in hex.
+-- OUT/text.tsv: every string the game starts to print: frame, address, bytes in hex, its box (x,y,w,h), and where its
+-- lines start, its font and line height, and its length in memory (the engine's tokens are 3 bytes; shown here in full).
 local PROOF = 0x800E7FF0
 local HOOK, IDX, FROM, TO, RING = 0x800E7000, 0x800E7100, 0x800E7108, 0x800E710C, 0x800E7200 -- free RAM (files.md)
 local SCRATCH = 0x800E7A00 -- viewer text, synthetic scripts (up to 5F0 bytes)
@@ -44,12 +45,13 @@ local function install()
   w32(0x80042A20, 0x1000001E) -- stage load: always place the developers' party of UNI_STAR.UNT, not the saved one
   local first, second = r32(0x800297C0), r32(0x800297C4)
   local code = { 0x3C18800E, 0x8F027108, 0x8F19710C, 0, 0x10400004, 0, 0x14A20002, 0, 0x03202821, 0x8F197100, 0,
-                 0x332201FF, 0x00021080, 0x00581021, 0xAC457200, 0x27390001, 0xAF197100, first, second, 0x0800A5F2, 0 }
+                 0x332200FF, 0x000210C0, 0x00581021, 0xAC457200, 0xAC447204, 0x27390001, 0xAF197100, first, second,
+                 0x0800A5F2, 0 }
   for i = IDX, PROOF + 15, 4 do w32(i, 0) end
   for i, w in ipairs(code) do w32(HOOK + 4 * (i - 1), w) end
   local b1, b2 = r32(0x80056AAC), r32(0x80056AB0) -- the battle window starts its strings here (a0)
-  for i, w in ipairs({ 0x3C18800E, 0x8F197100, 0, 0x332201FF, 0x00021080, 0x00581021, 0xAC447200, 0x27390001,
-                       0xAF197100, b1, b2, 0x08015AAD, 0 }) do w32(HOOK + 0x80 + 4 * (i - 1), w) end
+  for i, w in ipairs({ 0x3C18800E, 0x8F197100, 0, 0x332200FF, 0x000210C0, 0x00581021, 0xAC447200, 0xAC407204,
+                       0x27390001, 0xAF197100, b1, b2, 0x08015AAD, 0 }) do w32(HOOK + 0x80 + 4 * (i - 1), w) end
   w32(0x80056AB0, 0)
   w32(0x80056AAC, 0x08039C20)
   w32(0x800297C4, 0)
@@ -60,21 +62,33 @@ end
 local function read_log(n)
   local idx = r32(IDX)
   while log_at < idx do
-    local a = r32(RING + 4 * (log_at % 512))
+    local a, o = r32(RING + 8 * (log_at % 256)), r32(RING + 8 * (log_at % 256) + 4)
     log_at = log_at + 1
-    local s = cstr(a)
+    local s = cstr(a, 800):gsub("[\29\30]([\128-\255])([\128-\255])", function(h, l) -- the English engine's tokens
+      return cstr(0x800E0000 + 4 * (h:byte() % 128 * 128 + l:byte() % 128))
+    end):gsub("\27", ""):gsub("\28", " ")
     shown[a], last_text = n, n
-    texts[#texts + 1] = { a = a, s = s, n = n }
-    textf:write(string.format("%d\t%08x\t%s\n", n, a, hex(s)))
+    if o == 0 then o = 0x800DDED0 end -- the battle window's text object
+    texts[#texts + 1] = { a = a, s = s, n = n, x = s16(o + 0x12), y = s16(o + 0x14) }
+    textf:write(string.format("%d\t%08x\t%s\t%d,%d,%d,%d\t%d,%d,%d\t%d\n", n, a, hex(s), s16(o + 0x12), s16(o + 0x14),
+      s16(o + 0x16), s16(o + 0x18), s16(o + 0x1E), r8(o + 0x29), r8(o + 0x2A), #cstr(a, 800)))
   end
 end
 local function text_since(n0) -- a string was started after frame n0
   return last_text > n0
 end
-local function saw(bytes, n0) -- a string holding these bytes was started after frame n0
+local function saw(want, n0) -- a string holding one of "<Shift-JIS hex>|<English, lower case>" was started after frame n0
+  local jp, en = want:match("(.*)|(.*)")
   for i = #texts, 1, -1 do
     if texts[i].n <= n0 then return false end
-    if texts[i].s:find(bytes, 1, true) then return true end
+    if texts[i].s:find(unhex(jp), 1, true) or texts[i].s:lower():find(en, 1, true) then return true end
+  end
+  return false
+end
+local function window(x, y, n0) -- a string was started after frame n0 in the window at x, y (the same on every build)
+  for i = #texts, 1, -1 do
+    if texts[i].n <= (n0 or 0) then return false end
+    if texts[i].x == x and texts[i].y == y then return true end
   end
   return false
 end
@@ -110,7 +124,9 @@ local function player_turn() return r8(STATE) == 4 and r8(SUB) == 0 and not scri
 
 local function title_menu()
   while frame < 1200 do coroutine.yield() end
-  tap("start", 195); tap("start", 120)
+  -- not by the clock: how long the program takes to load differs between discs
+  tap_until("the title menu", "start", function() return window(88, 156) end, 1500, 100)
+  idle(60)
 end
 local function new_game() title_menu(); tap("up", 60); tap("circle", 5) end
 
@@ -188,7 +204,7 @@ local function play(s, before)
   stage(s)
   skip_event()
   if before then before() end
-  tap_until("the player's turn", "circle", function() return r8(STATE) >= 3 end)
+  tap_until("the player's turn", "circle", function() return r8(STATE) >= 3 end, 6000)
   wait("the player's turn", player_turn)
   idle(40)
 end
@@ -332,7 +348,7 @@ local home = STAGE or 5
 S.title = function() title_menu(); check = function() return shown[0x800BC354] ~= nil or last_text > 0 end end
 S.title_load = function()
   title_menu(); tap("circle", 300)
-  check = function() return shown[0x80020F90] ~= nil end -- "checking the memory card"
+  check = function() return window(32, 64) end -- "checking the memory card"
 end
 S.movie_op = function() -- the opening movie: leave the logo alone
   while frame < 2000 do coroutine.yield() end
@@ -357,10 +373,10 @@ local function silent(ev)
   for a, b in SILENT:gmatch("(%d+)-(%d+)") do if ev >= tonumber(a) and ev <= tonumber(b) then return true end end
   return false
 end
-local function line_since(n0) -- a line of an EVE file (they are loaded to the heap), not a banner or a menu
+local function line_since(n0) -- a line of an EVE file (their two windows stand at x 70), not a banner or a menu
   for i = #texts, 1, -1 do
     if texts[i].n <= n0 then return false end
-    if texts[i].a >= 0x800F1000 then return true end
+    if texts[i].x == 70 then return true end
   end
   return false
 end
@@ -450,8 +466,8 @@ menu("menu_gather", function() unit_menu(); pick(9, 0x6E); check = function() re
 menu("menu_warp", function() unit_menu(); pick(8, 0x64); check = function() return r8(MENU) == 0x65 end end)
 menu("menu_system", function() system_menu(); check = function() return r8(SYS) == 1 end end)
 menu("unit_list", function() system_menu(); sys(1, 0x14); check = function() return r8(0x80097FD4) == 10 end end)
-menu("sys_save", function() system_menu(); sys(2, 0x1E); idle(300); check = function() return shown[0x80020F90] and r8(SYS) == 0x1F end end)
-menu("sys_load", function() system_menu(); sys(3, 0x28); idle(300); check = function() return shown[0x80020F90] and r8(SYS) == 0x29 end end)
+menu("sys_save", function() system_menu(); sys(2, 0x1E); idle(300); check = function() return window(32, 64) and r8(SYS) == 0x1F end end)
+menu("sys_load", function() system_menu(); sys(3, 0x28); idle(300); check = function() return window(32, 64) and r8(SYS) == 0x29 end end)
 menu("settings", function() system_menu(); sys(4, 0x32); check = function() return r8(SYS) == 0x32 and r8(0x80098138) == 1 end end)
 menu("full_map", function() system_menu(); sys(5, 0x3C); check = function() return r8(SYS) == 0x3C end end)
 menu("status_enemy", function() -- the cursor's cell says it holds the first enemy
@@ -489,16 +505,88 @@ menu("save_done", function()
   tap("circle", 5); idle(500)
   check = function() return text_since(n0) end
 end)
+menu("save_list", function() -- the list with a used file: save, then open "load"
+  system_menu(); sys(2); idle(300); tap("circle", 120); tap("circle", 5); idle(500); tap("circle", 60)
+  wait("the map", player_turn, 600)
+  system_menu(); sys(3, 0x28)
+  local n0 = frame; idle(300)
+  check = function() return window(16, 24, n0) end
+end)
+-- refusals
+menu("weapon_none", function()
+  for k = 1, 4 do w8(U(0) + 7 + k, 0) end
+  unit_menu(); pick(4, 0x3C)
+  check = function() return window(8, 24) end
+end)
+local function refused(name, open, setup, keys) -- open a menu, change what it works with, press the keys
+  S[name] = function()
+    open(setup)
+    local n0
+    for key in keys:gmatch("%S+") do n0 = frame; tap(key, 60) end
+    check = function() return text_since(n0) end
+  end
+end
+local function weapons(ids, trade)
+  return function()
+    play(home)
+    for k = 1, 4 do w8(U(0) + 7 + k, ids[k] or 0) end
+    if ids.class then w8(U(0) + 0xD, ids.class); w8(U(0) + 0xE, 20); w8(U(0) + 7, 0) end -- nothing in hand
+    if trade then place(1, s16(U(0)) + 1, s16(U(0) + 2)) end
+    unit_menu()
+    if trade then pick(6, 0x50); tap("circle", 60) else pick(4, 0x3C) end
+  end
+end
+refused("weapon_refused", weapons({ 25 }), nil, "circle circle") -- the holy sword has no price
+refused("trade_refused", weapons({ 25 }, true), nil, "circle circle")
+refused("class_change", weapons({ 1, 94, class = 2 }), nil, "down circle down circle") -- the cleric's staff: "equip"
+refused("item_refused", function() play(home); bag(99); w16(BAG, 37); unit_menu(); pick(5, 0x46) end, nil, "circle down circle")
+refused("shop_full", function(f) S.shop05_0(); check = nil; f() end, function() bag(999) end, "circle")
+refused("shop_poor", function(f) S.shop05_0(); check = nil; f() end, function() w16(GOLD, 0) end, "circle")
+-- memory card messages: 80067EB4 says how the card is (-1 fails, 0 fine, 1 not formatted, 2 none, 3 no room)
+local function card(name, status, x, y, after)
+  S[name] = function()
+    play(home)
+    if status then -- lui v0, 800E; lh v0, 7110(v0); jr ra
+      w16(IDX + 0x10, status)
+      for k, w in ipairs({ 0x3C02800E, 0x84427110, 0, 0x03E00008, 0 }) do w32(0x80067EB0 + 4 * k, w) end
+    end
+    if after == "format" then -- the format routine does nothing: 1 = busy, the message stays; 0 = started
+      w32(0x80067DE0, 0x03E00008); w32(0x80067DE4, name == "card_formatting" and 0x24020001 or 0x24020000)
+    end
+    if name == "card_full" then w32(0x80067814, 0x03E00008); w32(0x80067818, 0x00001021) end -- no free block
+    if name == "card_no_room" then w32(0x80044BEC, 0x24020003) end -- while writing only
+    if name == "card_failed" then w32(0x80044BEC, 0x24020001) end -- ten tries, then it gives up
+    system_menu(); sys(2)
+    if after == "format" then
+      wait("the question", function() return window(16, 64) end, 900)
+      idle(60); tap("circle", 5) -- "yes" is chosen
+      if name == "card_format_failed" then wait("formatting", function() return window(24, 96) end, 300); w16(IDX + 0x10, 0xFFFF) end
+    elseif after == "save" then
+      idle(300); tap("circle", 120); tap("circle", 5)
+    end
+    wait("the message", function() return window(x, y) end, 1500)
+    check = function() return window(x, y) end
+  end
+end
+card("card_checking", nil, 32, 64)
+card("card_missing", 2, 24, 64)
+card("card_damaged", -1, 8, 96)
+card("card_format", 1, 16, 64)
+card("card_formatting", 1, 24, 96, "format")
+card("card_format_failed", 1, 72, 64, "format")
+card("card_full", nil, 8, 86)
+card("card_no_room", nil, 8, 168, "save")
+card("card_failed", nil, 24, 176, "save")
 menu("enemy_turn", function()
   system_menu(); sys(0)
-  wait("the enemy banner", function() return saw(unhex("96828c5282cc8d7393ae"), 0) end, 900)
+  wait("the enemy banner", function() return saw("96828c5282cc8d7393ae|demons' move", 0) end, 900)
   check = function() return r8(STATE) >= 5 end
 end)
 menu("next_turn", function() -- a whole enemy phase, then the party's banner
   local n0 = frame
   for i = 17, 47 do if live(i) then w8(U(i) + 5, 0) end end -- one enemy left, so it ends soon
   system_menu(); sys(0)
-  wait("the party's banner", function() return saw(unhex("8341815b834e924282cc8d7393ae"), n0) end, 6000)
+  wait("the party's banner", function() return saw("8341815b834e924282cc8d7393ae|arc's move", n0) end, 6000)
   check = function() return r8(0x800BEF6C) == 1 end
 end)
 menu("game_over", function() -- Arc falls
@@ -535,9 +623,9 @@ local function chest(name, want, full)
     unit_menu()
     local n0, f0 = #texts, frame
     w16(0x800979EE, 0xFFFF); w16(MENU, 0x15)
-    wait("the chest", function() return shown[0x800207F8] end, 600) -- "found a chest!", then what is in it
+    wait("the chest", function() return window(64, 80, f0) end, 600) -- "found a chest!", then what is in it
     wait("its contents", function() return #texts >= n0 + 2 end, 600)
-    if full then wait("the refusal", function() return saw(unhex("8e9d82c482c882a2"), f0) end, 600) end
+    if full then wait("the refusal", function() return saw("8e9d82c482c882a2|can't carry", f0) end, 600) end
     check = function() return script_on() end
   end
 end
@@ -547,12 +635,12 @@ chest("chest_empty", function(_, gold, item) return gold == 0 and item == 0 end)
 chest("chest_full", function(_, gold, item) return gold == 0 and item >= 22 and item <= 31 end, true)
 
 -- battles: every class as attacker (bat) and on both sides with the special attack (max), then every outcome.
--- o.want: Shift-JIS bytes (hex) that a message must hold before the scene counts as reached
+-- o.want: what a message must hold before the scene counts as reached (see saw)
 local function battle(name, o)
   S[name] = function()
     play(o.stage or home)
     local n0 = duel(o)
-    if o.want then wait("the message", function() return saw(unhex(o.want), n0) end, 2500) end
+    if o.want then wait("the message", function() return saw(o.want, n0) end, 2500) end
     check = function() return (o.noanim or r8(0x80098148) ~= 0) and text_since(n0) end
   end
 end
@@ -561,12 +649,15 @@ for c = 0, 57 do
   battle(string.format("bat%02d_max", c), { att = c, def = c, charge = true, far = true })
 end
 for name, o in pairs({
-  hit = { want = "8d558c82" }, crit = { crit = true, want = "b8d8c3a8b6d9" }, miss = { agi = 250, want = "82a982ed82b582bd" },
-  kill = { hp = 1, stats = 99, dstats = 1, want = "97cd907382ab82bd" },
-  levelup = { hp = 1, stats = 90, dstats = 1, exp = 99, want = "838c8378838b82aa" },
-  heal = { att = 2, ally = true, want = "89f1959c" }, revive = { att = 2, ally = true, hp = 0, want = "8b4382aa82c282a282bd" },
-  fullheal = { att = 2, ally = true, hp = 95, want = "915389f5" },
-  action = { att = 0x13, ally = true, hp = 99, acted = 1, want = "8d7393ae97cd" },
+  hit = { want = "8d558c82|attacks" }, crit = { crit = true, want = "b8d8c3a8b6d9|critical" },
+  miss = { agi = 250, want = "82a982ed82b582bd|dodged" },
+  kill = { hp = 1, stats = 99, dstats = 1, want = "97cd907382ab82bd|has fallen" },
+  levelup = { hp = 1, stats = 90, dstats = 1, exp = 99, want = "838c8378838b82aa|level" },
+  heal = { att = 2, ally = true, want = "89f1959c|recovered" },
+  spell = { att = 2, ally = true, want = "8149|spell!\n" }, -- the spell's name on the second line
+  revive = { att = 2, ally = true, hp = 0, want = "8b4382aa82c282a282bd|came to" },
+  fullheal = { att = 2, ally = true, hp = 95, want = "915389f5|fully healed" },
+  action = { att = 0x13, ally = true, hp = 99, acted = 1, want = "8d7393ae97cd|can act again" },
 }) do
   local map = {}
   for k, v in pairs(o) do map[k] = v end
@@ -649,6 +740,10 @@ L.on_frame(function(n)
   else
     read_log(n)
     if GOD then for i = 0, 15 do if r8(U(i) + 5) ~= 0 then w16(U(i) + 0x12, r16(U(i) + 0x10)) end end end
+  end
+  if TEXTSHOT then -- the last text, TEXTSHOT frames after it began
+    local t = texts[#texts]
+    if t and not t.shot and n >= t.n + TEXTSHOT then t.shot = true; L.shot(string.format("text%05d.png", t.n)) end
   end
   if co and coroutine.status(co) ~= "dead" then
     local ok, e = coroutine.resume(co)

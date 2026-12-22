@@ -17,7 +17,7 @@
   ],
   "box": "shop",
   "jp": "所持金  ",
-  "en": ""
+  "en": "You have[sp]"
  },
  {
   "id": "80020274",
@@ -26,7 +26,7 @@
   ],
   "box": "shop",
   "jp": "ゴールド",
-  "en": ""
+  "en": " Gold"
  },
  {
   "id": "80020280",
@@ -42,35 +42,35 @@
   "refs": [
    "P80096a50"
   ],
-  "box": "shop",
+  "box": "shop_full",
   "jp": "これ以上持てません",
-  "en": ""
+  "en": "You can't carry more."
  },
  {
   "id": "8002029c",
   "refs": [
    "P80096a4c"
   ],
-  "box": "shop",
+  "box": "shop_poor",
   "jp": "お金が足りません",
-  "en": ""
+  "en": "Not enough Gold."
  },
  {
   "id": "800202b0",
   "refs": [
    "P80096a48"
   ],
-  "box": "shop",
+  "box": "shop_question",
   "jp": " 買いますか  はい いいえ",
-  "en": ""
+  "en": "[_]Buy it?\n[@8]Yes[@57]No"
  },
  {
   "id": "800202cc",
   "refs": [
    "C80039cd8"
   ],
-  "box": "shop",
+  "box": "shop_amount",
   "jp": "個:",
-  "en": ""
+  "en": "[sp]for[@40]"
  }
 ]

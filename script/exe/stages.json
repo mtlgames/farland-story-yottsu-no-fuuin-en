@@ -254,10 +254,10 @@
   "refs": [
    "C8003f848"
   ],
-  "box": "stage_card",
+  "box": "stage_number",
   "copy": 8,
   "jp": "ステージ",
-  "en": ""
+  "en": "Stage"
  },
  {
   "id": "80020c94",

@@ -4,7 +4,8 @@
   "refs": [
    "P80098b48"
   ],
-  "box": "battle_name",
+  "box": "debug",
+  "status": "debug",
   "jp": "イマイラ",
   "en": ""
  },
@@ -13,7 +14,8 @@
   "refs": [
    "P80098b44"
   ],
-  "box": "battle_name",
+  "box": "debug",
+  "status": "debug",
   "jp": "ザヴェル",
   "en": ""
  },
@@ -22,7 +24,8 @@
   "refs": [
    "P80098b40"
   ],
-  "box": "battle_name",
+  "box": "debug",
+  "status": "debug",
   "jp": "アサシン",
   "en": ""
  },
@@ -31,7 +34,8 @@
   "refs": [
    "P80098b3c"
   ],
-  "box": "battle_name",
+  "box": "debug",
+  "status": "debug",
   "jp": "リザードマン",
   "en": ""
  },
@@ -40,7 +44,8 @@
   "refs": [
    "P80098b38"
   ],
-  "box": "battle_name",
+  "box": "debug",
+  "status": "debug",
   "jp": "ギル",
   "en": ""
  },
@@ -49,7 +54,8 @@
   "refs": [
    "P80098b34"
   ],
-  "box": "battle_name",
+  "box": "debug",
+  "status": "debug",
   "jp": "スペクター",
   "en": ""
  },
@@ -58,7 +64,8 @@
   "refs": [
    "P80098b30"
   ],
-  "box": "battle_name",
+  "box": "debug",
+  "status": "debug",
   "jp": "サイクロプス",
   "en": ""
  },
@@ -67,7 +74,8 @@
   "refs": [
    "P80098b2c"
   ],
-  "box": "battle_name",
+  "box": "debug",
+  "status": "debug",
   "jp": "女王",
   "en": ""
  },
@@ -76,7 +84,8 @@
   "refs": [
    "P80098b28"
   ],
-  "box": "battle_name",
+  "box": "debug",
+  "status": "debug",
   "jp": "ダークプリンセス",
   "en": ""
  },
@@ -85,7 +94,8 @@
   "refs": [
    "P80098b24"
   ],
-  "box": "battle_name",
+  "box": "debug",
+  "status": "debug",
   "jp": "メデューサ",
   "en": ""
  },
@@ -94,7 +104,8 @@
   "refs": [
    "P80098b20"
   ],
-  "box": "battle_name",
+  "box": "debug",
+  "status": "debug",
   "jp": "黒騎士",
   "en": ""
  },
@@ -103,7 +114,8 @@
   "refs": [
    "P80098b1c"
   ],
-  "box": "battle_name",
+  "box": "debug",
+  "status": "debug",
   "jp": "ドラゴン",
   "en": ""
  },
@@ -112,7 +124,8 @@
   "refs": [
    "P80098b18"
   ],
-  "box": "battle_name",
+  "box": "debug",
+  "status": "debug",
   "jp": "ウィル・オー・ウィスプ ",
   "en": ""
  },
@@ -121,7 +134,8 @@
   "refs": [
    "P80098b14"
   ],
-  "box": "battle_name",
+  "box": "debug",
+  "status": "debug",
   "jp": "雪女",
   "en": ""
  },
@@ -130,7 +144,8 @@
   "refs": [
    "P80098b10"
   ],
-  "box": "battle_name",
+  "box": "debug",
+  "status": "debug",
   "jp": "スケルトン",
   "en": ""
  },
@@ -139,7 +154,8 @@
   "refs": [
    "P80098b0c"
   ],
-  "box": "battle_name",
+  "box": "debug",
+  "status": "debug",
   "jp": "ジャック・オー・ランタン",
   "en": ""
  },
@@ -148,7 +164,8 @@
   "refs": [
    "P80098b08"
   ],
-  "box": "battle_name",
+  "box": "debug",
+  "status": "debug",
   "jp": "ハーピー",
   "en": ""
  },
@@ -157,7 +174,8 @@
   "refs": [
    "P80098b04"
   ],
-  "box": "battle_name",
+  "box": "debug",
+  "status": "debug",
   "jp": "ゴーレム",
   "en": ""
  },
@@ -166,7 +184,8 @@
   "refs": [
    "P80098b00"
   ],
-  "box": "battle_name",
+  "box": "debug",
+  "status": "debug",
   "jp": "サッキュバス",
   "en": ""
  },
@@ -175,7 +194,8 @@
   "refs": [
    "P80098afc"
   ],
-  "box": "battle_name",
+  "box": "debug",
+  "status": "debug",
   "jp": "デーモン",
   "en": ""
  },
@@ -184,7 +204,8 @@
   "refs": [
    "P80098af8"
   ],
-  "box": "battle_name",
+  "box": "debug",
+  "status": "debug",
   "jp": "フェアリー",
   "en": ""
  },
@@ -193,7 +214,8 @@
   "refs": [
    "P80098af4"
   ],
-  "box": "battle_name",
+  "box": "debug",
+  "status": "debug",
   "jp": "バンパイア",
   "en": ""
  },
@@ -202,7 +224,8 @@
   "refs": [
    "P80098af0"
   ],
-  "box": "battle_name",
+  "box": "debug",
+  "status": "debug",
   "jp": "ゴースト",
   "en": ""
  },
@@ -211,7 +234,8 @@
   "refs": [
    "P80098aec"
   ],
-  "box": "battle_name",
+  "box": "debug",
+  "status": "debug",
   "jp": "忍者",
   "en": ""
  },
@@ -220,7 +244,8 @@
   "refs": [
    "P80098ae8"
   ],
-  "box": "battle_name",
+  "box": "debug",
+  "status": "debug",
   "jp": "敵ワルキューレ",
   "en": ""
  },
@@ -229,7 +254,8 @@
   "refs": [
    "P80098ae4"
   ],
-  "box": "battle_name",
+  "box": "debug",
+  "status": "debug",
   "jp": "敵バーサーカー",
   "en": ""
  },
@@ -238,7 +264,8 @@
   "refs": [
    "P80098ae0"
   ],
-  "box": "battle_name",
+  "box": "debug",
+  "status": "debug",
   "jp": "敵シャーマン",
   "en": ""
  },
@@ -247,7 +274,8 @@
   "refs": [
    "P80098adc"
   ],
-  "box": "battle_name",
+  "box": "debug",
+  "status": "debug",
   "jp": "敵エルフ",
   "en": ""
  },
@@ -256,7 +284,8 @@
   "refs": [
    "P80098ad8"
   ],
-  "box": "battle_name",
+  "box": "debug",
+  "status": "debug",
   "jp": "敵ソーサラー",
   "en": ""
  },
@@ -265,7 +294,8 @@
   "refs": [
    "P80098ad4"
   ],
-  "box": "battle_name",
+  "box": "debug",
+  "status": "debug",
   "jp": "敵マジシャン",
   "en": ""
  },
@@ -274,7 +304,8 @@
   "refs": [
    "P80098ad0"
   ],
-  "box": "battle_name",
+  "box": "debug",
+  "status": "debug",
   "jp": "敵ナイト",
   "en": ""
  },
@@ -283,7 +314,8 @@
   "refs": [
    "P80098acc"
   ],
-  "box": "battle_name",
+  "box": "debug",
+  "status": "debug",
   "jp": "敵ファイター",
   "en": ""
  },
@@ -292,7 +324,8 @@
   "refs": [
    "P80098ac8"
   ],
-  "box": "battle_name",
+  "box": "debug",
+  "status": "debug",
   "jp": "お雪ちゃん",
   "en": ""
  },
@@ -301,7 +334,8 @@
   "refs": [
    "P80098ac4"
   ],
-  "box": "battle_name",
+  "box": "debug",
+  "status": "debug",
   "jp": "リーサ上",
   "en": ""
  },
@@ -310,7 +344,8 @@
   "refs": [
    "P80098ac0"
   ],
-  "box": "battle_name",
+  "box": "debug",
+  "status": "debug",
   "jp": "リーサ",
   "en": ""
  },
@@ -319,7 +354,8 @@
   "refs": [
    "P80098abc"
   ],
-  "box": "battle_name",
+  "box": "debug",
+  "status": "debug",
   "jp": "アリーナ",
   "en": ""
  },
@@ -328,7 +364,8 @@
   "refs": [
    "P80098ab8"
   ],
-  "box": "battle_name",
+  "box": "debug",
+  "status": "debug",
   "jp": "ミリア",
   "en": ""
  },
@@ -337,7 +374,8 @@
   "refs": [
    "P80098ab4"
   ],
-  "box": "battle_name",
+  "box": "debug",
+  "status": "debug",
   "jp": "ルシーダ",
   "en": ""
  },
@@ -346,7 +384,8 @@
   "refs": [
    "P80098ab0"
   ],
-  "box": "battle_name",
+  "box": "debug",
+  "status": "debug",
   "jp": "パミラ上",
   "en": ""
  },
@@ -355,7 +394,8 @@
   "refs": [
    "P80098aac"
   ],
-  "box": "battle_name",
+  "box": "debug",
+  "status": "debug",
   "jp": "パミラ",
   "en": ""
  },
@@ -364,7 +404,8 @@
   "refs": [
    "P80098aa8"
   ],
-  "box": "battle_name",
+  "box": "debug",
+  "status": "debug",
   "jp": "ドカティ",
   "en": ""
  },
@@ -373,7 +414,8 @@
   "refs": [
    "P80098aa4"
   ],
-  "box": "battle_name",
+  "box": "debug",
+  "status": "debug",
   "jp": "ゴダール上",
   "en": ""
  },
@@ -382,7 +424,8 @@
   "refs": [
    "P80098aa0"
   ],
-  "box": "battle_name",
+  "box": "debug",
+  "status": "debug",
   "jp": "ゴダール",
   "en": ""
  },
@@ -391,7 +434,8 @@
   "refs": [
    "P80098a9c"
   ],
-  "box": "battle_name",
+  "box": "debug",
+  "status": "debug",
   "jp": "エレノア",
   "en": ""
  },
@@ -400,7 +444,8 @@
   "refs": [
    "P80098a98"
   ],
-  "box": "battle_name",
+  "box": "debug",
+  "status": "debug",
   "jp": "ライア",
   "en": ""
  },
@@ -409,7 +454,8 @@
   "refs": [
    "P80098a94"
   ],
-  "box": "battle_name",
+  "box": "debug",
+  "status": "debug",
   "jp": "フェリオ",
   "en": ""
  },
@@ -418,7 +464,8 @@
   "refs": [
    "P80098a90"
   ],
-  "box": "battle_name",
+  "box": "debug",
+  "status": "debug",
   "jp": "メル",
   "en": ""
  },
@@ -427,7 +474,8 @@
   "refs": [
    "P80098a8c"
   ],
-  "box": "battle_name",
+  "box": "debug",
+  "status": "debug",
   "jp": "カイ上",
   "en": ""
  },
@@ -436,7 +484,8 @@
   "refs": [
    "P80098a88"
   ],
-  "box": "battle_name",
+  "box": "debug",
+  "status": "debug",
   "jp": "カイ",
   "en": ""
  },
@@ -445,7 +494,8 @@
   "refs": [
    "P80098a84"
   ],
-  "box": "battle_name",
+  "box": "debug",
+  "status": "debug",
   "jp": "ディーノ",
   "en": ""
  },
@@ -454,7 +504,8 @@
   "refs": [
    "P80098a80"
   ],
-  "box": "battle_name",
+  "box": "debug",
+  "status": "debug",
   "jp": "ウィル上",
   "en": ""
  },
@@ -463,7 +514,8 @@
   "refs": [
    "P80098a7c"
   ],
-  "box": "battle_name",
+  "box": "debug",
+  "status": "debug",
   "jp": "ウィル",
   "en": ""
  },
@@ -472,7 +524,8 @@
   "refs": [
    "P80098a78"
   ],
-  "box": "battle_name",
+  "box": "debug",
+  "status": "debug",
   "jp": "イワン上",
   "en": ""
  },
@@ -481,7 +534,8 @@
   "refs": [
    "P80098a74"
   ],
-  "box": "battle_name",
+  "box": "debug",
+  "status": "debug",
   "jp": "イワン",
   "en": ""
  },
@@ -490,7 +544,8 @@
   "refs": [
    "P80098a70"
   ],
-  "box": "battle_name",
+  "box": "debug",
+  "status": "debug",
   "jp": "アリシア上",
   "en": ""
  },
@@ -499,7 +554,8 @@
   "refs": [
    "P80098a6c"
   ],
-  "box": "battle_name",
+  "box": "debug",
+  "status": "debug",
   "jp": "アリシア",
   "en": ""
  },
@@ -508,7 +564,8 @@
   "refs": [
    "P80098a68"
   ],
-  "box": "battle_name",
+  "box": "debug",
+  "status": "debug",
   "jp": "ランティア",
   "en": ""
  },
@@ -517,7 +574,8 @@
   "refs": [
    "P80098a64"
   ],
-  "box": "battle_name",
+  "box": "debug",
+  "status": "debug",
   "jp": "アーク",
   "en": ""
  },
@@ -526,7 +584,8 @@
   "refs": [
    "P80098b98"
   ],
-  "box": "terrain",
+  "box": "debug",
+  "status": "debug",
   "jp": "魔界（沼）",
   "en": ""
  },
@@ -535,7 +594,8 @@
   "refs": [
    "P80098b94"
   ],
-  "box": "terrain",
+  "box": "debug",
+  "status": "debug",
   "jp": "魔界（平地）",
   "en": ""
  },
@@ -544,7 +604,8 @@
   "refs": [
    "P80098b90"
   ],
-  "box": "terrain",
+  "box": "debug",
+  "status": "debug",
   "jp": "溶岩洞窟",
   "en": ""
  },
@@ -553,7 +614,8 @@
   "refs": [
    "P80098b8c"
   ],
-  "box": "terrain",
+  "box": "debug",
+  "status": "debug",
   "jp": "雪（沖）",
   "en": ""
  },
@@ -562,7 +624,8 @@
   "refs": [
    "P80098b88"
   ],
-  "box": "terrain",
+  "box": "debug",
+  "status": "debug",
   "jp": "雪（浅瀬）",
   "en": ""
  },
@@ -571,7 +634,8 @@
   "refs": [
    "P80098b84"
   ],
-  "box": "terrain",
+  "box": "debug",
+  "status": "debug",
   "jp": "雪（村）",
   "en": ""
  },
@@ -580,7 +644,8 @@
   "refs": [
    "P80098b80"
   ],
-  "box": "terrain",
+  "box": "debug",
+  "status": "debug",
   "jp": "雪（森）",
   "en": ""
  },
@@ -589,7 +654,8 @@
   "refs": [
    "P80098b7c"
   ],
-  "box": "terrain",
+  "box": "debug",
+  "status": "debug",
   "jp": "雪（街道）",
   "en": ""
  },
@@ -598,7 +664,8 @@
   "refs": [
    "P80098b78"
   ],
-  "box": "terrain",
+  "box": "debug",
+  "status": "debug",
   "jp": "雪（荒れ地）",
   "en": ""
  },
@@ -607,7 +674,8 @@
   "refs": [
    "P80098b74"
   ],
-  "box": "terrain",
+  "box": "debug",
+  "status": "debug",
   "jp": "雪（草原）",
   "en": ""
  },
@@ -616,7 +684,8 @@
   "refs": [
    "P80098b70"
   ],
-  "box": "terrain",
+  "box": "debug",
+  "status": "debug",
   "jp": "城の中",
   "en": ""
  },
@@ -625,7 +694,8 @@
   "refs": [
    "P80098b6c"
   ],
-  "box": "terrain",
+  "box": "debug",
+  "status": "debug",
   "jp": "城",
   "en": ""
  },
@@ -634,7 +704,8 @@
   "refs": [
    "P80098b68"
   ],
-  "box": "terrain",
+  "box": "debug",
+  "status": "debug",
   "jp": "沖",
   "en": ""
  },
@@ -643,7 +714,8 @@
   "refs": [
    "P80098b64"
   ],
-  "box": "terrain",
+  "box": "debug",
+  "status": "debug",
   "jp": "浅瀬",
   "en": ""
  },
@@ -652,7 +724,8 @@
   "refs": [
    "P80098b60"
   ],
-  "box": "terrain",
+  "box": "debug",
+  "status": "debug",
   "jp": "町",
   "en": ""
  },
@@ -661,7 +734,8 @@
   "refs": [
    "P80098b5c"
   ],
-  "box": "terrain",
+  "box": "debug",
+  "status": "debug",
   "jp": "村",
   "en": ""
  },
@@ -670,7 +744,8 @@
   "refs": [
    "P80098b58"
   ],
-  "box": "terrain",
+  "box": "debug",
+  "status": "debug",
   "jp": "森",
   "en": ""
  },
@@ -679,7 +754,8 @@
   "refs": [
    "P80098b54"
   ],
-  "box": "terrain",
+  "box": "debug",
+  "status": "debug",
   "jp": "街道",
   "en": ""
  },
@@ -688,7 +764,8 @@
   "refs": [
    "P80098b50"
   ],
-  "box": "terrain",
+  "box": "debug",
+  "status": "debug",
   "jp": "荒れ地",
   "en": ""
  },
@@ -697,7 +774,8 @@
   "refs": [
    "P80098b4c"
   ],
-  "box": "terrain",
+  "box": "debug",
+  "status": "debug",
   "jp": "草原",
   "en": ""
  },

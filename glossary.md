@@ -10,6 +10,9 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 
 ## Style rules
 - Punctuation map: 「」 -> "...", 『』 -> '...', ・・・ -> ..., ！？ -> !?
+- Codes in the English (all in the head of `tools/english.py`): `[_]` the game's 8-pixel blank, `[sp]` a blank at the end of a text, `[@N]` go to pixel N of the line. `[k]`, `[c]` and `[w]` stay as in the Japanese.
+- Box `attack`: the name follows "X casts a spell!" or "X's special attack!!", so every one begins with `\n[_][_]`.
+- Menus and system messages (160 strings) are already in English: use their words (Gold, Users, Heal, Revive).
 
 ## Characters
 | JP | EN | max | notes | Avoid |

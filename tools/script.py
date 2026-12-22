@@ -2,6 +2,7 @@
 
     python -X utf8 tools/script.py dump [--force]    # original disc -> script/; keeps every "en" and hand-added field,
                                                      # and stops when a translated line changed or went away (--force)
+    python -X utf8 tools/script.py enter FILE.tsv    # English of a table (id, text) into script/
     python -X utf8 tools/script.py stats             # strings and characters per file
 
 script/eve/<file>.json    event dialogue, one entry per line, in the order it plays
@@ -17,6 +18,7 @@ Fields: id, jp, en, box (where it is drawn), and where they apply
     numbers   [offset, digits]: the game writes a number at this byte of the string before it shows it
     copy      the game copies exactly this many bytes: longer text is cut, shorter text is padded with spaces
     status    "debug": can't be reached; "keep": must stay as it is
+    en_at     {ref: English}, by hand: other English for one of the refs, where the game uses a string in two sentences
 """
 import argparse
 import hashlib
@@ -36,7 +38,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SCRIPT = ROOT / "script"
 EXE = "SLPS_007.97"
 EVE_FACE, EVE_TEXT = 1, 3
-EVE_MAX = 255                                    # the event player's line buffer is 256 bytes
+EVE_MAX = 767                                    # the text engine's line buffer (the game's own holds 256 with the NUL)
 OVERLAY = {"L": 0x800E8000, "R": 0x800EB800}     # load address by the first letter of the file name
 GENERATED = ("id", "refs", "slots", "speaker", "box", "numbers", "copy", "status", "jp")
 
@@ -70,8 +72,7 @@ GROUPS = [
     (0x80021758, 0x80021B78, "battle_scene", "battle_scene"),
     (0x80021B78, 0x80022074, "debug", "debug"),
     (0x80022074, 0x800220B4, "battle_scene", "battle_scene"),
-    (0x800220B4, 0x80022378, "names", "battle_name"),
-    (0x80022378, 0x80022434, "names", "terrain"),
+    (0x800220B4, 0x80022434, "names", "debug"),     # classes and terrain, read only by the developer menu (80052FA8)
     (0x80022434, 0x80023268, "items", "item_description"),
     (0x80023268, 0x8002384C, "items", "item_effect"),
     (0x8002384C, 0x800238F8, "names", "class_short"),
@@ -84,6 +85,21 @@ GROUPS = [
     (0x800986F8, 0x80098978, "names", "class"),
     (0x80098BA0, 0x800990F0, "items", "item_name"),
 ]
+
+# Strings drawn in another box than the rest of their range (docs/boxes.tsv has every box)
+BOX = {
+    **dict.fromkeys((0x8001FDC8, 0x8001FDE8), "item_list"), 0x80094A14: "item_actions", 0x80094A24: "sell_question",
+    0x80094A50: "item_refused", 0x80020288: "shop_full", 0x8002029C: "shop_poor", 0x800202B0: "shop_question",
+    0x800202CC: "shop_amount", 0x80020838: "chest_gold", 0x80020854: "chest_empty", 0x800207EC: "stage_number",
+    0x80098030: "weapon_none", 0x80098048: "trade_question", 0x80098068: "trade_refused", 0x80098080: "sell_question",
+    0x800980B0: "weapon_refused", 0x80023918: "weapon_users",
+    0x80020B1C: "card_failed", 0x80020B50: "card_failed", 0x80020B84: "card_full", 0x80020BE8: "card_no_room",
+    0x80020EE8: "card_format", 0x80021044: "card_damaged", 0x80020F3C: "card_formatting", 0x80020F74: "card_missing",
+    0x80020F54: "card_format_failed", 0x80020F90: "card_checking", 0x80020FAC: "card_no_file",
+    **dict.fromkeys((0x80020E08, 0x80020E30, 0x80020E58, 0x80020E84), "card_question"), 0x80020EB0: "card_yes_no",
+    0x80020FD4: "card_busy", 0x80020FF4: "card_busy", 0x80021014: "card_done", 0x8002102C: "card_done",
+    **dict.fromkeys((0x800214F8, 0x80021500, 0x80021508, 0x80021510, 0x80021518), "setting_value"),
+}
 
 # Bytes inside those ranges that are no text, or that nobody sees: (start, end, why)
 NOT_TEXT = [
@@ -152,7 +168,7 @@ def exe_files():
     where, out = refs(), {}
     for lo, hi, name, box in GROUPS:
         for a, raw in ranges(lo, hi):
-            e = {"id": f"{a:08x}", "refs": where.get(a, []), "box": box}
+            e = {"id": f"{a:08x}", "refs": where.get(a, []), "box": BOX.get(a, box)}
             if a in NUMBERS:
                 e["refs"] += [f"{r}+{o}" for o, _, _ in NUMBERS[a] for r in where.get(a + o, [])]
                 e["numbers"] = [[o, n] for o, n, _ in NUMBERS[a]]
@@ -188,7 +204,7 @@ def battle_entries():
     for name in overlay_names():
         for o, raw, _ in overlay_strings(name):
             slots.setdefault(raw, []).append(f"{name}:{o:04x}")
-    return [{"id": "atk_" + s[0][2:].replace(":", "_"), "slots": s, "box": "battle_scene", "jp": decode(raw)}
+    return [{"id": "atk_" + s[0][2:].replace(":", "_"), "slots": s, "box": "attack", "jp": decode(raw)}
             for raw, s in slots.items()]
 
 
@@ -248,6 +264,26 @@ def dump(force):
     print(f"{sum(map(len, new.values()))} strings in {len(new)} files")
 
 
+def enter(path):
+    """Write the English of a TSV (id, text with \\n for a line break) into script/. Refuses unknown ids."""
+    new = {}
+    for ln in Path(path).read_text(encoding="utf-8").split("\n"):
+        if ln and not ln.startswith("#"):
+            i, text = ln.split("\t")
+            new[i] = text.replace("\\n", "\n")
+    n = len(new)
+    for name, rows in load().items():
+        hit = [e for e in rows if e["id"] in new]
+        for e in hit:
+            e["en"] = new.pop(e["id"])
+        if hit:
+            (SCRIPT / name).write_text(json.dumps(rows, ensure_ascii=False, indent=1) + "\n", encoding="utf-8",
+                                       newline="\n")
+    if new:
+        sys.exit(f"no such id: {', '.join(new)}")
+    print(f"{n} strings entered")
+
+
 def put(data, o, raw, new, who):
     """Overwrite a string where it stands."""
     if len(new) > len(raw):
@@ -255,39 +291,62 @@ def put(data, o, raw, new, who):
     data[o:o + len(raw)] = new.ljust(len(raw), b"\0")
 
 
-def game_files(script, field="en"):
-    """{path on disc: bytes} with field of every entry that has one; the rest keeps the original bytes. Event lines may
-    have any length up to EVE_MAX, the others only what fits in place (moving them is the engine work of phase 5)."""
+def event_file(name, rows, field, coder):
+    """EVE/<name>.EVE with field of every line that has one."""
+    chunks, lines = eve_parse(original(f"EVE/{name}.EVE")), iter(rows)
+    for i, (kind, sub, data, _) in enumerate(chunks):
+        if kind == EVE_TEXT and (text := (e := next(lines)).get(field)):
+            raw = coder(text)
+            if len(raw) > EVE_MAX:
+                raise ValueError(f"{e['id']}: {len(raw)} bytes, the line buffer holds {EVE_MAX}")
+            if raw + b"\0" != data:
+                chunks[i] = kind, sub, raw + b"\0", b""
+    return eve_build(chunks)
+
+
+def original_files(script):
+    """{path on disc: bytes} made from the Japanese in script/, every string where it stood: must equal the disc."""
     out = {}
     for name, rows in script.items():
         if name.startswith("eve/"):
-            path, lines = f"EVE/{Path(name).stem}.EVE", iter(rows)
-            chunks = eve_parse(original(path))
-            for i, (kind, sub, data, pad) in enumerate(chunks):
-                if kind == EVE_TEXT and (text := (e := next(lines)).get(field)):
-                    raw = encode(text)
-                    if len(raw) > EVE_MAX:
-                        raise ValueError(f"{e['id']}: {len(raw)} bytes, the line buffer holds {EVE_MAX}")
-                    if raw + b"\0" != data:
-                        chunks[i] = kind, sub, raw + b"\0", b""
-            out[path] = eve_build(chunks)
+            out[f"EVE/{Path(name).stem}.EVE"] = event_file(Path(name).stem, rows, "jp", encode)
             continue
         for e in rows:
-            if not e.get(field):
-                continue
             for slot in e.get("slots") or [f"{EXE}:{int(e['id'], 16) - DELTA:x}"]:
                 file, o = slot.split(":")
                 path, o = file if file == EXE else f"BIN/{file}.BIN", int(o, 16)
                 old = original(path)
-                put(out.setdefault(path, bytearray(old)), o, old[o:old.index(b"\0", o)], encode(e[field]), e["id"])
+                put(out.setdefault(path, bytearray(old)), o, old[o:old.index(b"\0", o)], encode(e["jp"]), e["id"])
     return {path: bytes(data) for path, data in out.items()}
+
+
+def place_all(script):
+    """tools/engine.py's place() for the English of script/."""
+    import engine
+    exe = [e for name, rows in script.items() if name.startswith("exe/") for e in rows]
+    overlays = {n: (original(f"BIN/{n}.BIN"), OVERLAY[n[0]], {o: refs for o, _, refs in overlay_strings(n)})
+                for n in overlay_names()}
+    return engine.place(exe, script.get("battle.json", []), overlays)
+
+
+def game_files(script):
+    """{path on disc: bytes} of the English game: event files, the EXE with the text engine, battle overlays."""
+    import english
+    out = {f"EVE/{Path(name).stem}.EVE": event_file(Path(name).stem, rows, "en", english.encode)
+           for name, rows in script.items() if name.startswith("eve/")}
+    exe, overlays, _ = place_all(script)
+    return out | {EXE: exe} | {f"BIN/{n}.BIN": data for n, data in overlays.items()}
 
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("what", choices=("dump", "stats"))
+    ap.add_argument("what", choices=("dump", "enter", "stats"))
+    ap.add_argument("tsv", nargs="?")
     ap.add_argument("--force", action="store_true", help="dump even when translated lines are lost or changed")
     a = ap.parse_args()
+    if a.what == "enter":
+        enter(a.tsv)
+        return
     if a.what == "dump":
         dump(a.force)
         return

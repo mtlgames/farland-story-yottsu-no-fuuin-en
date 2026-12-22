@@ -165,11 +165,15 @@ def differs_from_original(image):
     return [t for t, h in zip(tracks, got) if h != want[t]] + got[len(tracks):]
 
 
-def english():
-    """{path on disc: bytes} of every file with text, English where script/ has it."""
+def english(markers=False):
+    """{path on disc: bytes} of every file with text, English where script/ has it; markers: ids everywhere else."""
     disc.extract()                      # script reads the EXE when it is imported
     import script
-    return script.game_files(script.load())
+    rows = script.load()
+    if markers:
+        from markers import fill_script
+        fill_script(rows)
+    return script.game_files(rows)
 
 
 def grown():
@@ -187,7 +191,12 @@ def main():
     ap.add_argument("--identity", action="store_true", help="pack without edits and compare with the original")
     ap.add_argument("--moved", action="store_true", help="test disc build/moved.cue: every file but the movies and "
                     "streamed music grown and moved, to prove the game finds files only through its table")
+    ap.add_argument("--markers", action="store_true", help="test disc build/markers.cue: every string without English "
+                    "shows its id and fills its box (tools/markers.py)")
     a = ap.parse_args()
+    if a.markers:
+        print(build(english(markers=True), "markers").relative_to(ROOT).as_posix())
+        return 0
     if a.moved:
         print(build(grown(), "moved").relative_to(ROOT).as_posix())
         return 0
