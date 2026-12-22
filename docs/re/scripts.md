@@ -10,7 +10,7 @@ After an event's `FFFF` can come subroutines, called with `07 pc` and left with 
 | Op | Meaning | State |
 |---|---|---|
 | 01 v,x / 04 v,.. / 05 / 0C / 0D | set variable / if / switch / begin / end | verified |
-| 06 n | do the next op, or the next 0C..0D block, n times | verified: with it the stops of the scripts equal the stops of the EVE files in 171 of 184; the other 13 branch |
+| 06 n | do the next op, or the next 0C..0D block, n times | verified: with it the stops of the scripts equal the stops of the EVE files in 171 of 184; the other 13 branch. It counts an op as done when the op returns with state 0 (half-word +8 of the task); one that waits must hold another value there |
 | 04's test | `04 v op n`: op 10 v <= n, 11 v >= n, 12 not equal, 13 v > n, 14 v < n, 15 equal (`80031F04`) | verified from the code |
 | 2A | like 25, but the line is skipped, not played (branches: a line for another hero) | verified from the code (player state 6) |
 | 2F v | v = the unit that set the event off, 0-based | verified in the emulator |

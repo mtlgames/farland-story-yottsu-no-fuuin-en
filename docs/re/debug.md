@@ -20,6 +20,21 @@ out), box, start column, font and line height, length in memory. Other variables
 `TEXTSHOT=n` (see the head of `warp.lua`). Scene names: `tools/debug/scenes.tsv`; `tests/test_debug.py`
 derives the stages, events, shops and classes from the game's tables and fails when one is missing from the list.
 
+## The tour (phase 8)
+`tools/tour.py` plays every scene with text on both discs and lays the English pages beside the original's on sheets for the
+reviewer. `tools/debug/pages.lua` runs beside the warp and takes the pictures: it watches the string pointer and cursor of
+every text object the warp's log names, and shoots once nothing has moved for a few frames. So a page is complete in its
+picture, and there is one picture for each, however long it stands. Subtitles are shot in the middle of their time, by the
+engine's own frame counter (`movie_vars`). Scenes `x_*` hold the party at top numbers and the widest weapon names.
+Scenes `eve_*` play every line of an event file whose script branches by hero (`BRANCHES`), untouched
+(`tools/debug/untapped.lua`); `load_*` load the edited saves from the title (`tools/debug/loaded.lua`). A line wiped before its
+last letter is logged as `CUT` and reported by `tour.py sheets`. A run is kept as long as the program, the graphics and the
+event files its event opens are the same, so after a changed dialogue line only a few scenes play again; an item, menu or subtitle text changes the EXE, and all play
+again. Let `tools/review.py story` finish first: its findings change text. Strings that chance decides (which spell an enemy
+casts, which value rises) are shown with the string viewer (`VIEWED`). In this order:
+`tour.py run`, `run --jp`, `sheets`, `cover`, then `tools/qa.py --init` and the reviewer.
+`tools/centred.py` measures choices and centred lines in those pictures. `tools/qa.py` is the check for all of it.
+
 ## How the warp works
 - **Party.** `UNI_STAR.UNT` holds, beside each stage's enemies, a full party the developers used for testing (records
   with type 0). The loader `80042854` ignores it after stage 0; the branch at `80042A20` patched to `1000001E` makes it

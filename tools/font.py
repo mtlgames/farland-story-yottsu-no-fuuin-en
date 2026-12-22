@@ -48,6 +48,8 @@ def big():
         rows, width = shifted(list(DATA[o:o + ROWS]))
         if c == "\\":                   # a yen sign in the game's font
             rows, width = [0x80, 0x80, 0x80, 0x40, 0x40, 0x40, 0x20, 0x20, 0x20, 0x10, 0x10, 0, 0], 4
+        if c == '"':                    # a closing mark in the game's font; straight, it serves on both sides
+            rows, width = [0xA0 if r else 0 for r in rows], 3
         out[c] = (CELL if c.isdigit() else width + 1, rows)
         if c.isdigit():                 # centred in its cell, as in the game
             out[c] = CELL, [r >> 1 for r in rows]

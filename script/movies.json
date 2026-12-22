@@ -24,7 +24,7 @@
   "speaker": "ナレーション",
   "box": "movie",
   "jp": "魔族の咆哮天下に響けども 恐るるものなし",
-  "en": "Though the roar of demons echoes across the land, we know no fear."
+  "en": "Demons roar across the land, yet we know no fear."
  },
  {
   "id": "SINE01_04",
@@ -33,7 +33,7 @@
   "speaker": "ナレーション",
   "box": "movie",
   "jp": "我ら、その名を讃えん 永遠なるかな 永遠なるかな",
-  "en": "Let us sing the praises of that name, forever and forevermore..."
+  "en": "Let us praise that name, forever and forevermore..."
  },
  {
   "id": "SINE01_05",
@@ -1122,7 +1122,7 @@
   "speaker": "アーク",
   "box": "movie",
   "jp": "誰だ！",
-  "en": "Who's there!"
+  "en": "Who's there!?"
  },
  {
   "id": "SINE07_25",

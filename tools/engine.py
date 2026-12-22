@@ -25,7 +25,7 @@ import subtitles  # noqa: E402
 from exeasm import DATA, DELTA  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
-ENGINE, DIRECT_LO, TOK_LO, POOL_END = 0x800E0420, 0x800E2600, 0x800E2C00, 0x800E7000
+ENGINE, DIRECT_LO, TOK_LO, POOL_END = 0x800E0420, 0x800E2700, 0x800E2C00, 0x800E7000
 MOVIE_LO, EXE_END = 0x800EE900, 0x800F1000      # the movies' subtitles, behind the battle overlays; there the heap begins
 EVENT_LINE = 768                        # bytes of a dialogue line, with its NUL
 IN_TOKEN = re.compile(r"[fp]\d|l\d+,\d+|@\d+|_|sp")        # codes draw_string knows

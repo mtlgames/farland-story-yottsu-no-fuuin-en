@@ -270,7 +270,7 @@ def problems(entry, en, terms):
     # beet: descs padded with spaces to a measured wrap of 36 split words in a box that wraps at 38
     if re.search(r" {3,}", plain.strip(BLANK)) and not re.search(f"[{BLANK}]{{2,}}", jp):
         out.append("run of spaces inside the English (padding to force a wrap? use the line-break code)")
-    out += timing(jp, en)
+    out += voice_timing(en) if "voice" in entry else timing(jp, en)
     want = Counter(t.lower() for t in TOKEN.findall(jp) if not free(t) and not TIMED.fullmatch(t))
     have = Counter(t.lower() for t in TOKEN.findall(en) if not free(t) and not TIMED.fullmatch(t))
     if want != have and entry.get("box", "").startswith("event"):  # menus: layout codes, checked by boxes_check.py
@@ -323,6 +323,13 @@ def timing(jp, en):
     if len(have) - len(want) != 2 * pages or len(re.findall(r"\[k(?:[3-9]\d|\d{3})\]\[c\]", en)) < pages:
         return ["extra pauses: only [k40][c], to split a page that is too full"]
     return []
+
+
+def voice_timing(en):
+    """A line the original only speaks has no pauses to keep: they are set by ear, after the pauses of the voice."""
+    if any(int(n) > 255 for n in re.findall(r"\[k(\d+)\]", en)):
+        return ["a pause is a byte in the game: at most [k255]"]
+    return ["a page break needs a pause in front, [k40][c]"] if re.search(r"(?<!\d\])\[c\]", en) else []
 
 
 def stub(en, jp=""):

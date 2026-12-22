@@ -22,6 +22,8 @@ class Adapter(unittest.TestCase):
             self.assertEqual(batches.timing(jp, en), [], (jp, en))
         for jp, en in bad:
             self.assertTrue(batches.timing(jp, en), (jp, en))
+        for en, fine in (("A[k200] b[k255][c]c", True), ("A[k256] b", False), ("A[c]b", False), ("A", True)):
+            self.assertEqual(not batches.voice_timing(en), fine, en)
 
     def test_honorific_after_a_name(self):
         terms = [(["アーク"], ["Arc"], [])]

@@ -11,6 +11,8 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Boxes:    `python -X utf8 tools/box_shots.py` (after `build.py --markers`: one picture per text box in `work/qa/shots/`; about 10 min; compare with the original's in `work/states/`), then `python -X utf8 tools/boxes_check.py --shots`
 - Events:   `python -X utf8 tools/runs.py work/qa/ends --events` (every dialogue event untouched to its end; about 2 min), or `tools/runs.py OUT SCENE:FRAMES:EVERY ..` (shots of several scenes at once)
 - Inserted: `python -X utf8 tools/inserted.py` (build, smoke, every test, and `tools/limits.py`: nothing on the disc differs from the original but what may; about 1 min)
+- Tour:     `python -X utf8 tools/tour.py run` (`--jp` for the original), then `sheets` and `cover`: every page of text beside the original's in `work/qa/tour/`; plays only what a change touched (all: 15 min). `docs/re/debug.md`, "The tour"
+- QA:       `python -X utf8 tools/qa.py` (tour complete, sheets reviewed, every string shown, choices centred; after a new tour `--init` first, then `qa_gate.py todo` and `vqa.py` with `docs/visual-qa-brief.md`)
 - Script:   `python -X utf8 tools/translated.py` (all English, reviewed, graphics redrawn; after a text change run `python -X utf8 tools/review.py story` first: it reviews the changed chapters)
 - Graphics: `python -X utf8 tools/gfx.py` (redrawn pictures beside the originals in `work/gfx/`; the build makes them itself). Speech: `tools/voices.py` (every voice as .wav, transcripts)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (xdelta patch against track 1 + verify; written in phase 9; never publish without the user)

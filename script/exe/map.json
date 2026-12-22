@@ -6,7 +6,7 @@
   ],
   "box": "gather",
   "jp": "集合をかけますか？ 　はい　 いいえ ",
-  "en": "Gather everyone here?\n[@24]Yes[@104]No"
+  "en": "Gather everyone here?\n[@26]Yes[@102]No"
  },
  {
   "id": "800206f0",
@@ -39,7 +39,7 @@
   "box": "turn_banner",
   "copy": 14,
   "jp": "  魔軍の行動  ",
-  "en": "[_]Demons' move"
+  "en": "[@21]Demons' move"
  },
  {
   "id": "8002070c",
@@ -49,7 +49,7 @@
   "box": "turn_banner",
   "copy": 14,
   "jp": "アーク達の行動",
-  "en": "[_]Arc's move"
+  "en": "[@29]Arc's move"
  },
  {
   "id": "800207f8",
@@ -98,7 +98,7 @@
   "box": "chest",
   "copy": 16,
   "jp": "     手に入れた",
-  "en": "obtained!"
+  "en": "[@16]obtained!"
  },
  {
   "id": "80020854",

@@ -6,7 +6,7 @@
   ],
   "box": "weapon_actions",
   "jp": "はずす",
-  "en": "Remove"
+  "en": "[_]Remove"
  },
  {
   "id": "80021420",
@@ -15,7 +15,7 @@
   ],
   "box": "weapon_actions",
   "jp": " 装備 ",
-  "en": "[_]Equip"
+  "en": "[_] Equip"
  },
  {
   "id": "80021428",
@@ -24,7 +24,7 @@
   ],
   "box": "weapon_actions",
   "jp": " 売る ",
-  "en": "[_]Sell"
+  "en": "[@17]Sell"
  },
  {
   "id": "80021430",
@@ -156,7 +156,7 @@
   ],
   "box": "trade_question",
   "jp": " 交換する武器を選んでください ",
-  "en": "[_]Choose a weapon to trade."
+  "en": "[@51]Choose a weapon to trade."
  },
  {
   "id": "80098068",
@@ -181,7 +181,7 @@
    ]
   ],
   "jp": "0000ｺﾞｰﾙﾄﾞです   売りますか？\n は い  いいえ",
-  "en": "0000 Gold.\nSell it?\n[@16]Yes[@73]No"
+  "en": "0000 Gold.\n[@16]Sell it?\n[@18]Yes[@78]No"
  },
  {
   "id": "800980b0",

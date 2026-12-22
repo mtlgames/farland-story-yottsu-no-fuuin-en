@@ -8,7 +8,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path += [str(ROOT / "tools"), str(ROOT / "tests")]
 from test_engine import Console, HAVE_ROM, STACK, STOP, reg, unicorn  # noqa: E402
 
-CONTEXT, VARS, STATE, TEXT = 0x800D5BFC, 0x80130000, 0x80097A0E, 0x80130008
+CONTEXT, VARS, STATE, TEXT, OP = 0x800D5BFC, 0x80130000, 0x80097A0E, 0x80130008, 0x80140000
 
 
 @unittest.skipUnless(HAVE_ROM, "needs the original disc")
@@ -96,6 +96,31 @@ class Routines(unittest.TestCase):
         self.assertEqual(busy(comes=0), 0)                      # more speech for the same line
         self.assertEqual(busy(comes=0, done=9), 1)              # no: that was the last chunk
         self.assertEqual(busy(window=0), 0)
+
+    def test_next_line_waits_for_the_last(self):
+        """Op 25 without an op 2B in front: 1 = the next stop starts, 0 = the op comes again."""
+        def goes(speaking=0, window=1, comes=1, typed=0x20, time=0, passed=0, held=0, circle=0):
+            self.pc.write(VARS, bytes(0x200))
+            self.put(0x800D8E7E, "H", circle)
+            self.put(VARS, "h", comes)
+            self.put(VARS + 0x18, "H", window)
+            self.put(VARS + 0x36, "B", typed)
+            self.put(self.labels["line_time"], "HHHH", time, 100, passed, held)
+            for a, v in ((0x8004E740, speaking), (0x8004E780, 1), (0x8002E5E0, 0)):
+                self.pc.write(a, struct.pack("<II", 0x03E00008, 0x24020000 | v))
+                self.pc.uc.ctl_remove_cache(a & 0x1FFFFF, (a & 0x1FFFFF) + 8)
+            self.pc.uc.ctl_flush_tb()
+            out = self.pc.call(self.labels["next_stop"], s0=OP)
+            # held: not 0, or op 06 would count the op as done and the line's voice would be lost
+            self.assertEqual(self.pc.read(OP + 8, 2), b"\0\0" if out else b"\2\0")
+            if out:                                            # the next line starts from nothing
+                self.assertEqual(self.pc.read(self.labels["line_passed"], 4), bytes(4))
+            return out
+
+        self.assertEqual((goes(), goes(time=169), goes(time=170)), (0, 0, 1))
+        self.assertEqual((goes(speaking=1), goes(speaking=1, time=170), goes(typed=0, time=170)), (0, 1, 0))
+        self.assertEqual((goes(circle=0x20), goes(typed=0, circle=0x20)), (1, 0))
+        self.assertEqual((goes(comes=0), goes(window=0), goes(passed=1), goes(typed=0, held=600)), (1, 1, 1, 1))
 
 
 if __name__ == "__main__":

@@ -62,7 +62,7 @@
   ],
   "box": "shop_question",
   "jp": " 買いますか  はい いいえ",
-  "en": "[_]Buy it?\n[@8]Yes[@57]No"
+  "en": "[@31]Buy it?\n[@14]Yes[@66]No"
  },
  {
   "id": "800202cc",

@@ -12,7 +12,7 @@ disc for that; `SYSTEM.CNF` finds it by name.
 | From | What |
 |---|---|
 | `800E0420` | code, both fonts, the dialogue line buffer (768 bytes) |
-| `800E2600` | strings with codes only the game's printer knows (`[c]`, `[k]`, `[w]`, `[n]`), and attack names too long for their overlay |
+| `800E2700` | strings with codes only the game's printer knows (`[c]`, `[k]`, `[w]`, `[n]`), and attack names too long for their overlay |
 | `800E2C00-800E7000` | all other strings ("token pool", 17,408 bytes); subtitles that no longer fit theirs |
 | `800E7000-800E7FFF` | debug tool only |
 | `800E8000-800EE8FF` | zeros in the file: the battle overlays load here |
@@ -50,6 +50,8 @@ in the buffer no name is cut, and every buffer keeps its size.
 - `8005AE54` strlen: a pool string counts the cells it covers.
 - `80039958`, `800494E8`: the lower windows of shop and weapon menu are written anew: description on two lines, then
   `Users: A, B, C`, then the effect. The label stands in front, unlike が使えます.
+- `price_row` (shop quantities, `80039D00`), `partner_row` (whom to trade a weapon with, `8004A27C`): the game relies on rows
+  that fill their window exactly; the English ones end with a line break.
 - `80049250`: the class change message is one sentence now instead of four columns.
 
 ## Rules for the English of special strings (the build checks them)
@@ -85,10 +87,15 @@ EVE file is packed (tests: `tests/test_spoken.py`; the list with sides: run it).
   portrait. The voice, a stop of its own before, gets the flag `4000` in its second half-word: `chain_state` (`8004EC14`)
   plays such a chunk right behind the one before, and skips it with it.
 - Portraits come from the disc: the speaker's usual side, the height the other portrait leaves free. Speakers without one have
-  their name in front of the line.
+  their name in front of the line. When an added portrait took the place of one the original still shows, the original's comes
+  back in front of the next line of its own (D26); two portraits in a row chain like one.
 
 ## Time to read
 English takes longer to read than the voice takes to speak. `line_busy` (op 2B, `8002EA14`) keeps a line after its voice,
 `page_read` a page before `[c]`, until 1.5 frames a letter and 20 more have passed since the last letter. Circle ends the
-wait at once. All 177 dialogue events run to their end untouched, 3.3% longer than in Japanese, 12 seconds in the worst one
+wait at once. Two scripts start the next line without an op 2B for the one that stands there (`ST06C_01`, `ST13B_01`): `next_stop`
+(op 25, `8002E530`) holds until that line is typed and there was time to read it. A line and its voice are two stops, asked for by two ops 25 in
+one frame (`06 2`, `25`): the second must go at once. While it holds, the op keeps state 2 (`stop_state`); with 0 op 06 took
+it for done, and the voices of the scene came one line late. `tools/tour.py sheets` compares each voice's start with the
+original's (`voices`). All 177 dialogue events run to their end untouched, 3.3% longer than in Japanese, 12 seconds in the worst one
 (`tools/runs.py OUT --events`, on both discs).

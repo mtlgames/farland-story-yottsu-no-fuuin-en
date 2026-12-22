@@ -627,7 +627,7 @@
   "speaker": "店の人",
   "box": "event_lower",
   "jp": "あの魔物は、かなり前にも一度現れたことがあるらしい。その時に奴を倒した武器が、どこかに隠されているらしい",
-  "en": "They say that monster appeared once before, a long while back.[k40][c]And the weapon that beat it then is supposed to be hidden away somewhere."
+  "en": "They say that monster appeared once before, a long while back.[k181][c]And the weapon that beat it then is supposed to be hidden away somewhere."
  },
  {
   "id": "ST08S04_v01",
@@ -1047,7 +1047,7 @@
   "speaker": "ギル",
   "box": "event_lower",
   "jp": "それは無理な相談ですよ。やっと手に入れたんですからね。村人たちをしもべにしたところでもありますし",
-  "en": "Oh, I couldn't possibly. Not after all the trouble I took to get it.[k40][c]And I've just made the villagers my servants, too."
+  "en": "Oh, I couldn't possibly. Not after all the trouble I took to get it.[k149][c]And I've just made the villagers my servants, too."
  },
  {
   "id": "ST19C_v07",
@@ -1087,7 +1087,7 @@
   "speaker": "ギル",
   "box": "event_lower",
   "jp": "魔王って、何？ザヴェルが？魔王？あなた方、本当に愉快だ。あんな奴を魔王だと思っていたとは！",
-  "en": "Demon King? What, Zavel? The Demon King? Oh, you people are a delight![k40][c]Fancy taking the likes of him for the Demon King!"
+  "en": "Demon King? What, Zavel? The Demon King? [k210]Oh, you people are a delight![k255][c]Fancy taking the likes of him for the Demon King!"
  },
  {
   "id": "ST19C_v14",
@@ -1097,7 +1097,7 @@
   "speaker": "ギル",
   "box": "event_lower",
   "jp": "これは、おしゃべりが過ぎましたな。安心してください。あなたの剣で真の魔王を復活させてみせますから。そのためには、アーク殿下、死んでください",
-  "en": "Oh dear, I've said too much. Don't you worry, I'll revive the true Demon King with that sword of yours.[k40][c]So, Prince Arc, do be a dear and die."
+  "en": "Oh dear, I've said too much. [k124]Don't you worry, I'll revive the true Demon King with that sword of yours.[k193][c]So, Prince Arc, do be a dear and die."
  },
  {
   "id": "ST19D_v01",
@@ -1157,7 +1157,7 @@
   "speaker": "ギル",
   "box": "event_lower",
   "jp": "いやー、助かりましたよ。人間が私を浄化させるなんてことは、無理無理。でもね、さすがにこの状態で戦うわけにはいきません。今日のところは失礼いたします",
-  "en": "Phew, what a relief! A human purify me? Never, never![k40][c]Still, I can't very well fight in this state. I'll take my leave for today."
+  "en": "Phew, what a relief! [k250]A human purify me? Never, never![k202][c]Still, I can't very well fight in this state. I'll take my leave for today."
  },
  {
   "id": "ST19E_v13",
@@ -1247,7 +1247,7 @@
   "speaker": "店の人",
   "box": "event_lower",
   "jp": "ここはその昔、ドラゴンの聖地だった。今では魔物と一緒にされとるが、昔は気高い生き物だったのじゃよ",
-  "en": "Long ago, this was a holy place of the dragons.[k40][c]They get lumped in with monsters now, but they were noble creatures once, I tell you."
+  "en": "Long ago, this was a holy place of the dragons.[k116][c]They get lumped in with monsters now, but they were noble creatures once, I tell you."
  },
  {
   "id": "ST21S01_v02",
@@ -1267,7 +1267,7 @@
   "speaker": "店の人",
   "box": "event_lower",
   "jp": "ほほほ、こういう雪で作った家を、かまくらというんじゃよ。中は意外と暖かいじゃろ。さあ、また何か欲しくなったら寄ってくれ",
-  "en": "Ho ho ho! A house made of snow like this is called a kamakura, you know.[k40][c]Warmer inside than you'd think, eh? Now, drop by again if you need anything else."
+  "en": "Ho ho ho! A house made of snow like this is called a kamakura, you know.[k181][c]Warmer inside than you'd think, eh? Now, drop by again if you need anything else."
  },
  {
   "id": "ST22B_v01",
@@ -1287,7 +1287,7 @@
   "speaker": "ギル",
   "box": "event_lower",
   "jp": "そうはいきませんよ。もうちょっとで復活の方法がわかるんですから。あなた方のお相手は、こいつが代わりにしますから",
-  "en": "Oh, I can't have that. I'm this close to learning how to revive the Demon King.[k40][c]This fellow will be keeping you company in my place."
+  "en": "Oh, I can't have that. I'm this close to learning how to revive the Demon King.[k210][c]This fellow will be keeping you company in my place."
  },
  {
   "id": "ST22B_v05",
@@ -1467,7 +1467,7 @@
   "speaker": "ギル",
   "box": "event_lower",
   "jp": "ヒャーッヒャッヒャッヒャッ！苦しめ、苦しめ！次はあなた方の番ですよ。さあ、来ていただきましょう、私の魔界に！",
-  "en": "Hyaaa ha ha ha ha! Suffer, suffer! You people are next.[k40][c]Now then, do come along, into my very own Demon World!"
+  "en": "Hyaaa ha ha ha ha! [k205]Suffer, suffer! You people are next.[k70][c]Now then, do come along, into my very own Demon World!"
  },
  {
   "id": "ST23D_v37",
@@ -1507,7 +1507,7 @@
   "speaker": "ギル",
   "box": "event_lower",
   "jp": "ここは私の作った魔界ですからね。でも残念ながら、命までは奪えないんですよ。まあ、フェルサリアの剣が使えなければ、皆さん死の世界にお連れできるんでしょうけど",
-  "en": "This is a Demon World of my own making, you see. Sadly, that alone won't let me take your lives.[k40][c]Still, if you can't use the Sword of Felsaria, I daresay I can take you all to the world of the dead."
+  "en": "This is a Demon World of my own making, you see. Sadly, that alone won't let me take your lives.[k193][c]Still, if you can't use the Sword of Felsaria, I daresay I can take you all to the world of the dead."
  },
  {
   "id": "ST24B_v14",
@@ -1557,7 +1557,7 @@
   "speaker": "ギル",
   "box": "event_lower",
   "jp": "それはできませんな。私には、魔界の王を復活させるという使命がありますの。このザヴェルの残していった黒い光を使ってね",
-  "en": "I'm afraid I can't do that. I have a mission, you see: to revive the king of the Demon World.[k40][c]With this black light that Zavel left behind."
+  "en": "I'm afraid I can't do that. I have a mission, you see: to revive the king of the Demon World.[k224][c]With this black light that Zavel left behind."
  },
  {
   "id": "ST24C_v10",
@@ -1567,7 +1567,7 @@
   "speaker": "ギル",
   "box": "event_lower",
   "jp": "正解！でもね、やっぱり二つ足りないんです。フェリオ殿の魂と、フェルサリアの剣の力がね",
-  "en": "Correct! But, you know, I'm still two things short.[k40][c]Ferio-dono's soul, and the power of the Sword of Felsaria."
+  "en": "Correct! But, you know, I'm still two things short.[k158][c]Ferio-dono's soul, and the power of the Sword of Felsaria."
  },
  {
   "id": "ST24C_v12",
@@ -1637,7 +1637,7 @@
   "speaker": "イマイラ",
   "box": "event_lower",
   "jp": "まったく、ザヴェルといい、ギルといい、役に立たん。仕方あるまい。魔界の王イマイラが、自らお前たちを殺して、復活の足掛かりにしてやろう",
-  "en": "Really. First Zavel, now Gil. Useless, both of them. Very well.[k40][c]I, Imaira, king of the Demon World, shall kill you myself and make your deaths the first step to my revival."
+  "en": "Really. First Zavel, now Gil. Useless, both of them. [k240]Very well.[k81][c]I, Imaira, king of the Demon World, shall kill you myself and make your deaths the first step to my revival."
  },
  {
   "id": "ST25A_v01",

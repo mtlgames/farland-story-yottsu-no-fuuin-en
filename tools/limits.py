@@ -29,12 +29,14 @@ FILES = re.compile(r"SLPS_007\.97|EVE/\w+\.EVE|BIN/[LR]_\w+\.BIN|MAPCNS\.SP3|TIT
 SECTOR = disc.SECTOR
 ADDIU, LUI = 9, 15
 HOOKS = [tuple(int(x, 16) for x in r.split("-")) for r in """
-8000F81C-8000F820 80028958-80028960 8002EA14-8002EA18 800326D8-800326DC 80033220-80033224 80033238-8003323C
+8000F81C-8000F820 80028958-80028960 8002E570-8002E578 8002E59C-8002E5A0 8002EA14-8002EA18 800326D8-800326DC
+80033220-80033224
+80033238-8003323C
 8003326C-80033270 800332C8-800332CC 800332E4-800332E8 80033370-80033374 800333F4-800333F8 80033478-8003347C
 800334FC-80033500 80033580-80033584 80033604-80033608 80033674-80033678 800336C8-800336CC 800336E4-800336E8
 800338CC-800338D0 800338E8-800338EC 80033EA4-80033EA8 80033EF8-80033EFC 80039958-80039960 80039D00-80039D0C
 80039D1C-80039D20 800401C4-800401CC 80049250-80049254 80049264-80049268 80049284-80049288 80049298-8004929C
-800494E8-800494F0 8004A9DC-8004A9E0 8004BAFC-8004BB1C 8004C314-8004C318 8004E66C-8004E670 8004E6CC-8004E704
+800494E8-800494F0 8004A27C-8004A280 8004A2C0-8004A2C4 8004A9DC-8004A9E0 8004BAFC-8004BB1C 8004C314-8004C318 8004E66C-8004E670 8004E6CC-8004E704
 8004EB04-8004EB08 8004EC14-8004EC1C 8005AD38-8005AD3C 8005AD70-8005AD74 8005AE54-8005AE5C 800653B0-800653B4
 800655C0-800655C4 80065618-80065624 80065848-80065850 80065C00-80065C04""".split()]
 
@@ -134,8 +136,10 @@ def overlay_problems(name, new, rows):
 
 
 def event_problems(name, new):
-    """The original's chunks in their order, with only the texts exchanged and the added ones before flagged voices."""
+    """The original's chunks in their order, with only the texts exchanged, the added ones before flagged voices, and
+    portraits of the file put back."""
     old, known, out, i, voice, added = eve_parse(original(f"EVE/{name}.EVE")), spoken.lines().get(name, {}), [], 0, 0, []
+    back = True                          # all that was added so far is portraits from further up
     for kind, sub, data, pad in eve_parse(new):
         if i == len(old):
             return [*out, f"{name}: chunks behind the last one"]
@@ -145,11 +149,12 @@ def event_problems(name, new):
             i, voice = i + 1, voice + (kind == spoken.VOICE)
             if flagged and (voice not in known or [x for x in added if x != spoken.FACE] != [spoken.TEXT]):
                 out.append(f"{name}: voice {voice} is flagged, before it stand {added}")
-            if added and not flagged:
+            if added and not flagged and not back:
                 out.append(f"{name}: chunk {i} has something new before it")
-            added = []
+            added, back = [], True
         elif kind in (spoken.FACE, spoken.TEXT):
             added.append(kind)
+            back &= kind == spoken.FACE and any((sub, data) == c[1:3] for c in old[:i] if c[0] == kind)
         else:
             return [*out, f"{name}: chunk {i} was {k}/{s}, is {kind}/{sub}"]
     return out + ([] if i == len(old) and not added else [f"{name}: {len(old) - i} chunks lost, {len(added)} at the end"])

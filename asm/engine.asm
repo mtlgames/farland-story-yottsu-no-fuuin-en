@@ -135,6 +135,11 @@ MOVIE_WORK  equ ((W_CARD + CARD_SIZE + 3) / 4 * 4)
 .org 0x80039D1C
     sb      zero, -1(s0)
 
+; the list of partners to trade with: the same with its rows of 10 cells
+.org 0x8004A27C :: jal partner_row
+.org 0x8004A2C0
+    sb      zero, 0xD7(v0)
+
 ; "<name> is now a <class>": four columns of a 32-byte buffer (800B3D74) before, now one sentence
 .org 0x80049250 :: jal sentence_start
 .org 0x80049264 :: jal sentence_more
@@ -156,6 +161,10 @@ MOVIE_WORK  equ ((W_CARD + CARD_SIZE + 3) / 4 * 4)
     nop
 .org 0x8004EB04 :: jal dialogue_tick
 .org 0x8002EA14 :: jal line_busy
+.org 0x8002E570             ; op 25: v0 = its state, 0 new, 1 running, and 2 held back by next_stop
+    j       stop_state
+    addiu   t0, v0, -1
+.org 0x8002E59C :: jal next_stop
 
 ; movies: subtitles and the title card
 .org 0x80065848             ; start a movie (its place on the disc, ...)
@@ -899,6 +908,20 @@ price_row:
     j       0x80040220
     sb      v0, 5(a0)
 
+; one name of the list of partners to trade with: 9 bytes and the end of the line
+partner_row:
+    addiu   sp, sp, -0x18
+    sw      ra, 0x10(sp)
+    sw      a0, 0x14(sp)
+    jal     0x800401C4
+    li      a2, 9
+    lw      a0, 0x14(sp)
+    lw      ra, 0x10(sp)
+    li      v0, 0x0A
+    sb      v0, 9(a0)
+    jr      ra
+    addiu   sp, sp, 0x18
+
 ; copies of the class change message: a1 behind what stands in the buffer, as a bare token (3 bytes)
 sentence_start:
     lui     a0, 0x800B
@@ -1228,6 +1251,9 @@ line_busy:
     sw      ra, 0x10(sp)
     jal     0x8004E740
     nop
+    li      t1, 1
+    lui     t4, hi(line_passed)
+    sh      t1, lo(line_passed)(t4)     ; whether it ends by itself or with circle, next_stop needn't hold the line
     bnez    v0, @@done
     lw      t0, CONTEXT
     nop
@@ -1240,8 +1266,10 @@ line_busy:
     beqz    t2, @@last
     lh      t3, 0(t0)
     nop
-    beqz    t3, @@done          ; a voice comes next
+    bnez    t3, @@last
     nop
+    b       @@done              ; a voice comes next: that one's end decides
+    sh      zero, lo(line_passed)(t4)
 @@last:
     andi    t1, t1, 0x20
     beqz    t1, @@done          ; still typing
@@ -1255,10 +1283,79 @@ line_busy:
     jr      ra
     addiu   sp, sp, 0x18
 
+; Op 25 starts the next stop of the event file. Some scripts do so without an op 2B for the line that stands there, and the new
+; line would wipe it out. In place of 8004E780(what to start, state): hold on until the line is typed and there was time
+; to read it. Not for a voice alone, which leaves the line, nor after an op 2B, which has seen to it or was ended with
+; circle. HOLD_MAX: never wait for ever.
+; While it holds, the op's state must not be 0: op 06 (do the next op n times) counts an op that returns with 0 as done, and
+; the voice of a line, started by the second of two ops 25, would be lost.
+HOLD_MAX equ 600
+stop_state:
+    bnez    t0, @@start
+    li      v0, 5
+    j       0x8002E5B8          ; running: until the player is ready again
+    nop
+@@start:
+    j       0x8002E578
+    nop
+next_stop:
+    addiu   sp, sp, -0x18
+    sw      ra, 0x10(sp)
+    lw      t0, CONTEXT
+    lui     t4, hi(line_passed)
+    lhu     t1, lo(line_passed)(t4)
+    lhu     t2, 0x18(t0)
+    bnez    t1, @@go
+    lh      t3, 0(t0)
+    beqz    t2, @@go            ; no window
+    nop
+    beqz    t3, @@go            ; a voice
+    lhu     t1, lo(line_held)(t4)
+    nop
+    sltiu   t2, t1, HOLD_MAX
+    beqz    t2, @@go
+    addiu   t1, t1, 1
+    sh      t1, lo(line_held)(t4)
+    lbu     t1, 0x36(t0)
+    nop
+    andi    t1, t1, 0x20
+    beqz    t1, @@hold          ; still typing
+    lui     t1, 0x800E
+    lhu     t1, -0x7182(t1)     ; buttons just pressed
+    nop
+    andi    t1, t1, 0x20
+    bnez    t1, @@go
+    nop
+    jal     was_read
+    nop
+    bnez    v0, @@go
+    nop
+@@hold:
+    li      t0, 2
+    sh      t0, 8(s0)
+    lw      ra, 0x10(sp)
+    j       0x8002E5E0          ; the op comes again in the next frame
+    addiu   sp, sp, 0x18
+@@go:
+    sh      zero, 8(s0)         ; the op counts it up to 1 now
+    lui     t4, hi(line_passed)
+    sh      zero, lo(line_passed)(t4)
+    sh      zero, lo(line_held)(t4)
+    lui     a0, 0x8009
+    lhu     a0, 0x7A10(a0)
+    la      a1, 0x80097A0E
+    lw      ra, 0x10(sp)
+    j       0x8004E780
+    addiu   sp, sp, 0x18
+
 .align 4
 line_time:                      ; frames since the last letter
     .halfword 0
 line_letters:                   ; letters on the page
+    .halfword 0
+line_passed:                    ; 1: an op 2B has waited for the line, or circle has ended it
+    .halfword 0
+line_held:                      ; frames next_stop has waited
     .halfword 0
 
 ; ---------------------------------------------------------------------------------------------------------------------

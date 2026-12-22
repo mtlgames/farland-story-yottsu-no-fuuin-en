@@ -317,7 +317,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "異国の戦士が使っていたという強力な投げ斧。",
-  "en": "A powerful throwing axe said to be used by\nforeign warriors."
+  "en": "A powerful throwing axe said to have been\nused by foreign warriors."
  },
  {
   "id": "800229cc",
@@ -357,7 +357,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "幸運を呼び込むといわれる靴。",
-  "en": "Shoes that are said to bring good luck."
+  "en": "A pair of shoes said to bring good luck."
  },
  {
   "id": "80022a70",
@@ -427,7 +427,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "上位魔術師の証。",
-  "en": "Proof of a high-ranking sorcerer."
+  "en": "The mark of a high-ranking sorcerer."
  },
  {
   "id": "80022b34",
@@ -1082,7 +1082,7 @@
   "box": "item_effect",
   "copy": 60,
   "jp": "使うと敏捷さが 5増加する。",
-  "en": "Use it to raise Agility by 5."
+  "en": "Use them to raise Agility by 5."
  },
  {
   "id": "800234a4",

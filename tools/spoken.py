@@ -7,7 +7,7 @@ voice without text go a portrait and a text; the voice, a stop of its own before
 asm/engine.asm (chain_state) plays it together with them. So the scripts stay as they are.
 
 - A speaker who has a portrait somewhere on the disc gets it, on the side it is drawn for, at the other height than the
-  portrait it faces. The others are named in the text ("Knight: ..."), except where the game hides who speaks (LABEL).
+  portrait it faces. Whoever stood on that side in the original is put back with the next line. The others are named in the text ("Knight: ..."), except where the game hides who speaks (LABEL).
 - Voices that follow each other without a stop for something else are shown as one text, as far as one page holds them.
 """
 import hashlib
@@ -96,8 +96,16 @@ def add(name, chunks):
         for group in joined(run):
             first[group[0]["voice"]] = group
     voice = 0
+    was, now = {}, {}                   # {side: portrait}: in the original, and with the added lines
     for kind, sub, data, pad in chunks:
+        if kind in (FACE, TEXT):        # an added speaker took somebody's side: put that portrait back
+            for side in was:
+                if now[side] != was[side] and not (kind == FACE and sub & 1 == side):
+                    now[side] = was[side]
+                    heights[side] = was[side][0] >> 1
+                    out.append((FACE, *was[side], b""))
         if kind == FACE:
+            was[sub & 1] = now[sub & 1] = sub, data
             heights[sub & 1] = sub >> 1
         voice += kind == VOICE
         if kind == VOICE and voice in first:
@@ -108,6 +116,7 @@ def add(name, chunks):
             else:
                 height = {UPPER: LOWER, LOWER: UPPER}[heights.get(1 - side, LOWER)]
                 heights[side] = height
+                now[side] = side + 2 * height, face
                 out.append((FACE, side + 2 * height, face, b""))
             text = label(group[0]) + " ".join(e["en"] for e in group)
             out.append((TEXT, height, english.encode(boxes_check.flow(text, "event_lower")) + b"\0", b""))

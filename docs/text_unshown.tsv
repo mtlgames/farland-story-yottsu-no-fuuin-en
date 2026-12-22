@@ -1,0 +1,5 @@
+80021618	the "!" behind "Arc reached level 2" on the map: one character, the check can't tell it from others; seen in fight_levelup_map
+80021634	the full stop behind "Attack rose by 1" on the map: one character, the check can't tell it from others; seen in fight_levelup_map
+80021434	the "!" behind the new class after a class change: one character; seen in class_change
+8001fe10	the row "25/ 99" under "Arc recovered 20 HP.": the game writes its numbers into it, so it never appears as stored; seen in x_use22
+8001fe24	a line break and nothing else

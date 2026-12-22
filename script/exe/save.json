@@ -98,7 +98,7 @@
   ],
   "box": "save_slot",
   "jp": "\n　　　　未使用",
-  "en": "\n[@72]Not used"
+  "en": "\n[@65]Not used"
  },
  {
   "id": "80020e08",
@@ -143,7 +143,7 @@
   ],
   "box": "card_yes_no",
   "jp": " はい いいえ",
-  "en": "[@12]Yes[@60]No"
+  "en": "[@14]Yes[@66]No"
  },
  {
   "id": "80020ec0",
@@ -179,7 +179,7 @@
   ],
   "box": "save_slot",
   "jp": "アークのレベル ",
-  "en": "Arc's level[sp]"
+  "en": "\nArc's level[sp]"
  },
  {
   "id": "80020ee8",
@@ -188,7 +188,7 @@
   ],
   "box": "card_format",
   "jp": "メモリーカードが初期化されていません。初期化しますか？\n　　 はい 　　　　いいえ　　",
-  "en": "The memory card is not formatted.\nFormat it?\n[@32]Yes[@128]No"
+  "en": "The memory card is not formatted.\nFormat it?\n[@46]Yes[@162]No"
  },
  {
   "id": "80020f3c",
@@ -225,7 +225,7 @@
   ],
   "box": "card_checking",
   "jp": "メモリーカードチェック中",
-  "en": "Checking memory card..."
+  "en": "[@35]Checking memory card..."
  },
  {
   "id": "80020fac",
@@ -244,7 +244,7 @@
   ],
   "box": "card_busy",
   "jp": "　　　　　セーブ中　　　　　",
-  "en": "[@84]Saving..."
+  "en": "[@91]Saving..."
  },
  {
   "id": "80020ff4",
@@ -254,7 +254,7 @@
   ],
   "box": "card_busy",
   "jp": "　　　　　ロード中　　　　　",
-  "en": "[@81]Loading..."
+  "en": "[@89]Loading..."
  },
  {
   "id": "80021014",
