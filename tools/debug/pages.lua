@@ -14,6 +14,7 @@
 --   STRESS={w={ids}, i=item count, u=n}: the party has top numbers and these weapons; the cursor's cell shows unit n
 --   STRESS={item=id, keys={'down', ..}}: this item is the first in the bag; keys pressed 60 frames apart once the scene stands
 --   STRESS={drop=id}: the enemy killed in the battle scene leaves this item
+--   STRESS={speed=n}: battle animation off, message speed 0, 60 or 120: only then the settings have their third row
 local IDX, RING = 0x800E7100, 0x800E7200
 local settle = SETTLE or 14
 local mem = PCSX.getMemPtr()
@@ -62,6 +63,7 @@ local function stress(n)
   if r32(0x800B3ADC) == 0 then return end -- no stage yet
   if STRESS.item then w16(0x80094944, STRESS.item) end
   if STRESS.drop then w16(0x800C1014, STRESS.drop) end
+  if STRESS.speed then w8(0x800D9A18, 0); w8(0x800980F0, STRESS.speed) end
   if not STRESS.w then return end
   for i = 0, 15 do
     local u = 0x800DD98C + 28 * i

@@ -187,6 +187,8 @@ def jobs(which):
         out[f"x_use{i:02d}"] = ["SCENE='item_use'", f"STRESS={{item={i},keys={{'circle','circle'}}}}", "LINGER=400",
                                 "SETTLE=20", *PROOF], "9000"
     out["x_drop"] = ["SCENE='fight_kill'", f"STRESS={{drop={widest_weapons()[0]}}}", "LINGER=1000", "SETTLE=10", *PROOF], "9000"
+    for speed in (0, 60, 120):
+        out[f"x_settings{speed:03d}"] = ["SCENE='settings'", f"STRESS={{speed={speed}}}", "LINGER=200", "SETTLE=20", *PROOF], "9000"
     rows = {e["id"]: e["en"] for es in script.load().values() for e in es}
     for at in range(0, len(VIEWED), 20):
         # without the line breaks at the end, which would turn the viewer's page

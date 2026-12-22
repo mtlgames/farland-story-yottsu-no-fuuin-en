@@ -43,7 +43,7 @@ A strategy RPG on a map of cells. Circle confirms, cross cancels.
 - English that reads wrong: typos, a name that differs from the glossary, a menu label that doesn't say what the option does
   (check by choosing it), an answer that doesn't match its question, a line that doesn't fit who speaks or what just happened.
 - Freezes, black screens that stay, a cursor that doesn't move, input that does nothing, numbers that can't be right.
-- Not defects: voices in Japanese; two-letter marks and icons listed in `docs/visual-qa-brief.md`; blur or a half-drawn box
+- Not defects: voices in Japanese; shopkeepers' lines without a portrait or a name (D20: they have none on the disc); two-letter marks and icons listed in `docs/visual-qa-brief.md`; blur or a half-drawn box
   in a frame shot during a fade.
 
 ## What to look at

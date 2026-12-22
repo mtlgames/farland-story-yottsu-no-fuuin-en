@@ -2,7 +2,8 @@
 
     python -X utf8 tools/campaign.py run                 # one go, about 10-20 min; states of every stage's first turn in
                                                          # work/qa/campaign/stNN.sstate (starts for the playtesters)
-    python -X utf8 tools/campaign.py run --stages 7,12   # only these stages, side by side, from the states of a run
+    python -X utf8 tools/campaign.py run --start 10      # go on from the state of stage 10 (after a run that stopped there)
+    python -X utf8 tools/campaign.py run --stages 7,12  # only these stages, side by side, from the states of a run
     python -X utf8 tools/campaign.py check               # exit 0 when every stage was won on this very disc, the last one led
                                                          # to the staff roll, and docs/bugs.md has no open line
 
@@ -50,7 +51,7 @@ def play(folder, *more):
     return code, won, bad
 
 
-def run(stages):
+def run(stages, start=None):
     sha = disc()
     old = json.loads(WON.read_text(encoding="utf-8")) if WON.is_file() else {}
     won = set(old["won"]) if old.get("disc") == sha else set()
@@ -61,6 +62,12 @@ def run(stages):
                         "120000", *more)
         with ThreadPoolExecutor(4) as pool:
             results = list(pool.map(one, stages))
+    elif start is not None:
+        folder = OUT / f"from{start:02d}"
+        results = [play(folder, "--state-in", str(OUT / f"st{start:02d}.sstate"), "--var", "RESUME=1", "--frames", "900000",
+                        "--timeout", "5400")]
+        for p in folder.glob("st*.sstate"):
+            p.replace(OUT / p.name)
     else:
         shutil.rmtree(OUT, ignore_errors=True)
         won, results = set(), [play(OUT, "--frames", "900000", "--timeout", "5400")]
@@ -93,8 +100,9 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("what", choices=["run", "check"])
     ap.add_argument("--stages", help="stage numbers, with commas")
+    ap.add_argument("--start", type=int, metavar="N", help="go on from the state of stage N, to the end")
     a = ap.parse_args()
-    return check() if a.what == "check" else run([int(n) for n in a.stages.split(",")] if a.stages else [])
+    return check() if a.what == "check" else run([int(n) for n in a.stages.split(",")] if a.stages else [], a.start)
 
 
 if __name__ == "__main__":

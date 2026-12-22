@@ -46,6 +46,8 @@ into tracks first.
 
 ## Known issues
 
+- Forest of Spirits: before you beat the boss, beat the Dark Elf standing on the shop in the east, so that Lisa joins you.
+  If the boss falls first, the screen stays black for good. The Japanese game has the same bug.
 - A prayer in one late movie, about six seconds long, has no subtitle: its words can't be made out.
 - The names in the staff roll are the most likely readings of the kanji; no source for them was found.
 

@@ -26,6 +26,7 @@ helps most.
 | Voices | Japanese |
 
 Known issues:
+- Forest of Spirits: beat the Dark Elf on the eastern shop (Lisa then joins) before the boss, or the screen stays black for good. The Japanese game has the same bug.
 - A prayer of about six seconds in one late movie has no subtitle: its words can't be made out.
 - The names in the staff roll are the most likely readings of the kanji.
 - Tested in PCSX-Redux only, not on a real console.

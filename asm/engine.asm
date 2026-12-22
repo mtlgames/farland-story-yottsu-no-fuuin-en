@@ -83,8 +83,10 @@ MOVIE_WORK  equ ((W_CARD + CARD_SIZE + 3) / 4 * 4)
 
 .org 0x8004C314             ; settings: the first row's label takes 14 cells, not the 89 bytes to the end of the buffer
     ori     a2, zero, 14
+.org 0x8004C3D0             ; settings with the battle animation off: a third row. The Japanese second row fills its line and
+    jal     copy_next_row   ; wraps by itself
 
-.org 0x8004E66C             ; dialogue box: five lines of 13 pixels
+.org 0x8004E66C            ; dialogue box: five lines of 13 pixels
     jal     dialogue_box
 
 .org 0x8004E6CC             ; the dialogue line goes into a larger buffer (256 bytes before)
@@ -772,6 +774,21 @@ put_token:
     sb      t0, 2(a0)
     jr      ra
     addiu   a0, a0, 3
+
+; copy(to, from, n) on a new line, one cell in like the rows above. Returns two more than copy_cells does.
+copy_next_row:
+    addiu   sp, sp, -8
+    sw      ra, 4(sp)
+    li      t0, 0x0A
+    sb      t0, 0(a0)
+    li      t0, 0x20
+    sb      t0, 1(a0)
+    jal     copy_cells
+    addiu   a0, a0, 2
+    lw      ra, 4(sp)
+    addiu   v0, v0, 2
+    jr      ra
+    addiu   sp, sp, 8
 
 ; copy(to, from, n) into a column: a pool string becomes a token and n - 3 blanks. Returns n for it.
 copy_cells:

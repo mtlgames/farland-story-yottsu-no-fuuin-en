@@ -2,8 +2,8 @@
 # line_max = pixels an English line may take; rows = lines per page; font = the game's font number (0 big, 2 dialogue); centre 1 = centred by hand with [@N]
 # Shots: the marker disc (tools/build.py --markers) at the scene of the same name in tools/debug/scenes.tsv, or the one named in the note.
 # group	wrap	line_max	shot	note	rows	font	centre
-event_upper	px	113	work/qa/shots/event_upper.png	window 70,32,116,66, lines start at x 2; portraits on both sides	5	2	0
-event_lower	px	113	work/qa/shots/event_lower.png	window 70,144,116,66	5	2	0
+event_upper	px	112	work/qa/shots/event_upper.png	window 70,32,116,66, lines start at x 2 and need a pixel for the shadow; portraits on both sides	5	2	0
+event_lower	px	112	work/qa/shots/event_lower.png	window 70,144,116,66, as above	5	2	0
 attack	px	210	work/qa/shots/attack.png	battle window 2,186,254,38, lines start at x 20, pitch 18; follows "X casts a spell!", so every one starts with \n[_][_]	1	0	0
 battle_map	px	242	work/qa/shots/battle_map.png	window 8,160,242,32; pieces behind a name, a piece that does not fit goes to the next line	2	0	0
 battle_scene	px	234	work/qa/shots/battle_scene.png	battle window; pieces between names and numbers	2	0	0

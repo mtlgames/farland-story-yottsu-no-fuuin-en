@@ -2,6 +2,8 @@
 -- campaign"). Run by tools/campaign.py. No code of the game is changed: units are put beside their target in RAM, then act
 -- through the game's own menus (event targets and bosses first), so battles, wins, joining members, saves and stage changes happen as for a player.
 --   GAP=n: frames between two presses of circle in dialogue (default 24)   UNTIL=n: stop once stage n is on the map
+--   FASTMODE=1: the setting "Fast Mode" is on from the first turn, as if chosen in the menu (scenes then skip themselves)
+--   SKIP='unit26/3': never go for this goal (the names are in the ACT lines), to see a stage end without it
 --   RESUME=1: go on from a state (emu.py --state-in OUT/stNN.sstate) instead of booting
 -- OUT/stNN.sstate: the first turn of each stage. log.txt: STAGE, EVENT, ACT, TURN, GAMEOVER, THE END lines with frames.
 local STAGE_NO, SCRIPT_ON, SCRIPT, STATE, SUB = 0x800DA3C8, 0x80094AA4, 0x800DA410, 0x80097A69, 0x80097A6A
@@ -65,7 +67,8 @@ local function menu(i) -- the action menu of unit i
   if not cursor(s16(U(i)), s16(U(i) + 2)) then return false end
   return reach(function() return r8(MENU) == 0x0B end, 200, "circle", 30)
 end
-local function back() reach(function() return free() and r8(MENU) == 0 end, 600, "cross", 24) end
+local function offers(row) return math.floor(r16(0x800979AE) / 2 ^ row) % 2 == 1 end -- 0 move, 2 attack; else the cursor slips on
+local function back()reach(function() return free() and r8(MENU) == 0 end, 600, "cross", 24) end
 
 local fights = 0
 local function attack(i, e)
@@ -81,7 +84,7 @@ local function attack(i, e)
   end
   if not bx then return nil end -- walled in by others: once they are beaten
   place(i, bx, by)
-  if not menu(i) then back(); return false end
+  if not menu(i) or not offers(2) then back(); return false end
   local n, at = r8(0x80097988), nil
   for k = 0, (n <= 16 and n or 0) - 1 do if r32(0x800C10B0 + 4 * k) == U(e) then at = k end end
   if not at then back(); return false end
@@ -95,7 +98,7 @@ local function attack(i, e)
 end
 local function walk(i, x, y) -- a move that ends on x, y, then "wait": what sets off the events of an area
   place(i, x, y)
-  if not menu(i) then back(); return false end
+  if not menu(i) or not offers(0) then back(); return false end
   w16(MENU_ROW, 0); idle(6); tap("circle", 40)
   if not reach(function() return r16(MOVE) == 10 end, 200) then back(); return false end
   tap("circle", 40)
@@ -125,10 +128,20 @@ local AREA = { [4] = true, [5] = true, [6] = "cells", [8] = "char", [9] = "char"
 local tries = {}
 local function goals() -- first areas, then the units that events ask for, then everyone else
   local out, a, late = {}, r32(STAGES + 4 * r8(STAGE_NO)), {}
-  local function add(to, g) g.key = g.key .. "/" .. r8(STAGE_NO); if (tries[g.key] or 0) < g.max then to[#to + 1] = g end end
+  local function add(to, g)
+    g.key = g.key .. "/" .. r8(STAGE_NO)
+    if g.key ~= SKIP and (tries[g.key] or 0) < g.max then to[#to + 1] = g end
+  end
   while r16(a) ~= 0xFFFF do
     local c, p = r16(a), r32(a + 4)
-    if AREA[c] then
+    if c == 32 then -- treasure chests {state, x, y, gold, item}; each has a variable that says it is open
+      local k = 0
+      while s16(p) ~= -1 do
+        local x, y = s16(p + 2), s16(p + 4)
+        if var(r16(0x80094018 + 2 * k)) == 0 then add(out, { x = x, y = y, x2 = x, y2 = y, key = "chest" .. k, max = 1 }) end
+        p, k = p + 10, k + 1
+      end
+    elseif AREA[c] then
       local char
       if AREA[c] == "char" then char = s16(p); p = p + 4 end
       while s16(p) ~= -1 do
@@ -137,7 +150,7 @@ local function goals() -- first areas, then the units that events ask for, then 
         local x2, y2 = x, y
         if AREA[c] ~= "cells" and s16(p) ~= -1 then x2, y2 = s16(p), s16(p + 2); p = p + 4 end
         if AREA[c] ~= "cells" and s16(p) == -1 and x2 == x then p = p + 4 end
-        add(out, { x = x, y = y, x2 = x2, y2 = y2, char = c == 8 and char, no = c == 9 and char, key = "area" .. a, max = 2 })
+        add(out, { x = x, y = y, x2 = x2, y2 = y2, char = c == 8 and char, no = c == 9 and char, key = "area" .. a, max = 6 })
         if AREA[c] ~= "cells" then break end
       end
     elseif LIST[c] then
@@ -175,6 +188,7 @@ local function act() -- one unit does one thing; false when nobody can do any mo
         else
           L.log(string.format("ACT f%d stage %d unit %d %s: %s", frame, r8(STAGE_NO), i, g.key, tostring(ok)))
           if not ok then cannot[i .. (g.e and "a" or "w")] = true end
+          if not g.e then cannot[g.key] = true end -- a place that nothing happens at yet: once a turn
           idle_turns = 0
         end
         return true
@@ -197,6 +211,7 @@ local function end_turn()
   if idle_turns > 15 then L.log("STUCK f" .. frame .. " stage " .. r8(STAGE_NO) .. ": nothing left to do"); L.stop() end
 end
 
+local ASKS = { [0x0B] = true, [0x3C] = true, [0x46] = true, [0x50] = true } -- unit menu, weapons, items, trade
 local last_stage = -1
 local co = coroutine.create(function()
   if not RESUME then
@@ -216,18 +231,22 @@ local co = coroutine.create(function()
           L.shot(string.format("st%02d.png", last_stage))
           if UNTIL and last_stage >= UNTIL then L.stop(); return end
         end
+        if FASTMODE and r8(0x800DD8F8) == 0 then w8(0x800DD8F8, 1); L.log("FASTMODE on f" .. frame) end
         if r8(MENU) ~= 0 then back() end
         if not act() then end_turn(); cannot = {} end
       end
+    elseif r8(STATE) == 4 and not script_on() and ASKS[r8(MENU)] then
+      tap("cross", 24) -- after an event the unit's menu opens again: circle would go shopping there
     else
       tap("circle", GAP or 24)
     end
   end
 end)
 
-local at, was, quiet = nil, nil, 0
+local at, was, quiet, ending = nil, nil, 0, nil
 L.on_frame(function(n)
   frame = n
+  if ending and n == ending then L.log("THE END f" .. n); L.stop() end
   local now = r32(SCRIPT) + r16(SCRIPT + 4) + r8(STAGE_NO) * 7 + r16(TURN) * 11 + r8(STATE) * 13 + r8(MENU)
   for i = 0, 47 do now = now + (r8(U(i) + 4) + r16(U(i)) + r16(U(i) + 2) + r16(U(i) + 0x12)) * (i + 1) end
   if now ~= was then was, quiet = now, n elseif n == quiet + (script_on() and 25000 or 4000) then -- a script can be playing a movie
@@ -246,7 +265,7 @@ L.on_frame(function(n)
         if r32(EVENTS + 4 * e) == at then
           L.log(string.format("EVENT f%d %d", n, e))
           if e == 188 then L.log("GAMEOVER"); L.stop() end
-          if e == 189 then L.log("THE END f" .. n); L.stop() end
+          if e == 186 then ending = n + 3000 end -- ending movie, then the staff roll, which stays (scene staff_last shows it)
           break
         end
       end

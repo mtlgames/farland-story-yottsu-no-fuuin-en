@@ -4,10 +4,10 @@
   "file": "ST01D",
   "voice": 2,
   "after": 0,
-  "speaker": "黒騎士",
+  "speaker": "魔軍隊長",
   "box": "event_lower",
   "jp": "だが、もう遅い！",
-  "en": "But it is already too late!"
+  "en": "But you're already too late!"
  },
  {
   "id": "ST01S01_v01",
