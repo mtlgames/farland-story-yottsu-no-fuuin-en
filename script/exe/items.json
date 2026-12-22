@@ -7,7 +7,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "使う者の神聖な力を増幅させる杖。秘めた力を持っている。",
-  "en": ""
+  "en": "A staff that strengthens its bearer's holy\npower. Holds a hidden power."
  },
  {
   "id": "8002246c",
@@ -17,7 +17,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "不思議な異世界の楽器。秘めた力を持っている。",
-  "en": ""
+  "en": "A strange instrument from another world.\nHolds a hidden power."
  },
  {
   "id": "8002249c",
@@ -27,7 +27,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "真の戦士だけに受け継がれた斧。秘めた力を持っている。",
-  "en": ""
+  "en": "An axe handed down only to true warriors.\nHolds a hidden power."
  },
  {
   "id": "800224d4",
@@ -37,7 +37,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "名も知れぬ神が鍛えた槍。秘めた力を持っている。",
-  "en": ""
+  "en": "A spear forged by an unknown god. Holds a\nhidden power."
  },
  {
   "id": "80022504",
@@ -47,7 +47,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "上位の聖職者が持つ錫杖。",
-  "en": ""
+  "en": "A crosier carried by high-ranking clergy."
  },
  {
   "id": "80022520",
@@ -57,7 +57,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "別名、幻影の剣。秘めた力を持っている。",
-  "en": ""
+  "en": "Also known as the Phantom Sword. Holds a\nhidden power."
  },
  {
   "id": "80022548",
@@ -67,7 +67,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "ドラゴンの鱗から鍛え上げられた剣。秘めた力を持っている。",
-  "en": ""
+  "en": "A sword forged from a dragon's scales. Holds\na hidden power."
  },
  {
   "id": "80022584",
@@ -77,7 +77,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "火の魔人が手にしていたという斧。秘めた力を持っている。",
-  "en": ""
+  "en": "An axe said to have belonged to a fire demon.\nHolds a hidden power."
  },
  {
   "id": "800225bc",
@@ -87,7 +87,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "騎士団が訓練用に使っている重い槍。",
-  "en": ""
+  "en": "A heavy spear the knights use for training."
  },
  {
   "id": "800225e0",
@@ -97,7 +97,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "星の光を封じ込めた不思議な杖。秘めた力を持っている。",
-  "en": ""
+  "en": "A strange staff with starlight sealed inside.\nHolds a hidden power."
  },
  {
   "id": "80022618",
@@ -107,7 +107,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "戦いの女神が宿る槍。秘めた力を持っている。",
-  "en": ""
+  "en": "A spear in which a war goddess dwells. Holds a\nhidden power."
  },
  {
   "id": "80022644",
@@ -117,7 +117,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "空に浮かぶ星から作られたという杖。",
-  "en": ""
+  "en": "A staff said to be made from a star that\nfloated in the sky."
  },
  {
   "id": "80022668",
@@ -127,7 +127,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "炎を自在に操ることができる杖。秘めた力を持っている。",
-  "en": ""
+  "en": "A staff that commands flames at will. Holds a\nhidden power."
  },
  {
   "id": "800226a0",
@@ -137,7 +137,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "雷神が作ったという杖。秘めた力を持っている。",
-  "en": ""
+  "en": "A staff said to be the thunder god's work.\nHolds a hidden power."
  },
  {
   "id": "800226d0",
@@ -147,7 +147,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "古い神々を祭るための錫杖。秘めた力を持っている。",
-  "en": ""
+  "en": "A crosier for worshipping the ancient gods.\nHolds a hidden power."
  },
  {
   "id": "80022704",
@@ -157,7 +157,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "雪女の力の源。他の者には使えない。",
-  "en": ""
+  "en": "The source of the Snow Woman's power. No\none else can use it."
  },
  {
   "id": "80022728",
@@ -167,7 +167,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "魔界の力が込められた斧。恐るべき衝撃波を放つ。",
-  "en": ""
+  "en": "An axe filled with the power of the Demon\nWorld. Unleashes a terrible shock wave."
  },
  {
   "id": "80022758",
@@ -177,7 +177,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "山奥でしか取れない不思議なキノコ。体力がつく！！",
-  "en": ""
+  "en": "A strange mushroom found only deep in the\nmountains. Good for your HP!!"
  },
  {
   "id": "8002278c",
@@ -187,7 +187,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "大神オーディンが使っていたとされる槍。",
-  "en": ""
+  "en": "The spear said to have been wielded by the\ngreat god Odin."
  },
  {
   "id": "800227b4",
@@ -197,7 +197,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "メデューサを倒すために作られた槍。",
-  "en": ""
+  "en": "A spear made to slay Medusa."
  },
  {
   "id": "800227d8",
@@ -207,7 +207,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "薬草の成分を濃縮して丸く固めた物。体力を完全に回復。",
-  "en": ""
+  "en": "Condensed medicinal herbs rolled into a ball.\nRestores all HP."
  },
  {
   "id": "80022810",
@@ -217,7 +217,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "聖なる力を持った槍。ランス系の武器では、かなり強力。",
-  "en": ""
+  "en": "A spear with holy power. Among lances, a very\nstrong one."
  },
  {
   "id": "80022848",
@@ -227,7 +227,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "メイスの大きなもの。",
-  "en": ""
+  "en": "A larger kind of mace."
  },
  {
   "id": "80022860",
@@ -237,7 +237,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "麦から作ったお酒。力尽きた者を気がつかせる。",
-  "en": ""
+  "en": "Liquor made from grain. Brings the fallen back\nto their senses."
  },
  {
   "id": "80022890",
@@ -247,7 +247,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "棒と分銅を鎖でつないだ武器。",
-  "en": ""
+  "en": "A weapon made of a rod and a weight joined\nby a chain."
  },
  {
   "id": "800228b0",
@@ -257,7 +257,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "両手で使う、身長くらいもある巨大な剣。",
-  "en": ""
+  "en": "A giant two-handed sword, as long as a\nperson is tall."
  },
  {
   "id": "800228d8",
@@ -267,7 +267,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "セイレーン族が使う槍の中でも、特に強力な物。",
-  "en": ""
+  "en": "One of the most powerful spears the\nSirens use."
  },
  {
   "id": "80022908",
@@ -277,7 +277,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "銀でできた槍。",
-  "en": ""
+  "en": "A spear made of silver."
  },
  {
   "id": "80022918",
@@ -287,7 +287,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "守りの力がこもった石。",
-  "en": ""
+  "en": "A stone filled with protective power."
  },
  {
   "id": "80022930",
@@ -297,7 +297,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "食べると、体中に力がわき上がってくる不思議な木の実。",
-  "en": ""
+  "en": "A strange fruit that fills your whole body\nwith strength when eaten."
  },
  {
   "id": "80022968",
@@ -307,7 +307,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "ギターに似た弦楽器。その音色は遠くまでも届くという。",
-  "en": ""
+  "en": "A stringed instrument like a guitar. Its sound\nis said to carry far."
  },
  {
   "id": "800229a0",
@@ -317,7 +317,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "異国の戦士が使っていたという強力な投げ斧。",
-  "en": ""
+  "en": "A powerful throwing axe said to be used by\nforeign warriors."
  },
  {
   "id": "800229cc",
@@ -327,7 +327,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "長い竿状の柄の先に斧の刃が付いた物。攻撃力高し。",
-  "en": ""
+  "en": "An axe blade on the end of a long pole.\nStrong in attack."
  },
  {
   "id": "80022a00",
@@ -337,7 +337,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "長い棒と、スパイク付きの鉄球を鎖でつないだ物。",
-  "en": ""
+  "en": "A long rod and a spiked iron ball joined by a\nchain."
  },
  {
   "id": "80022a30",
@@ -347,7 +347,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "様々な学問について書かれた本。",
-  "en": ""
+  "en": "A book on all kinds of learning."
  },
  {
   "id": "80022a50",
@@ -357,7 +357,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "幸運を呼び込むといわれる靴。",
-  "en": ""
+  "en": "Shoes that are said to bring good luck."
  },
  {
   "id": "80022a70",
@@ -367,7 +367,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "魔をはらうお札。",
-  "en": ""
+  "en": "A charm that wards off evil."
  },
  {
   "id": "80022a84",
@@ -377,7 +377,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "吟遊詩人の象徴。",
-  "en": ""
+  "en": "The symbol of a bard."
  },
  {
   "id": "80022a98",
@@ -387,7 +387,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "持つ者に力強さを与える斧。",
-  "en": ""
+  "en": "An axe that gives its bearer great strength."
  },
  {
   "id": "80022ab4",
@@ -397,7 +397,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "精霊の力を宿した弓。",
-  "en": ""
+  "en": "A bow in which a spirit's power dwells."
  },
  {
   "id": "80022acc",
@@ -407,7 +407,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "月の女神アルテミスが持っていた弓。秘めた力を持っている。",
-  "en": ""
+  "en": "The bow of Artemis, goddess of the moon.\nHolds a hidden power."
  },
  {
   "id": "80022b08",
@@ -417,7 +417,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "騎士であることの象徴。",
-  "en": ""
+  "en": "The symbol of a knight."
  },
  {
   "id": "80022b20",
@@ -427,7 +427,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "上位魔術師の証。",
-  "en": ""
+  "en": "Proof of a high-ranking sorcerer."
  },
  {
   "id": "80022b34",
@@ -437,7 +437,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "悪しきドラゴンを倒すために作られたという伝説の槍。",
-  "en": ""
+  "en": "A legendary spear said to have been made to\nslay evil dragons."
  },
  {
   "id": "80022b68",
@@ -447,7 +447,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "刃のない、突き専用の細剣。貫通力が高い。",
-  "en": ""
+  "en": "A thin sword with no edge, made only to\nthrust. Pierces well."
  },
  {
   "id": "80022b94",
@@ -457,7 +457,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "古い時代に作られた魔力を持った竪琴。",
-  "en": ""
+  "en": "A harp made in ancient times, with magical\npower."
  },
  {
   "id": "80022bbc",
@@ -467,7 +467,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "善意の赤い羽。使うと何が起こるのだろう？",
-  "en": ""
+  "en": "A red feather of goodwill. What might happen\nif you use it?"
  },
  {
   "id": "80022be8",
@@ -477,7 +477,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "夢魔サッキュバスの魔力がこもった丸薬。使うと・・・？",
-  "en": ""
+  "en": "A pill filled with the magic of the Succubus,\ndemon of dreams. Use it, and...?"
  },
  {
   "id": "80022c20",
@@ -487,7 +487,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "ドカティが隠していた小さな鍵。",
-  "en": ""
+  "en": "A small key that Dokati had hidden."
  },
  {
   "id": "80022c40",
@@ -497,7 +497,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "強力な魔力を持った杖。炎の精霊が封じられているらしい。",
-  "en": ""
+  "en": "A powerful magic staff. A fire spirit is said\nto be sealed inside."
  },
  {
   "id": "80022c78",
@@ -507,7 +507,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "激しい爆発の魔法を秘めた杖。強力なため遠距離で使う。",
-  "en": ""
+  "en": "A staff with a violent explosion spell. So\nstrong that it is used from afar."
  },
  {
   "id": "80022cb0",
@@ -517,7 +517,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "強力な電撃弾を発する杖。近距離でも遠距離でも使える。",
-  "en": ""
+  "en": "A staff that fires strong bolts of lightning,\nboth near and far."
  },
  {
   "id": "80022ce8",
@@ -527,7 +527,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "氷の魔法が封じられた杖。",
-  "en": ""
+  "en": "A staff with an ice spell sealed inside."
  },
  {
   "id": "80022d04",
@@ -537,7 +537,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "幅広の斧。非常に重いが、投げることも可能。",
-  "en": ""
+  "en": "A wide axe. Very heavy, but it can also be\nthrown."
  },
  {
   "id": "80022d30",
@@ -547,7 +547,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "妖精が持つ、小さな透き通った丸薬。",
-  "en": ""
+  "en": "A small, clear pill that fairies carry."
  },
  {
   "id": "80022d54",
@@ -557,7 +557,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "その名の通り、ポリポリと歯応えがあって、栄養価も高い。",
-  "en": ""
+  "en": "Just as the name says: crunchy to chew and\nvery nutritious."
  },
  {
   "id": "80022d8c",
@@ -567,7 +567,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "火の精霊イフリートが宿る剣。敵の防御力を減らす。",
-  "en": ""
+  "en": "A sword in which the fire spirit Ifrit dwells.\nLowers the enemy's Defense."
  },
  {
   "id": "80022dc0",
@@ -577,7 +577,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "大地母神フリッガの祝福を授かった槍。敵の知力を減らす。",
-  "en": ""
+  "en": "A spear blessed by the earth goddess Frigga.\nLowers the enemy's Intelligence."
  },
  {
   "id": "80022df8",
@@ -587,7 +587,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "地の精霊タイタンが宿る剣。敵の攻撃力を減らす。",
-  "en": ""
+  "en": "A sword in which the earth spirit Titan dwells.\nLowers the enemy's Attack."
  },
  {
   "id": "80022e28",
@@ -597,7 +597,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "風の精霊ジンが宿る細身の剣。敵の魔法防御力を減らす。",
-  "en": ""
+  "en": "A slender sword in which the wind spirit Djinn\ndwells. Lowers the enemy's Magic Defense."
  },
  {
   "id": "80022e60",
@@ -607,7 +607,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "魔王に対抗する力を持った剣。隠された力があるらしい。",
-  "en": ""
+  "en": "A sword with the power to stand against the\nDemon King. Said to hold a hidden power."
  },
  {
   "id": "80022e98",
@@ -617,7 +617,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "火の魔法が封じられた杖。",
-  "en": ""
+  "en": "A staff with a fire spell sealed inside."
  },
  {
   "id": "80022eb4",
@@ -627,7 +627,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "力尽きた者をよみがえらせ、さらに体力も完全に回復させる。",
-  "en": ""
+  "en": "Revives the fallen and restores all their HP\nas well."
  },
  {
   "id": "80022ef0",
@@ -637,7 +637,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "森で採れる薬用効果の高い植物。",
-  "en": ""
+  "en": "A plant from the forest with strong medicinal\neffects."
  },
  {
   "id": "80022f10",
@@ -647,7 +647,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "突き専用の細身の剣。エルフが好んで使う。",
-  "en": ""
+  "en": "A slender sword made only to thrust. A\nfavorite of the Elves."
  },
  {
   "id": "80022f3c",
@@ -657,7 +657,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "大きな金槌のようなもの。",
-  "en": ""
+  "en": "A weapon like a big hammer."
  },
  {
   "id": "80022f58",
@@ -667,7 +667,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "鎚矛。僧侶が使う。",
-  "en": ""
+  "en": "A mace, used by clerics."
  },
  {
   "id": "80022f6c",
@@ -677,7 +677,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "長い柄の先に斧や槍のついたもの。豪快に振り回して使う。",
-  "en": ""
+  "en": "An axe and a spear tip on a long pole, swung\nwith great force."
  },
  {
   "id": "80022fa4",
@@ -687,7 +687,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "両手で使う戦闘用の斧。",
-  "en": ""
+  "en": "A battle axe used with both hands."
  },
  {
   "id": "80022fbc",
@@ -697,7 +697,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "片手で使う手斧。投げることもできる。",
-  "en": ""
+  "en": "A hatchet used with one hand. It can also be\nthrown."
  },
  {
   "id": "80022fe4",
@@ -707,7 +707,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "その名の通り、ごく小さな剣。ないよりマシという程度。",
-  "en": ""
+  "en": "Just as the name says, a very small sword.\nBetter than nothing."
  },
  {
   "id": "8002301c",
@@ -717,7 +717,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "普通の槍。特別なことは何もない。",
-  "en": ""
+  "en": "An ordinary spear. Nothing special about it."
  },
  {
   "id": "80023040",
@@ -727,7 +727,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "雷神の宿った槍。離れた敵に電撃で攻撃することができる。",
-  "en": ""
+  "en": "A spear in which a thunder god dwells. Strikes\ndistant enemies with lightning."
  },
  {
   "id": "80023078",
@@ -737,7 +737,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "三つ叉の矛。突き刺す威力はかなりのもの。",
-  "en": ""
+  "en": "A three-pronged spear. Its thrust is quite\npowerful."
  },
  {
   "id": "800230a4",
@@ -747,7 +747,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "吟遊詩人が持つ竪琴。味方を励まし、敵の心に攻撃できる。",
-  "en": ""
+  "en": "The harp that bards carry. Cheers allies and\nattacks the hearts of enemies."
  },
  {
   "id": "800230dc",
@@ -757,7 +757,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "銀でできた魔法の弓。魔法効果がある。",
-  "en": ""
+  "en": "A magic bow made of silver. Has a magical\neffect."
  },
  {
   "id": "80023104",
@@ -767,7 +767,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "機械仕掛けで連続して矢を発射できる弓。",
-  "en": ""
+  "en": "A mechanical bow that can shoot arrows one\nafter another."
  },
  {
   "id": "8002312c",
@@ -777,7 +777,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "大きめの弓で、威力もかなりある。",
-  "en": ""
+  "en": "A fairly large bow with plenty of power."
  },
  {
   "id": "80023150",
@@ -787,7 +787,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "小さくコンパクトな弓。",
-  "en": ""
+  "en": "A small, compact bow."
  },
  {
   "id": "80023168",
@@ -797,7 +797,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "風の精霊、シルフの加護がある弓。",
-  "en": ""
+  "en": "A bow protected by the wind spirit Sylph."
  },
  {
   "id": "8002318c",
@@ -807,7 +807,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "小剣。価格は安いが、威力もそれなり。",
-  "en": ""
+  "en": "A small sword. Cheap, and about as strong as\nits price."
  },
  {
   "id": "800231b4",
@@ -817,7 +817,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "騎士が使う槍。本当は馬に騎乗して使う。",
-  "en": ""
+  "en": "A spear for knights, really meant to be used\non horseback."
  },
  {
   "id": "800231dc",
@@ -827,7 +827,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "大きめの剣。片手でも使えるが、主に両手で持って使う。",
-  "en": ""
+  "en": "A large sword. It can be used with one hand,\nbut is mostly held with two."
  },
  {
   "id": "80023214",
@@ -837,7 +837,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "幅広の剣。威力もそこそこ高い。",
-  "en": ""
+  "en": "A sword with a wide blade. Fairly strong, too."
  },
  {
   "id": "80023234",
@@ -847,7 +847,7 @@
   "box": "item_description",
   "copy": 60,
   "jp": "ごく一般的な剣。アークが最初から持っている。",
-  "en": ""
+  "en": "A very common sword. Arc has it from the\nstart."
  },
  {
   "id": "80023268",
@@ -857,7 +857,7 @@
   "box": "item_effect",
   "copy": 60,
   "jp": "直接効果+36、間接効果+36",
-  "en": ""
+  "en": "Melee Effect +36, Ranged Effect +36"
  },
  {
   "id": "80023284",
@@ -867,7 +867,7 @@
   "box": "item_effect",
   "copy": 60,
   "jp": "LV10以上のクレリックをプリーストにクラスチェンジ。",
-  "en": ""
+  "en": "Makes a level 10+ Cleric a Priest."
  },
  {
   "id": "800232b8",
@@ -877,7 +877,7 @@
   "box": "item_effect",
   "copy": 60,
   "jp": "直接打撃力+34",
-  "en": ""
+  "en": "Melee Damage +34"
  },
  {
   "id": "800232c8",
@@ -887,7 +887,7 @@
   "box": "item_effect",
   "copy": 60,
   "jp": "直接打撃力+26",
-  "en": ""
+  "en": "Melee Damage +26"
  },
  {
   "id": "800232d8",
@@ -897,7 +897,7 @@
   "box": "item_effect",
   "copy": 60,
   "jp": "間接効果+36",
-  "en": ""
+  "en": "Ranged Effect +36"
  },
  {
   "id": "800232e4",
@@ -907,7 +907,7 @@
   "box": "item_effect",
   "copy": 60,
   "jp": "効果+37",
-  "en": ""
+  "en": "Effect +37"
  },
  {
   "id": "800232ec",
@@ -918,7 +918,7 @@
   "box": "item_effect",
   "copy": 60,
   "jp": "間接効果+38",
-  "en": ""
+  "en": "Ranged Effect +38"
  },
  {
   "id": "800232f8",
@@ -929,7 +929,7 @@
   "box": "item_effect",
   "copy": 60,
   "jp": "直接打撃力+20、効果+20",
-  "en": ""
+  "en": "Melee Damage +20, Effect +20"
  },
  {
   "id": "80023310",
@@ -939,7 +939,7 @@
   "box": "item_effect",
   "copy": 60,
   "jp": "直接打撃力+42、間接打撃力+40",
-  "en": ""
+  "en": "Melee Damage +42, Ranged Damage +40"
  },
  {
   "id": "80023330",
@@ -949,7 +949,7 @@
   "box": "item_effect",
   "copy": 60,
   "jp": "直接打撃力+38、間接効果+38",
-  "en": ""
+  "en": "Melee Damage +38, Ranged Effect +38"
  },
  {
   "id": "8002334c",
@@ -959,7 +959,7 @@
   "box": "item_effect",
   "copy": 60,
   "jp": "直接打撃力+30、間接打撃力+26",
-  "en": ""
+  "en": "Melee Damage +30, Ranged Damage +26"
  },
  {
   "id": "8002336c",
@@ -969,7 +969,7 @@
   "box": "item_effect",
   "copy": 60,
   "jp": "直接打撃力+34、間接打撃力+28",
-  "en": ""
+  "en": "Melee Damage +34, Ranged Damage +28"
  },
  {
   "id": "8002338c",
@@ -979,7 +979,7 @@
   "box": "item_effect",
   "copy": 60,
   "jp": "直接打撃力+16、直接効果+10",
-  "en": ""
+  "en": "Melee Damage +16, Melee Effect +10"
  },
  {
   "id": "800233a8",
@@ -992,7 +992,7 @@
   "box": "item_effect",
   "copy": 60,
   "jp": "直接打撃力+36",
-  "en": ""
+  "en": "Melee Damage +36"
  },
  {
   "id": "800233b8",
@@ -1002,7 +1002,7 @@
   "box": "item_effect",
   "copy": 60,
   "jp": "直接打撃力+24",
-  "en": ""
+  "en": "Melee Damage +24"
  },
  {
   "id": "800233c8",
@@ -1012,7 +1012,7 @@
   "box": "item_effect",
   "copy": 60,
   "jp": "直接打撃力+23、間接打撃力+21",
-  "en": ""
+  "en": "Melee Damage +23, Ranged Damage +21"
  },
  {
   "id": "800233e8",
@@ -1022,7 +1022,7 @@
   "box": "item_effect",
   "copy": 60,
   "jp": "使うと防御力が 5増加する。",
-  "en": ""
+  "en": "Use it to raise Defense by 5."
  },
  {
   "id": "80023404",
@@ -1032,7 +1032,7 @@
   "box": "item_effect",
   "copy": 60,
   "jp": "使うと攻撃力が 5増加する。",
-  "en": ""
+  "en": "Use it to raise Attack by 5."
  },
  {
   "id": "80023420",
@@ -1042,7 +1042,7 @@
   "box": "item_effect",
   "copy": 60,
   "jp": "直接効果+20、間接効果+20",
-  "en": ""
+  "en": "Melee Effect +20, Ranged Effect +20"
  },
  {
   "id": "8002343c",
@@ -1052,7 +1052,7 @@
   "box": "item_effect",
   "copy": 60,
   "jp": "直接打撃力+38、間接打撃力+29",
-  "en": ""
+  "en": "Melee Damage +38, Ranged Damage +29"
  },
  {
   "id": "8002345c",
@@ -1062,7 +1062,7 @@
   "box": "item_effect",
   "copy": 60,
   "jp": "直接打撃力+30",
-  "en": ""
+  "en": "Melee Damage +30"
  },
  {
   "id": "8002346c",
@@ -1072,7 +1072,7 @@
   "box": "item_effect",
   "copy": 60,
   "jp": "使うと知力が 5増加する。",
-  "en": ""
+  "en": "Use it to raise Intelligence by 5."
  },
  {
   "id": "80023488",
@@ -1082,7 +1082,7 @@
   "box": "item_effect",
   "copy": 60,
   "jp": "使うと敏捷さが 5増加する。",
-  "en": ""
+  "en": "Use it to raise Agility by 5."
  },
  {
   "id": "800234a4",
@@ -1092,7 +1092,7 @@
   "box": "item_effect",
   "copy": 60,
   "jp": "使うと魔法防御力が 5増加する。",
-  "en": ""
+  "en": "Use it to raise Magic Defense by 5."
  },
  {
   "id": "800234c4",
@@ -1102,7 +1102,7 @@
   "box": "item_effect",
   "copy": 60,
   "jp": "LV10以上のセイレーンをバードにクラスチェンジ。",
-  "en": ""
+  "en": "Makes a level 10+ Siren a Bard."
  },
  {
   "id": "800234f4",
@@ -1112,7 +1112,7 @@
   "box": "item_effect",
   "copy": 60,
   "jp": "LV10以上のドワーフをスパルタンにクラスチェンジ。",
-  "en": ""
+  "en": "Makes a level 10+ Dwarf a Spartan."
  },
  {
   "id": "80023528",
@@ -1122,7 +1122,7 @@
   "box": "item_effect",
   "copy": 60,
   "jp": "LV10以上のエルフをシャーマンにクラスチェンジ。",
-  "en": ""
+  "en": "Makes a level 10+ Elf a Shaman."
  },
  {
   "id": "80023558",
@@ -1133,7 +1133,7 @@
   "box": "item_effect",
   "copy": 60,
   "jp": "間接打撃力+36",
-  "en": ""
+  "en": "Ranged Damage +36"
  },
  {
   "id": "80023568",
@@ -1143,7 +1143,7 @@
   "box": "item_effect",
   "copy": 60,
   "jp": "LV10以上のファイターをナイトにクラスチェンジ。",
-  "en": ""
+  "en": "Makes a level 10+ Fighter a Knight."
  },
  {
   "id": "80023598",
@@ -1153,7 +1153,7 @@
   "box": "item_effect",
   "copy": 60,
   "jp": "LV10以上のマジシャンをソーサラーにクラスチェンジ。",
-  "en": ""
+  "en": "Makes a level 10+ Magician a Sorcerer."
  },
  {
   "id": "800235cc",
@@ -1163,7 +1163,7 @@
   "box": "item_effect",
   "copy": 60,
   "jp": "直接打撃力+39",
-  "en": ""
+  "en": "Melee Damage +39"
  },
  {
   "id": "800235dc",
@@ -1173,7 +1173,7 @@
   "box": "item_effect",
   "copy": 60,
   "jp": "直接打撃力+27",
-  "en": ""
+  "en": "Melee Damage +27"
  },
  {
   "id": "800235ec",
@@ -1183,7 +1183,7 @@
   "box": "item_effect",
   "copy": 60,
   "jp": "直接効果+26、間接効果+26",
-  "en": ""
+  "en": "Melee Effect +26, Ranged Effect +26"
  },
  {
   "id": "80023608",
@@ -1193,7 +1193,7 @@
   "box": "item_effect",
   "copy": 60,
   "jp": "直接効果+38、間接効果+38",
-  "en": ""
+  "en": "Melee Effect +38, Ranged Effect +38"
  },
  {
   "id": "80023624",
@@ -1203,7 +1203,7 @@
   "box": "item_effect",
   "copy": 60,
   "jp": "直接効果+30、間接効果+30",
-  "en": ""
+  "en": "Melee Effect +30, Ranged Effect +30"
  },
  {
   "id": "80023640",
@@ -1213,7 +1213,7 @@
   "box": "item_effect",
   "copy": 60,
   "jp": "間接効果+25",
-  "en": ""
+  "en": "Ranged Effect +25"
  },
  {
   "id": "8002364c",
@@ -1223,7 +1223,7 @@
   "box": "item_effect",
   "copy": 60,
   "jp": "直接打撃力+19、間接打撃力+15",
-  "en": ""
+  "en": "Melee Damage +19, Ranged Damage +15"
  },
  {
   "id": "8002366c",
@@ -1233,7 +1233,7 @@
   "box": "item_effect",
   "copy": 60,
   "jp": "HPが30回復する。",
-  "en": ""
+  "en": "Restores 30 HP."
  },
  {
   "id": "80023680",
@@ -1243,7 +1243,7 @@
   "box": "item_effect",
   "copy": 60,
   "jp": "HPが50回復する。",
-  "en": ""
+  "en": "Restores 50 HP."
  },
  {
   "id": "80023694",
@@ -1257,7 +1257,7 @@
   "box": "item_effect",
   "copy": 60,
   "jp": "間接効果+34",
-  "en": ""
+  "en": "Ranged Effect +34"
  },
  {
   "id": "800236a0",
@@ -1267,7 +1267,7 @@
   "box": "item_effect",
   "copy": 60,
   "jp": "直接打撃力+45、直接効果+45",
-  "en": ""
+  "en": "Melee Damage +45, Melee Effect +45"
  },
  {
   "id": "800236bc",
@@ -1277,7 +1277,7 @@
   "box": "item_effect",
   "copy": 60,
   "jp": "直接効果+20",
-  "en": ""
+  "en": "Melee Effect +20"
  },
  {
   "id": "800236c8",
@@ -1288,7 +1288,7 @@
   "box": "item_effect",
   "copy": 60,
   "jp": "HPが20回復する。",
-  "en": ""
+  "en": "Restores 20 HP."
  },
  {
   "id": "800236dc",
@@ -1299,7 +1299,7 @@
   "box": "item_effect",
   "copy": 60,
   "jp": "直接打撃力+20",
-  "en": ""
+  "en": "Melee Damage +20"
  },
  {
   "id": "800236ec",
@@ -1309,7 +1309,7 @@
   "box": "item_effect",
   "copy": 60,
   "jp": "直接打撃力+12",
-  "en": ""
+  "en": "Melee Damage +12"
  },
  {
   "id": "800236fc",
@@ -1319,7 +1319,7 @@
   "box": "item_effect",
   "copy": 60,
   "jp": "直接打撃力+6",
-  "en": ""
+  "en": "Melee Damage +6"
  },
  {
   "id": "8002370c",
@@ -1330,7 +1330,7 @@
   "box": "item_effect",
   "copy": 60,
   "jp": "直接打撃力+38",
-  "en": ""
+  "en": "Melee Damage +38"
  },
  {
   "id": "8002371c",
@@ -1340,7 +1340,7 @@
   "box": "item_effect",
   "copy": 60,
   "jp": "直接打撃力+25、間接打撃力+19",
-  "en": ""
+  "en": "Melee Damage +25, Ranged Damage +19"
  },
  {
   "id": "8002373c",
@@ -1350,7 +1350,7 @@
   "box": "item_effect",
   "copy": 60,
   "jp": "直接打撃力+8",
-  "en": ""
+  "en": "Melee Damage +8"
  },
  {
   "id": "8002374c",
@@ -1360,7 +1360,7 @@
   "box": "item_effect",
   "copy": 60,
   "jp": "直接打撃力+14、間接効果+20",
-  "en": ""
+  "en": "Melee Damage +14, Ranged Effect +20"
  },
  {
   "id": "80023768",
@@ -1371,7 +1371,7 @@
   "box": "item_effect",
   "copy": 60,
   "jp": "直接打撃力+28",
-  "en": ""
+  "en": "Melee Damage +28"
  },
  {
   "id": "80023778",
@@ -1381,7 +1381,7 @@
   "box": "item_effect",
   "copy": 60,
   "jp": "直接効果+14",
-  "en": ""
+  "en": "Melee Effect +14"
  },
  {
   "id": "80023784",
@@ -1391,7 +1391,7 @@
   "box": "item_effect",
   "copy": 60,
   "jp": "間接打撃力+26、間接効果+19",
-  "en": ""
+  "en": "Ranged Damage +26, Ranged Effect +19"
  },
  {
   "id": "800237a0",
@@ -1401,7 +1401,7 @@
   "box": "item_effect",
   "copy": 60,
   "jp": "間接打撃力+25",
-  "en": ""
+  "en": "Ranged Damage +25"
  },
  {
   "id": "800237b0",
@@ -1411,7 +1411,7 @@
   "box": "item_effect",
   "copy": 60,
   "jp": "間接打撃力+20",
-  "en": ""
+  "en": "Ranged Damage +20"
  },
  {
   "id": "800237c0",
@@ -1421,7 +1421,7 @@
   "box": "item_effect",
   "copy": 60,
   "jp": "間接打撃力+12",
-  "en": ""
+  "en": "Ranged Damage +12"
  },
  {
   "id": "800237d0",
@@ -1431,7 +1431,7 @@
   "box": "item_effect",
   "copy": 60,
   "jp": "間接打撃力+38、間接効果+15",
-  "en": ""
+  "en": "Ranged Damage +38, Ranged Effect +15"
  },
  {
   "id": "800237ec",
@@ -1442,7 +1442,7 @@
   "box": "item_effect",
   "copy": 60,
   "jp": "直接打撃力+10",
-  "en": ""
+  "en": "Melee Damage +10"
  },
  {
   "id": "800237fc",
@@ -1453,7 +1453,7 @@
   "box": "item_effect",
   "copy": 60,
   "jp": "直接打撃力+12、間接打撃力+10",
-  "en": ""
+  "en": "Melee Damage +12, Ranged Damage +10"
  },
  {
   "id": "8002381c",
@@ -1463,7 +1463,7 @@
   "box": "item_effect",
   "copy": 60,
   "jp": "直接打撃力+23",
-  "en": ""
+  "en": "Melee Damage +23"
  },
  {
   "id": "8002382c",
@@ -1473,7 +1473,7 @@
   "box": "item_effect",
   "copy": 60,
   "jp": "直接打撃力+18",
-  "en": ""
+  "en": "Melee Damage +18"
  },
  {
   "id": "8002383c",
@@ -1483,7 +1483,7 @@
   "box": "item_effect",
   "copy": 60,
   "jp": "直接打撃力+13",
-  "en": ""
+  "en": "Melee Damage +13"
  },
  {
   "id": "80098ba0",
@@ -1493,7 +1493,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "ロングソード",
-  "en": ""
+  "en": "Long Sword"
  },
  {
   "id": "80098bb0",
@@ -1503,7 +1503,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "ブロードソード",
-  "en": ""
+  "en": "Broadsword"
  },
  {
   "id": "80098bc0",
@@ -1513,7 +1513,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "バスタードソード",
-  "en": ""
+  "en": "Bastard Sword"
  },
  {
   "id": "80098bd4",
@@ -1523,7 +1523,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "ランス",
-  "en": ""
+  "en": "Lance"
  },
  {
   "id": "80098bdc",
@@ -1533,7 +1533,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "ショートソード",
-  "en": ""
+  "en": "Short Sword"
  },
  {
   "id": "80098bec",
@@ -1543,7 +1543,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "シルヴァンボウ",
-  "en": ""
+  "en": "Sylvan Bow"
  },
  {
   "id": "80098bfc",
@@ -1553,7 +1553,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "ショートボウ",
-  "en": ""
+  "en": "Short Bow"
  },
  {
   "id": "80098c0c",
@@ -1563,7 +1563,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "ロングボウ",
-  "en": ""
+  "en": "Longbow"
  },
  {
   "id": "80098c18",
@@ -1573,7 +1573,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "リピーター",
-  "en": ""
+  "en": "Repeater"
  },
  {
   "id": "80098c24",
@@ -1583,7 +1583,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "シルバーボウ",
-  "en": ""
+  "en": "Silver Bow"
  },
  {
   "id": "80098c34",
@@ -1593,7 +1593,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "ハープ",
-  "en": ""
+  "en": "Harp"
  },
  {
   "id": "80098c3c",
@@ -1603,7 +1603,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "トライデント",
-  "en": ""
+  "en": "Trident"
  },
  {
   "id": "80098c4c",
@@ -1613,7 +1613,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "サンダースピア",
-  "en": ""
+  "en": "Thunder Spear"
  },
  {
   "id": "80098c5c",
@@ -1623,7 +1623,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "スピア",
-  "en": ""
+  "en": "Spear"
  },
  {
   "id": "80098c64",
@@ -1633,7 +1633,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "ダガー",
-  "en": ""
+  "en": "Dagger"
  },
  {
   "id": "80098c6c",
@@ -1643,7 +1643,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "ハンドアックス",
-  "en": ""
+  "en": "Hand Axe"
  },
  {
   "id": "80098c7c",
@@ -1653,7 +1653,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "バトルアックス",
-  "en": ""
+  "en": "Battle Axe"
  },
  {
   "id": "80098c8c",
@@ -1663,7 +1663,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "ハルバード",
-  "en": ""
+  "en": "Halberd"
  },
  {
   "id": "80098c98",
@@ -1673,7 +1673,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "メイス",
-  "en": ""
+  "en": "Mace"
  },
  {
   "id": "80098ca0",
@@ -1683,7 +1683,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "ウォーハンマー",
-  "en": ""
+  "en": "War Hammer"
  },
  {
   "id": "80098cb0",
@@ -1693,7 +1693,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "レイピア",
-  "en": ""
+  "en": "Rapier"
  },
  {
   "id": "80098cbc",
@@ -1703,7 +1703,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "薬草",
-  "en": ""
+  "en": "Herb"
  },
  {
   "id": "80098cc4",
@@ -1713,7 +1713,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "エリクサー",
-  "en": ""
+  "en": "Elixir"
  },
  {
   "id": "80098cd0",
@@ -1723,7 +1723,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "ファイヤーロッド",
-  "en": ""
+  "en": "Fire Rod"
  },
  {
   "id": "80098ce4",
@@ -1733,7 +1733,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "聖剣",
-  "en": ""
+  "en": "Holy Sword"
  },
  {
   "id": "80098cec",
@@ -1743,7 +1743,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "シルフィード",
-  "en": ""
+  "en": "Sylphid"
  },
  {
   "id": "80098cfc",
@@ -1753,7 +1753,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "タイタニアソード",
-  "en": ""
+  "en": "Titania Sword"
  },
  {
   "id": "80098d10",
@@ -1763,7 +1763,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "グングニル",
-  "en": ""
+  "en": "Gungnir"
  },
  {
   "id": "80098d1c",
@@ -1773,7 +1773,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "ラ・フレア",
-  "en": ""
+  "en": "La Flare"
  },
  {
   "id": "80098d28",
@@ -1783,7 +1783,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "カボチャの種",
-  "en": ""
+  "en": "Pumpkin Seeds"
  },
  {
   "id": "80098d38",
@@ -1793,7 +1793,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "妖精の涙",
-  "en": ""
+  "en": "Fairy's Tear"
  },
  {
   "id": "80098d44",
@@ -1803,7 +1803,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "ブロードアックス",
-  "en": ""
+  "en": "Broad Axe"
  },
  {
   "id": "80098d58",
@@ -1813,7 +1813,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "アイスロッド",
-  "en": ""
+  "en": "Ice Rod"
  },
  {
   "id": "80098d68",
@@ -1823,7 +1823,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "ライトニング",
-  "en": ""
+  "en": "Lightning"
  },
  {
   "id": "80098d78",
@@ -1833,7 +1833,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "バーニンロッド",
-  "en": ""
+  "en": "Burning Rod"
  },
  {
   "id": "80098d88",
@@ -1843,7 +1843,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "フレイムバード",
-  "en": ""
+  "en": "Flame Bird"
  },
  {
   "id": "80098d98",
@@ -1853,7 +1853,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "ドカティの鍵",
-  "en": ""
+  "en": "Dokati's Key"
  },
  {
   "id": "80098da8",
@@ -1863,7 +1863,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "愛の夢",
-  "en": ""
+  "en": "Dream of Love"
  },
  {
   "id": "80098db0",
@@ -1873,7 +1873,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "赤い羽",
-  "en": ""
+  "en": "Red Feather"
  },
  {
   "id": "80098db8",
@@ -1883,7 +1883,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "リラ",
-  "en": ""
+  "en": "Lyre"
  },
  {
   "id": "80098dc0",
@@ -1893,7 +1893,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "エストック",
-  "en": ""
+  "en": "Estoc"
  },
  {
   "id": "80098dcc",
@@ -1903,7 +1903,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "ドラゴンランス",
-  "en": ""
+  "en": "Dragon Lance"
  },
  {
   "id": "80098ddc",
@@ -1913,7 +1913,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "魔術師の杖",
-  "en": ""
+  "en": "Sorcerer's Staff"
  },
  {
   "id": "80098de8",
@@ -1923,7 +1923,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "騎士のランス",
-  "en": ""
+  "en": "Knight's Lance"
  },
  {
   "id": "80098df8",
@@ -1933,7 +1933,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "アルテミスの弓",
-  "en": ""
+  "en": "Bow of Artemis"
  },
  {
   "id": "80098e08",
@@ -1943,7 +1943,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "精霊の弓",
-  "en": ""
+  "en": "Spirit Bow"
  },
  {
   "id": "80098e14",
@@ -1953,7 +1953,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "剛力の斧",
-  "en": ""
+  "en": "Axe of Might"
  },
  {
   "id": "80098e20",
@@ -1963,7 +1963,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "吟遊詩人の竪琴",
-  "en": ""
+  "en": "Bard's Harp"
  },
  {
   "id": "80098e30",
@@ -1973,7 +1973,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "魔除けのお札",
-  "en": ""
+  "en": "Warding Charm"
  },
  {
   "id": "80098e40",
@@ -1983,7 +1983,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "幸運の靴",
-  "en": ""
+  "en": "Lucky Shoes"
  },
  {
   "id": "80098e4c",
@@ -1993,7 +1993,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "知識の書",
-  "en": ""
+  "en": "Book of Wisdom"
  },
  {
   "id": "80098e58",
@@ -2003,7 +2003,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "モーニングスター",
-  "en": ""
+  "en": "Morning Star"
  },
  {
   "id": "80098e6c",
@@ -2013,7 +2013,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "ポールアックス",
-  "en": ""
+  "en": "Poleaxe"
  },
  {
   "id": "80098e7c",
@@ -2023,7 +2023,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "トマホーク",
-  "en": ""
+  "en": "Tomahawk"
  },
  {
   "id": "80098e88",
@@ -2033,7 +2033,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "リュート",
-  "en": ""
+  "en": "Lute"
  },
  {
   "id": "80098e94",
@@ -2043,7 +2043,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "力の実",
-  "en": ""
+  "en": "Power Fruit"
  },
  {
   "id": "80098e9c",
@@ -2053,7 +2053,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "守護石",
-  "en": ""
+  "en": "Guardian Stone"
  },
  {
   "id": "80098ea4",
@@ -2063,7 +2063,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "シルバーランス",
-  "en": ""
+  "en": "Silver Lance"
  },
  {
   "id": "80098eb4",
@@ -2073,7 +2073,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "ジャベリン",
-  "en": ""
+  "en": "Javelin"
  },
  {
   "id": "80098ec0",
@@ -2083,7 +2083,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "グレートソード",
-  "en": ""
+  "en": "Great Sword"
  },
  {
   "id": "80098ed0",
@@ -2093,7 +2093,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "フレイル",
-  "en": ""
+  "en": "Flail"
  },
  {
   "id": "80098edc",
@@ -2103,7 +2103,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "ウイスキー",
-  "en": ""
+  "en": "Whiskey"
  },
  {
   "id": "80098ee8",
@@ -2113,7 +2113,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "ヘビーメイス",
-  "en": ""
+  "en": "Heavy Mace"
  },
  {
   "id": "80098ef8",
@@ -2123,7 +2123,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "ホーリーランス",
-  "en": ""
+  "en": "Holy Lance"
  },
  {
   "id": "80098f08",
@@ -2133,7 +2133,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "丸薬",
-  "en": ""
+  "en": "Healing Pill"
  },
  {
   "id": "80098f10",
@@ -2143,7 +2143,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "メデューサキラー",
-  "en": ""
+  "en": "Medusa Killer"
  },
  {
   "id": "80098f24",
@@ -2153,7 +2153,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "オーディンの槍",
-  "en": ""
+  "en": "Odin's Spear"
  },
  {
   "id": "80098f34",
@@ -2163,7 +2163,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "マッシュルーム",
-  "en": ""
+  "en": "Mushroom"
  },
  {
   "id": "80098f44",
@@ -2173,7 +2173,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "直接",
-  "en": ""
+  "en": "Melee"
  },
  {
   "id": "80098f4c",
@@ -2183,7 +2183,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "間接",
-  "en": ""
+  "en": "Ranged"
  },
  {
   "id": "80098f54",
@@ -2193,7 +2193,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "直接／間接",
-  "en": ""
+  "en": "Melee/Ranged"
  },
  {
   "id": "80098f60",
@@ -2203,7 +2203,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "忍び装束",
-  "en": ""
+  "en": "Ninja Garb"
  },
  {
   "id": "80098f6c",
@@ -2213,7 +2213,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "ドラゴンブレス",
-  "en": ""
+  "en": "Dragon Breath"
  },
  {
   "id": "80098f7c",
@@ -2223,7 +2223,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "吸血牙",
-  "en": ""
+  "en": "Vampire Fangs"
  },
  {
   "id": "80098f84",
@@ -2233,7 +2233,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "怨念の魂",
-  "en": ""
+  "en": "Vengeful Soul"
  },
  {
   "id": "80098f90",
@@ -2243,7 +2243,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "イービルソード",
-  "en": ""
+  "en": "Evil Sword"
  },
  {
   "id": "80098fa0",
@@ -2253,7 +2253,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "黒水晶の杖",
-  "en": ""
+  "en": "Dark Crystal Staff"
  },
  {
   "id": "80098fac",
@@ -2263,7 +2263,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "デモンアックス",
-  "en": ""
+  "en": "Demon Axe"
  },
  {
   "id": "80098fbc",
@@ -2273,7 +2273,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "忌まわしき物",
-  "en": ""
+  "en": "Accursed Thing"
  },
  {
   "id": "80098fcc",
@@ -2283,7 +2283,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "雪の結晶",
-  "en": ""
+  "en": "Snow Crystal"
  },
  {
   "id": "80098fd8",
@@ -2293,7 +2293,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "雪の結晶",
-  "en": ""
+  "en": "Snow Crystal"
  },
  {
   "id": "80098fe4",
@@ -2303,7 +2303,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "神秘の錫杖",
-  "en": ""
+  "en": "Mystic Crosier"
  },
  {
   "id": "80098ff0",
@@ -2313,7 +2313,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "雷神の杖",
-  "en": ""
+  "en": "Thunder God Staff"
  },
  {
   "id": "80098ffc",
@@ -2323,7 +2323,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "フレイムスター",
-  "en": ""
+  "en": "Flame Star"
  },
  {
   "id": "8009900c",
@@ -2333,7 +2333,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "星屑の杖",
-  "en": ""
+  "en": "Stardust Staff"
  },
  {
   "id": "80099018",
@@ -2343,7 +2343,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "戦神の槍",
-  "en": ""
+  "en": "War Goddess Spear"
  },
  {
   "id": "80099024",
@@ -2353,7 +2353,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "スターロッド",
-  "en": ""
+  "en": "Star Rod"
  },
  {
   "id": "80099034",
@@ -2363,7 +2363,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "死者の剣",
-  "en": ""
+  "en": "Dead Man's Sword"
  },
  {
   "id": "80099040",
@@ -2373,7 +2373,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "ヘビーランス",
-  "en": ""
+  "en": "Heavy Lance"
  },
  {
   "id": "80099050",
@@ -2383,7 +2383,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "暗黒の呪符",
-  "en": ""
+  "en": "Dark Talisman"
  },
  {
   "id": "8009905c",
@@ -2393,7 +2393,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "紅蓮の斧",
-  "en": ""
+  "en": "Crimson Axe"
  },
  {
   "id": "80099068",
@@ -2403,7 +2403,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "ドラゴンソード",
-  "en": ""
+  "en": "Dragon Sword"
  },
  {
   "id": "80099078",
@@ -2413,7 +2413,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "ミラージュソード",
-  "en": ""
+  "en": "Mirage Sword"
  },
  {
   "id": "8009908c",
@@ -2423,7 +2423,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "聖なる錫杖",
-  "en": ""
+  "en": "Holy Crosier"
  },
  {
   "id": "80099098",
@@ -2433,7 +2433,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "ゴッドランス",
-  "en": ""
+  "en": "God Lance"
  },
  {
   "id": "800990a8",
@@ -2443,7 +2443,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "狂戦士の斧",
-  "en": ""
+  "en": "Berserker's Axe"
  },
  {
   "id": "800990b4",
@@ -2453,7 +2453,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "エレキギター",
-  "en": ""
+  "en": "Electric Guitar"
  },
  {
   "id": "800990c4",
@@ -2463,7 +2463,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "ライトセプター",
-  "en": ""
+  "en": "Light Scepter"
  },
  {
   "id": "800990d4",
@@ -2473,7 +2473,7 @@
   "box": "item_name",
   "copy": 16,
   "jp": "死の王錫",
-  "en": ""
+  "en": "Scepter of Death"
  },
  {
   "id": "800990e0",
@@ -2483,6 +2483,6 @@
   "box": "item_name",
   "copy": 16,
   "jp": "アイテム最大値",
-  "en": ""
+  "en": "Item limit"
  }
 ]

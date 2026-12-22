@@ -4,20 +4,20 @@
   "speaker": "ダークエルフ",
   "box": "event_lower",
   "jp": "「ムダだって言ったでしょ！？」",
-  "en": ""
+  "en": "I told you it was useless!"
  },
  {
   "id": "ST04F_02",
   "speaker": "リーサ",
   "box": "event_lower",
   "jp": "「そうかしら？[k50]もう精霊たちはみんな精霊界に還したわよ」",
-  "en": ""
+  "en": "Oh, really? [k50]We've already sent all the spirits home to the spirit world."
  },
  {
   "id": "ST04F_03",
   "speaker": "ダークエルフ",
   "box": "event_lower",
   "jp": "「くっ・・・。[k40]なら、わたしだけの力で、[k60]おまえたちを倒してやる！！」",
-  "en": ""
+  "en": "Kh... [k40]Then with my power alone, [k60]I'll destroy you all!!"
  }
 ]

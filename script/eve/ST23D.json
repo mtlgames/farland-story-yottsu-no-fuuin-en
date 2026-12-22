@@ -4,153 +4,153 @@
   "speaker": "エレノア",
   "box": "event_lower",
   "jp": "「お母さま・・・」",
-  "en": ""
+  "en": "Mother..."
  },
  {
   "id": "ST23D_02",
   "speaker": "女王",
   "box": "event_upper",
   "jp": "「グ、グゥ・・・」",
-  "en": ""
+  "en": "Gh... guhh..."
  },
  {
   "id": "ST23D_03",
   "speaker": "エレノア",
   "box": "event_lower",
   "jp": "「お母さま！」",
-  "en": ""
+  "en": "Mother!"
  },
  {
   "id": "ST23D_04",
   "speaker": "女王",
   "box": "event_upper",
   "jp": "「エ・[k40]レノ・[k50]ア？」",
-  "en": ""
+  "en": "E-[k40]lea-[k50]nor?"
  },
  {
   "id": "ST23D_05",
   "speaker": "エレノア",
   "box": "event_lower",
   "jp": "「そうよ。[k50]エレノアよ、[k30]お母さま！」",
-  "en": ""
+  "en": "Yes! [k50]It's Eleanor, [k30]Mother!"
  },
  {
   "id": "ST23D_06",
   "speaker": "女王",
   "box": "event_upper",
   "jp": "「逃げなさい・・・。[k50]わたしはもう死んでるの・・・。[k140]早く、[k40]逃げなさい」",
-  "en": ""
+  "en": "Run away... [k50]I'm already dead... [k140]Quickly, [k40]run away."
  },
  {
   "id": "ST23D_07",
   "speaker": "エレノア",
   "box": "event_lower",
   "jp": "「お母さま・・・」",
-  "en": ""
+  "en": "Mother..."
  },
  {
   "id": "ST23D_08",
   "speaker": "女王",
   "box": "event_upper",
   "jp": "「アーク、[k40]勝手なことを言うようだけど、[k120]エレノアを守ってあげて」",
-  "en": ""
+  "en": "Arc, [k40]I know I have no right to ask this, but... [k120]please, protect Eleanor."
  },
  {
   "id": "ST23D_09",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「もちろんですよ。[k50]ボクの妹なんですから」",
-  "en": ""
+  "en": "Of course I will. [k50]She's my sister, after all."
  },
  {
   "id": "ST23D_10",
   "speaker": "女王",
   "box": "event_upper",
   "jp": "「妹と認めてくれるのね。[k130]ありがとう・・・」",
-  "en": ""
+  "en": "You accept her as your sister... [k130]Thank you..."
  },
  {
   "id": "ST23D_11",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「ギル！」",
-  "en": ""
+  "en": "Gil!"
  },
  {
   "id": "ST23D_12",
   "speaker": "エレノア",
   "box": "event_lower",
   "jp": "「なんですって！[k50]お母さまを利用するだけしておいて！」",
-  "en": ""
+  "en": "How dare you! [k50]You used my mother for all she was worth!"
  },
  {
   "id": "ST23D_13",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「え・・・」",
-  "en": ""
+  "en": "What...?"
  },
  {
   "id": "ST23D_14",
   "speaker": "女王",
   "box": "event_upper",
   "jp": "「・・・」",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "ST23D_15",
   "speaker": "女王",
   "box": "event_upper",
   "jp": "「アアアアァ！！」",
-  "en": ""
+  "en": "Aaaaaagh!!"
  },
  {
   "id": "ST23D_16",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「ギル、[k30]絶対に許さん！！」",
-  "en": ""
+  "en": "Gil, [k30]I'll never forgive you for this!!"
  },
  {
   "id": "ST23D_17",
   "speaker": "女王",
   "box": "event_upper",
   "jp": "「アーク！[k50]これを！！」",
-  "en": ""
+  "en": "Arc! [k50]Take this!!"
  },
  {
   "id": "ST23D_18",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「え？[k120]これは、[k50]『フェルサリアの剣』！」",
-  "en": ""
+  "en": "Huh? [k120]This is... [k50]the Sword of Felsaria!"
  },
  {
   "id": "ST23D_19",
   "speaker": "女王",
   "box": "event_upper",
   "jp": "「お願い！[k50]わたしの犯した過ちを、[k110]繰り返さないで・・・」",
-  "en": ""
+  "en": "Please! [k50]The mistakes I made... [k110]don't let them happen again..."
  },
  {
   "id": "ST23D_20",
   "speaker": "女王",
   "box": "event_upper",
   "jp": "「グ、グアァアァ・・・ガァァ・・・ッ・・・[k150]エレノ[w25]・ア」",
-  "en": ""
+  "en": "Gh... gwaaagh... gaaah... agh... [k150]Elea[w25]...nor..."
  },
  {
   "id": "ST23D_21",
   "speaker": "エレノア",
   "box": "event_lower",
   "jp": "「お母さまあっ！」",
-  "en": ""
+  "en": "Mother!!"
  },
  {
   "id": "ST23D_22",
   "speaker": "フェリオ",
   "box": "event_lower",
   "jp": "「みなさん気をつけて下さい。[k80]自分の世界に引きずり込むつもりですよ！」",
-  "en": ""
+  "en": "Everyone, please be careful! [k80]He means to drag us into his own world!"
  }
 ]

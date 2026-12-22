@@ -4,41 +4,41 @@
   "speaker": "カイ",
   "box": "event_lower",
   "jp": "「いやぁっほー！[k50]やりましたねアークさん！」",
-  "en": ""
+  "en": "Yahoo! [k50]You did it, Arc-san!"
  },
  {
   "id": "ST14C_02",
   "speaker": "アリーナ",
   "box": "event_lower",
   "jp": "「終わったわね」",
-  "en": ""
+  "en": "It's finally over!"
  },
  {
   "id": "ST14C_03",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「そうだろうか・・・。[k90]あまりにもあっけない」",
-  "en": ""
+  "en": "Is it, though...? [k90]That was far too easy."
  },
  {
   "id": "ST14C_04",
   "speaker": "イワン",
   "box": "event_lower",
   "jp": "「いいじゃないすか。[k50]これで平和が戻ったんですから」",
-  "en": ""
+  "en": "Aw, who cares, guv'nor? [k50]We got peace back, didn't we?"
  },
  {
   "id": "ST14C_05",
   "speaker": "フェリオ",
   "box": "event_lower",
   "jp": "「なにか気になることでもあるの？」",
-  "en": ""
+  "en": "Is something bothering you?"
  },
  {
   "id": "ST14C_06",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「・・・わからない」",
-  "en": ""
+  "en": "...I don't know."
  }
 ]

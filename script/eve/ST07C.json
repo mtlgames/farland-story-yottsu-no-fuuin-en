@@ -4,20 +4,20 @@
   "speaker": "サッキュバス",
   "box": "event_upper",
   "jp": "「まァ、　[k40]まだ起きてる悪いコがいたのねェ。[k70]いらっしゃァい、[k90][c]ステキな夢を見せてあげるからン★」",
-  "en": ""
+  "en": "Myyy, [k40]some naughty child is still awake. [k70]Come on innn,[k90][c]and I'll show you a lovely dream, mmm★"
  },
  {
   "id": "ST07C_02",
   "speaker": "ルシーダ",
   "box": "event_lower",
   "jp": "「えぇっ！[k50]サッキュバスまでが実体化してるなんて！」",
-  "en": ""
+  "en": "What!? [k50]Even a Succubus has taken physical form!"
  },
  {
   "id": "ST07C_03",
   "speaker": "サッキュバス",
   "box": "event_upper",
   "jp": "「あらン、[k30]イケないコト知ってるのねェ。[k110][c]そんなコトはアタシが忘れさせて[k120][w25]あ・げ・る・[w6]ウン★」",
-  "en": ""
+  "en": "Ohhh, [k30]you know such naughty things.[k110][c]I'll just have to make you [k120][w25]f-o-r-g-e-t[w6] them, mmm★"
  }
 ]

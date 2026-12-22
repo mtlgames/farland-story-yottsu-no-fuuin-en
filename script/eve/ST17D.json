@@ -4,48 +4,48 @@
   "speaker": "ランティア",
   "box": "event_upper",
   "jp": "「こいつらがここを統括していたようだな」",
-  "en": ""
+  "en": "So these were the ones running this place."
  },
  {
   "id": "ST17D_02",
   "speaker": "ウィル",
   "box": "event_upper",
   "jp": "「でも、[k40]こいつらにこんな城を造る力はないはずです」",
-  "en": ""
+  "en": "But [k40]they could not possibly have had the power to build such a fortress."
  },
  {
   "id": "ST17D_03",
   "speaker": "エレノア",
   "box": "event_upper",
   "jp": "「見て！[k40]ここに地図があるわよ」",
-  "en": ""
+  "en": "Look! [k40]There's a map here."
  },
  {
   "id": "ST17D_04",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「どれ・・・[k120]　これは、フェルサリアの地図だな・・・[k150][c]ん？[k30]この印はなんだろう？」",
-  "en": ""
+  "en": "Let's see... [k120]This is a map of Felsaria...[k150][c]Hm? [k30]I wonder what this mark is."
  },
  {
   "id": "ST17D_05",
   "speaker": "ドカティ",
   "box": "event_upper",
   "jp": "「行ってみますか。[k50]そこに何かあるのかもしれませんぞ」",
-  "en": ""
+  "en": "Shall we go and see, eh? [k50]There may be something there."
  },
  {
   "id": "ST17D_06",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「そうだね。[k50]とりあえず行ってみよう」",
-  "en": ""
+  "en": "Yeah. [k50]Let's go and find out."
  },
  {
   "id": "ST17D_07",
   "speaker": "ディーノ",
   "box": "event_upper",
   "jp": "「ここからだと、[k40]北西になるのか」",
-  "en": ""
+  "en": "From here, [k40]that'd be northwest, huh."
  }
 ]

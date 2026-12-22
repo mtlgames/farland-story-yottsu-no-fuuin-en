@@ -4,48 +4,48 @@
   "speaker": "エレノア",
   "box": "event_lower",
   "jp": "「お母さま！？」",
-  "en": ""
+  "en": "Mother!?"
  },
  {
   "id": "ST23C_02",
   "speaker": "ウィル",
   "box": "event_lower",
   "jp": "「バカな！[k50]どうして女王が！」",
-  "en": ""
+  "en": "Impossible! [k50]How can the Queen be here!?"
  },
  {
   "id": "ST23C_03",
   "speaker": "ライア",
   "box": "event_lower",
   "jp": "「いいかげんに、[k20]正々堂々と戦ったらどうなの！？」",
-  "en": ""
+  "en": "Enough of this! [k20]Why won't you stand and fight us fairly!?"
  },
  {
   "id": "ST23C_04",
   "speaker": "エレノア",
   "box": "event_lower",
   "jp": "「お母さま！[k50]わたしがわからないの！」",
-  "en": ""
+  "en": "Mother! [k50]Don't you know me!?"
  },
  {
   "id": "ST23C_05",
   "speaker": "女王",
   "box": "event_upper",
   "jp": "「・・・」",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "ST23C_06",
   "speaker": "エレノア",
   "box": "event_lower",
   "jp": "「お母さま！」",
-  "en": ""
+  "en": "Mother!"
  },
  {
   "id": "ST23C_07",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「エレノア！[k50]駄目だ！[k50]ボクたちが誰かわかってないみたいだ！」",
-  "en": ""
+  "en": "Eleanor! [k50]It's no use! [k50]I don't think she knows who any of us are!"
  }
 ]

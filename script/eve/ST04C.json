@@ -4,48 +4,48 @@
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「一匹倒したぞ。あと何匹いるのかな？」",
-  "en": ""
+  "en": "I got one! I wonder how many are left?"
  },
  {
   "id": "ST04C_02",
   "speaker": "ランティア",
   "box": "event_lower",
   "jp": "「一匹倒したぞ。[k40]あと何匹いるんだ？」",
-  "en": ""
+  "en": "One down. [k40]How many more to go?"
  },
  {
   "id": "ST04C_03",
   "speaker": "ゴダール",
   "box": "event_lower",
   "jp": "「一匹倒しましたぞ。あと何匹いるんですかな？」",
-  "en": ""
+  "en": "That is one defeated! And how many remain, if I may ask?"
  },
  {
   "id": "ST04C_04",
   "speaker": "ドカティ",
   "box": "event_lower",
   "jp": "「一匹倒したぞ。あと何匹いるんじゃ？」",
-  "en": ""
+  "en": "Hah, that's one! How many more are there, eh?"
  },
  {
   "id": "ST04C_05",
   "speaker": "ディーノ",
   "box": "event_lower",
   "jp": "「一匹倒したぞ。[k60]あと何匹いるんだろう？」",
-  "en": ""
+  "en": "Got one. [k60]How many more, you think?"
  },
  {
   "id": "ST04C_06",
   "speaker": "アリシア",
   "box": "event_lower",
   "jp": "「一匹倒したわよ。あと何匹いんでしょうね？」",
-  "en": ""
+  "en": "I defeated one! How many more could there be?"
  },
  {
   "id": "ST04C_07",
   "speaker": "リーサ",
   "box": "event_lower",
   "jp": "「一匹倒したわ。　あと何匹いるのかしら？」",
-  "en": ""
+  "en": "Well, that's one. And how many more, I wonder?"
  }
 ]

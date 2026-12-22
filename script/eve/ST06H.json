@@ -4,104 +4,104 @@
   "speaker": "アリシア",
   "box": "event_upper",
   "jp": "「これが封印の鍵ですか？」",
-  "en": ""
+  "en": "Is this the key to the seal?"
  },
  {
   "id": "ST06H_02",
   "speaker": "アリーナ",
   "box": "event_upper",
   "jp": "「そう。[k45]それこそがセイレーン族の預かった宝。",
-  "en": ""
+  "en": "Yep! [k45]That's the treasure entrusted to us Sirens."
  },
  {
   "id": "ST06H_03",
   "speaker": "アリーナ",
   "box": "event_upper",
   "jp": "・・・えっと、[k60]何だったっけ？」",
-  "en": ""
+  "en": "...Umm, [k60]what was it called again?"
  },
  {
   "id": "ST06H_04",
   "speaker": "ミリア",
   "box": "event_upper",
   "jp": "「『鳴動の器』でしょっ」",
-  "en": ""
+  "en": "The Resounding Vessel, silly!"
  },
  {
   "id": "ST06H_05",
   "speaker": "パミラ",
   "box": "event_upper",
   "jp": "「情けないですのぉ」",
-  "en": ""
+  "en": "Disgraceful, I must say."
  },
  {
   "id": "ST06H_06",
   "speaker": "イワン",
   "box": "event_upper",
   "jp": "「名前の通り、[k30]器そのものですな」",
-  "en": ""
+  "en": "Just like the name says, [k30]it's a vessel, guv'nor."
  },
  {
   "id": "ST06H_07",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「とりあえずこれで鍵の一つは手に入れた」",
-  "en": ""
+  "en": "Anyway, that's one of the keys in our hands."
  },
  {
   "id": "ST06H_08",
   "speaker": "ドカティ",
   "box": "event_upper",
   "jp": "「うむ。[k50]これで魔王復活までの時間をかせげる」",
-  "en": ""
+  "en": "Aye. [k50]That buys us some time before the Demon King's revival."
  },
  {
   "id": "ST06H_09",
   "speaker": "ランティア",
   "box": "event_upper",
   "jp": "「ではドワーフの鍵を取りに行くか」",
-  "en": ""
+  "en": "Then shall we go and fetch the Dwarves' key?"
  },
  {
   "id": "ST06H_10",
   "speaker": "ドカティ",
   "box": "event_upper",
   "jp": "「そのためには海をこえねばな」",
-  "en": ""
+  "en": "We'll have to cross the sea for that, eh?"
  },
  {
   "id": "ST06H_11",
   "speaker": "アリーナ",
   "box": "event_upper",
   "jp": "「なら港まで行かなくちゃ」",
-  "en": ""
+  "en": "Then we've gotta get to the harbor!"
  },
  {
   "id": "ST06H_12",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「一緒に来てくれるのかい？」",
-  "en": ""
+  "en": "You're coming with us?"
  },
  {
   "id": "ST06H_13",
   "speaker": "アリーナ",
   "box": "event_upper",
   "jp": "「あたりまえでしょ。[k40]これはわたしたち一族のモンダイでもあるのよ」",
-  "en": ""
+  "en": "Well, of course! [k40]This is our tribe's problem too, you know!"
  },
  {
   "id": "ST06H_14",
   "speaker": "ミリア",
   "box": "event_upper",
   "jp": "「わたしも行くからね。[k50]なにかめずらしいものがあるかもしれないし」",
-  "en": ""
+  "en": "I'm coming too, okay? [k50]There might be some rare goodies out there!"
  },
  {
   "id": "ST06H_15",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「ありがとう」",
-  "en": ""
+  "en": "Thank you."
  }
 ]

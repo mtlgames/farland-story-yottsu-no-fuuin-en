@@ -4,55 +4,55 @@
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「ここから行くのは無理だなぁ・・・。[k40]岩だらけだ」",
-  "en": ""
+  "en": "We'll never get through here... [k40]It's nothing but rocks."
  },
  {
   "id": "ST05C_02",
   "speaker": "ランティア",
   "box": "event_upper",
   "jp": "「ここから行くのは無理、か・・・。[k60]岩でおおわれているしな」",
-  "en": ""
+  "en": "No getting through here, then... [k60]It's covered in rocks."
  },
  {
   "id": "ST05C_03",
   "speaker": "ゴダール",
   "box": "event_upper",
   "jp": "[w8]「ここから行くのは[w2]ちょっと[w6]無理じゃなぁ・・・。[k50]岩がおおすぎる」",
-  "en": ""
+  "en": "[w8]Getting through here[w2] looks [w6]a bit difficult, I daresay... [k50]There are far too many rocks."
  },
  {
   "id": "ST05C_04",
   "speaker": "ドカティ",
   "box": "event_upper",
   "jp": "「ここから行くのは無理ですな・・・。[k40]岩がばかりですからな」",
-  "en": ""
+  "en": "There's no getting through here, I tell you... [k40]It's rocks, rocks and more rocks."
  },
  {
   "id": "ST05C_05",
   "speaker": "ディーノ",
   "box": "event_upper",
   "jp": "「ここから行くのは無理だろうな・・・。[k40]岩でビッシリだ」",
-  "en": ""
+  "en": "Doubt we can get through here... [k40]It's jam-packed with rocks."
  },
  {
   "id": "ST05C_06",
   "speaker": "アリシア",
   "box": "event_upper",
   "jp": "「ここからではムリですね。[k50]岩がビッシリだもの」",
-  "en": ""
+  "en": "We can't get through from here. [k50]The rocks are packed so tightly."
  },
  {
   "id": "ST05C_07",
   "speaker": "リーサ",
   "box": "event_upper",
   "jp": "「ここからではムリでしょうね。[k40]岩だらけだもの」",
-  "en": ""
+  "en": "I don't suppose we'll get through here. [k40]It is all rocks, after all."
  },
  {
   "id": "ST05C_08",
   "speaker": "ルシーダ",
   "box": "event_upper",
   "jp": "「ここからではムリね。[w40]岩がおおすぎるわ」",
-  "en": ""
+  "en": "This way is hopeless, dear. [w40]Far too many rocks."
  }
 ]

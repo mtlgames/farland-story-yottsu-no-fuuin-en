@@ -9,6 +9,9 @@ script/eve/<file>.json    event dialogue, one entry per line, in the order it pl
 script/exe/<group>.json   strings of the EXE, one entry per address
 script/battle.json        attack names in the battle overlays, one entry per text, with every place it is stored in
 script/faces.json         who each event portrait shows (hash of the portrait chunk -> name); written by hand
+script/voice.json         lines the Japanese game speaks but doesn't show, from tools/voices.py, corrected by hand; file: the
+                          event, voice: which of its voices, after: how many of its texts come before
+script/movies.json        the movies' spoken lines the same way: start and end in seconds
 
 Fields: id, jp, en, box (where it is drawn), and where they apply
     speaker   the name for the portrait shown with the line
@@ -240,9 +243,10 @@ def extracted():
 
 
 def load():
-    """{script file: entries} as they are in script/."""
+    """{script file: entries} as they are in script/, the texts the disc has. Not here: the lines the Japanese game only
+    speaks, voice.json (in events) and movies.json."""
     return {p.relative_to(SCRIPT).as_posix(): json.loads(p.read_text(encoding="utf-8"))
-            for p in sorted(SCRIPT.rglob("*.json")) if p.name != "faces.json"}
+            for p in sorted(SCRIPT.rglob("*.json")) if p.name not in ("faces.json", "voice.json", "movies.json")}
 
 
 def dump(force):
@@ -331,8 +335,10 @@ def place_all(script):
 
 def game_files(script):
     """{path on disc: bytes} of the English game: event files, the EXE with the text engine, battle overlays."""
+    import boxes_check
     import english
-    out = {f"EVE/{Path(name).stem}.EVE": event_file(Path(name).stem, rows, "en", english.encode)
+    out = {f"EVE/{Path(name).stem}.EVE": event_file(Path(name).stem, rows, "en",
+                                                    lambda text: english.encode(boxes_check.flow(text, "event_lower")))
            for name, rows in script.items() if name.startswith("eve/")}
     exe, overlays, _ = place_all(script)
     return out | {EXE: exe} | {f"BIN/{n}.BIN": data for n, data in overlays.items()}

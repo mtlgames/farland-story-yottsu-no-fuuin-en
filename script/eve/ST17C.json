@@ -4,13 +4,13 @@
   "speaker": "アリーナ",
   "box": "event_upper",
   "jp": "「なにかしらこの部屋は？」",
-  "en": ""
+  "en": "Huh? What's this room?"
  },
  {
   "id": "ST17C_02",
   "speaker": "ドカティ",
   "box": "event_upper",
   "jp": "「気をつけろ！[k30]アサシンだ！[k30]殺しのプロフェッショナルだぞ！」",
-  "en": ""
+  "en": "Watch out! [k30]Assassins! [k30]They're professional killers!"
  }
 ]

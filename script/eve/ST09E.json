@@ -4,104 +4,104 @@
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「くそっ、[k30]鍵がかかってて開かない！」",
-  "en": ""
+  "en": "Damn it, [k30]it's locked! It won't open!"
  },
  {
   "id": "ST09E_02",
   "speaker": "ランティア",
   "box": "event_upper",
   "jp": "「だめだ！鍵がかかってて開かない！」",
-  "en": ""
+  "en": "No good. It's locked tight!"
  },
  {
   "id": "ST09E_03",
   "speaker": "ゴダール",
   "box": "event_upper",
   "jp": "「だめですな、鍵がかかってますぞ！」",
-  "en": ""
+  "en": "No use, I'm afraid. The door is locked!"
  },
  {
   "id": "ST09E_04",
   "speaker": "ドカティ",
   "box": "event_upper",
   "jp": "「だめじゃ、鍵がかかっててるみたいじゃ」",
-  "en": ""
+  "en": "Bah! The blasted thing's locked, by the look of it."
  },
  {
   "id": "ST09E_05",
   "speaker": "ディーノ",
   "box": "event_upper",
   "jp": "「だめだな、鍵がかかってて開かない！」",
-  "en": ""
+  "en": "No dice. It's locked and won't budge!"
  },
  {
   "id": "ST09E_06",
   "speaker": "イワン",
   "box": "event_upper",
   "jp": "「ちくしょ～！きっと鍵がかかってるんだ！」",
-  "en": ""
+  "en": "Aw, blast it! I bet it's locked!"
  },
  {
   "id": "ST09E_07",
   "speaker": "ウィル",
   "box": "event_upper",
   "jp": "「だめです、鍵がかかっていて開きません！」",
-  "en": ""
+  "en": "It's no use. The door is locked and will not open!"
  },
  {
   "id": "ST09E_08",
   "speaker": "カイ",
   "box": "event_upper",
   "jp": "「だめです！鍵がかかってます！」",
-  "en": ""
+  "en": "It's no good! It's locked!"
  },
  {
   "id": "ST09E_09",
   "speaker": "アリシア",
   "box": "event_upper",
   "jp": "「・・・鍵がかかってて開かないわ！」",
-  "en": ""
+  "en": "...Oh dear, it's locked. It won't open!"
  },
  {
   "id": "ST09E_10",
   "speaker": "リーサ",
   "box": "event_upper",
   "jp": "「だめだわ、鍵がかかってて開かない！」",
-  "en": ""
+  "en": "Of course. It's locked, and it won't open!"
  },
  {
   "id": "ST09E_11",
   "speaker": "ルシーダ",
   "box": "event_upper",
   "jp": "「だめね、鍵がかかっているわ」",
-  "en": ""
+  "en": "No use, dear. It's locked."
  },
  {
   "id": "ST09E_12",
   "speaker": "アリーナ",
   "box": "event_upper",
   "jp": "「だめだわ、鍵がかかってている！」",
-  "en": ""
+  "en": "Oh, come ooon! It's locked!"
  },
  {
   "id": "ST09E_13",
   "speaker": "ミリア",
   "box": "event_upper",
   "jp": "「キーッ！鍵がかかってて開かないわ！」",
-  "en": ""
+  "en": "Grrr! It's locked, it won't open!"
  },
  {
   "id": "ST09E_14",
   "speaker": "パミラ",
   "box": "event_upper",
   "jp": "「だめですの！鍵がかかってて開かないですの！」",
-  "en": ""
+  "en": "It is no use, I must say! It's locked and simply will not open!"
  },
  {
   "id": "ST09E_15",
   "speaker": "メル",
   "box": "event_upper",
   "jp": "「いや～ん、鍵がかかってるぅ！」",
-  "en": ""
+  "en": "Oh nooo, it's loooocked!"
  }
 ]

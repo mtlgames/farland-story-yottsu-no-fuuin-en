@@ -4,104 +4,104 @@
   "speaker": "女王",
   "box": "event_upper",
   "jp": "「エル・ク・ティ・カンタブル・レ・デ・ヌス・・・。[k60][c]偉大なる魔族の神々よ。[k70]願わくば我が望みを叶え給え・・・。[k90][c]リラル・ク・スイテゥヌンク・レ・ルク・ヌス・・・・」",
-  "en": ""
+  "en": "El ku ti kantabul re de nus...[k60][c]O mighty gods of the demons. [k70]Grant, I beseech you, my desire...[k90][c]Riral ku suitununk re ruk nus..."
  },
  {
   "id": "ST13C_02",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「そこまでだ！」",
-  "en": ""
+  "en": "That's far enough!"
  },
  {
   "id": "ST13C_03",
   "speaker": "女王",
   "box": "event_upper",
   "jp": "「な！[k60]どうしてここに入れたのだ！」",
-  "en": ""
+  "en": "What!? [k60]How did you get in here!"
  },
  {
   "id": "ST13C_04",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「エレノアが助けてくれたよ」",
-  "en": ""
+  "en": "Eleanor helped us."
  },
  {
   "id": "ST13C_05",
   "speaker": "女王",
   "box": "event_upper",
   "jp": "「くっ・・・[k30]裏切りおって・・・」",
-  "en": ""
+  "en": "Kh... [k30]That traitor..."
  },
  {
   "id": "ST13C_06",
   "speaker": "ウィル",
   "box": "event_lower",
   "jp": "「裏切ったのはあなたでしょう、[k40]女王陛下」",
-  "en": ""
+  "en": "I believe the traitor is you, [k40]Your Majesty."
  },
  {
   "id": "ST13C_07",
   "speaker": "女王",
   "box": "event_upper",
   "jp": "「ウィル！[k55]生きていたのか・・・」",
-  "en": ""
+  "en": "Will! [k55]You were alive..."
  },
  {
   "id": "ST13C_08",
   "speaker": "ドカティ",
   "box": "event_lower",
   "jp": "「生きていたのはウィル殿だけではないぞ」",
-  "en": ""
+  "en": "Will-dono's not the only one alive, I tell you!"
  },
  {
   "id": "ST13C_09",
   "speaker": "ランティア",
   "box": "event_lower",
   "jp": "「ごきげんいかがかな？」",
-  "en": ""
+  "en": "I trust you're keeping well?"
  },
  {
   "id": "ST13C_10",
   "speaker": "女王",
   "box": "event_upper",
   "jp": "「ドカティにランティア・・・。[k80][c]すると、[k50]その少年がアークか。[k120]大きくなったものだ」",
-  "en": ""
+  "en": "Dokati, and Lantia...[k80][c]Then [k50]that boy must be Arc. [k120]How you have grown."
  },
  {
   "id": "ST13C_11",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「エレノアに頼まれたんだ。[k70]魔界を呼び出すのをやめてくれないか？」",
-  "en": ""
+  "en": "Eleanor asked this of me. [k70]Won't you stop calling up the Demon World?"
  },
  {
   "id": "ST13C_12",
   "speaker": "女王",
   "box": "event_upper",
   "jp": "「おもしろいことを言う。[k50]だが、[k20]儀式はほとんど終わった。[k90][c]あとは貴様の持つ『フェルサリアの剣』を奪い、[k65][c]あの司教を殺せば魔界が現世に現れる」",
-  "en": ""
+  "en": "How amusing. [k50]But [k20]the ritual is all but done.[k90][c]I need only take that Sword of Felsaria from you[k65][c]and kill the bishop, and the Demon World will appear in the mortal world."
  },
  {
   "id": "ST13C_13",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「とめても無駄なんだな」",
-  "en": ""
+  "en": "So there's no stopping you."
  },
  {
   "id": "ST13C_14",
   "speaker": "女王",
   "box": "event_upper",
   "jp": "「その通り」",
-  "en": ""
+  "en": "Precisely."
  },
  {
   "id": "ST13C_15",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「ならば遠慮なく行くぞ！」",
-  "en": ""
+  "en": "Then we won't hold back!"
  }
 ]

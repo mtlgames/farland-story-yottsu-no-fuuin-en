@@ -4,83 +4,83 @@
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「つ、強かった・・・。あれで影なのか？」",
-  "en": ""
+  "en": "H-he was strong... And that was a shadow?"
  },
  {
   "id": "ST09J_02",
   "speaker": "パミラ",
   "box": "event_lower",
   "jp": "「本体はもっと強いんでしょうかの？」",
-  "en": ""
+  "en": "Would the real one be stronger still, if I may ask?"
  },
  {
   "id": "ST09J_03",
   "speaker": "ランティア",
   "box": "event_upper",
   "jp": "「だったら、もっと鍛えねばな・・・」",
-  "en": ""
+  "en": "Then we'll just have to train harder..."
  },
  {
   "id": "ST09J_04",
   "speaker": "アリーナ",
   "box": "event_lower",
   "jp": "「ごめんなさい・・・。わたしがもっとしっかりしてれば、盗まれたりなんか・・・」",
-  "en": ""
+  "en": "I'm sorry... If I'd only been more careful, it wouldn't have been stolen..."
  },
  {
   "id": "ST09J_05",
   "speaker": "ドカティ",
   "box": "event_upper",
   "jp": "「過ぎたことは仕方がない。しかし、こうなったからには最後の鍵を一刻も早く取りに行かねばならんな」",
-  "en": ""
+  "en": "What's done is done, lass. But now we must go and get the last key, and not a moment to lose."
  },
  {
   "id": "ST09J_06",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「最後の鍵・・・」",
-  "en": ""
+  "en": "The last key..."
  },
  {
   "id": "ST09J_07",
   "speaker": "ドカティ",
   "box": "event_upper",
   "jp": "「そう。４つの鍵の内でもっとも重要な鍵、ドワーフ族に預けられた『フェルサリアの剣』だ」",
-  "en": ""
+  "en": "That's right. The most important of all four, the one entrusted to the Dwarves: the Sword of Felsaria."
  },
  {
   "id": "ST09J_08",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「聖なる剣・・・伝説の聖剣ですね？」",
-  "en": ""
+  "en": "The sacred sword... You mean the legendary Holy Sword?"
  },
  {
   "id": "ST09J_09",
   "speaker": "ランティア",
   "box": "event_upper",
   "jp": "「そうだ。そして、その剣を扱えるのはおまえしかいない・・・」",
-  "en": ""
+  "en": "Yes. And you're the only one who can wield that sword..."
  },
  {
   "id": "ST09J_10",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「ボクが、どうして？」",
-  "en": ""
+  "en": "Me? But why?"
  },
  {
   "id": "ST09J_11",
   "speaker": "ドカティ",
   "box": "event_upper",
   "jp": "「時が来たら教えよう・・・」",
-  "en": ""
+  "en": "When the time comes, I'll tell you, lad..."
  },
  {
   "id": "ST09J_12",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「はぁ？」",
-  "en": ""
+  "en": "Huh?"
  }
 ]

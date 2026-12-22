@@ -4,20 +4,20 @@
   "speaker": "サッキュバス",
   "box": "event_upper",
   "jp": "「ウフフフ。[k50]さァ、[k30]これでアナタもアタシのお人形さんよ」",
-  "en": ""
+  "en": "Hee hee hee. [k50]There, [k30]now you're my little doll too."
  },
  {
   "id": "ST07F_02",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「や、[k30]やめろ・・・」",
-  "en": ""
+  "en": "S-[k30]stop it..."
  },
  {
   "id": "ST07F_03",
   "speaker": "サッキュバス",
   "box": "event_upper",
   "jp": "「ゆーっくりおやすみなさい。[k50]ふふふ・・・★」",
-  "en": ""
+  "en": "Sleep niiice and tight. [k50]Hee hee hee...★"
  }
 ]

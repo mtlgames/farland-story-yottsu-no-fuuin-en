@@ -4,20 +4,20 @@
   "speaker": "ドカティ",
   "box": "event_upper",
   "jp": "「向こうに見える城が、王城フェルサリア・パレスじゃ」",
-  "en": ""
+  "en": "That castle over yonder is the royal seat, Felsaria Palace."
  },
  {
   "id": "ST12A_02",
   "speaker": "ランティア",
   "box": "event_upper",
   "jp": "「すっかり変わってしまったな。王都の顔としての気品がまったくない」",
-  "en": ""
+  "en": "It's changed completely. Not a trace of the grace it had as the face of the capital."
  },
  {
   "id": "ST12A_03",
   "speaker": "ウィル",
   "box": "event_upper",
   "jp": "「今回の騒ぎの元凶が、あの中にいますからね」",
-  "en": ""
+  "en": "The cause of all this turmoil is inside it, after all."
  }
 ]

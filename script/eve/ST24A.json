@@ -4,48 +4,48 @@
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「うっ・・・」",
-  "en": ""
+  "en": "Ugh..."
  },
  {
   "id": "ST24A_02",
   "speaker": "ルシーダ",
   "box": "event_upper",
   "jp": "「何ここは・・・」",
-  "en": ""
+  "en": "What is this place...?"
  },
  {
   "id": "ST24A_03",
   "speaker": "アリーナ",
   "box": "event_upper",
   "jp": "「魔界のにおいがするわね・・・」",
-  "en": ""
+  "en": "It smells like the Demon World..."
  },
  {
   "id": "ST24A_04",
   "speaker": "エレノア",
   "box": "event_upper",
   "jp": "「これはうたかたの魔界よ。[k90][c]ギルのヤツ、[k30]力を蓄えるために小さな魔界を創っていたようね」",
-  "en": ""
+  "en": "This is a fleeting Demon World.[k90][c]Gil, that wretch, [k30]has made himself a little one, it seems, to store up his power."
  },
  {
   "id": "ST24A_05",
   "speaker": "フェリオ",
   "box": "event_upper",
   "jp": "「なんて汚れた空気なんでしょう・・・」",
-  "en": ""
+  "en": "How foul the air is..."
  },
  {
   "id": "ST24A_06",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「でも、[k50]こんなものを創っても魔王は復活できないんだろう？」",
-  "en": ""
+  "en": "But [k50]even if he makes a place like this, he can't revive the Demon King, can he?"
  },
  {
   "id": "ST24A_07",
   "speaker": "ウィル",
   "box": "event_upper",
   "jp": "「えぇ、[k40]たぶん・・・」",
-  "en": ""
+  "en": "No, [k40]I don't believe so..."
  }
 ]

@@ -4,160 +4,160 @@
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「やっと村が見えてきましたね」",
-  "en": ""
+  "en": "There's the village, at last."
  },
  {
   "id": "ST01A_02",
   "speaker": "ランティア",
   "box": "event_lower",
   "jp": "「やれやれ、　[k55]思ったより時間がかかった」",
-  "en": ""
+  "en": "Well, well. [k55]That took longer than I expected."
  },
  {
   "id": "ST01A_03",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「武闘大会で一月もかかるとは思いませんでしたよ」",
-  "en": ""
+  "en": "I never thought the tournament would take a whole month."
  },
  {
   "id": "ST01A_04",
   "speaker": "ランティア",
   "box": "event_lower",
   "jp": "「村の対抗試合でこんなに長いのも珍しいさ。[k80][c]それに、[k20]優勝なんかするから、[k30]帰れなかったんだぞ」",
-  "en": ""
+  "en": "A contest between villages rarely runs this long.[k80][c]And then [k20]you went and won it, [k30]so we couldn't get away."
  },
  {
   "id": "ST01A_05",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「はぁ、[k30]すいません・・・」",
-  "en": ""
+  "en": "Oh. [k30]I'm sorry..."
  },
  {
   "id": "ST01A_06",
   "speaker": "ランティア",
   "box": "event_lower",
   "jp": "「おいおい、　[k40]冗談だ。よくここまで腕を上げたな。[k60][c]決勝であのディヴァに勝てるなんて」",
-  "en": ""
+  "en": "Hey, now, [k40]I'm joking. You've really come a long way.[k60][c]Beating Deva in the final, of all people."
  },
  {
   "id": "ST01A_07",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「ボクも驚いていますよ。[k45]あの剣の天才ディヴァに勝てるなんて」",
-  "en": ""
+  "en": "I'm surprised myself. [k45]Me, beating Deva, the genius swordsman..."
  },
  {
   "id": "ST01A_08",
   "speaker": "ランティア",
   "box": "event_lower",
   "jp": "「そうだな。[k60]これでフェリオにも堂々と報告できるからな。[k30]安心だろう？」",
-  "en": ""
+  "en": "True. [k60]Now you can hold your head high when you report to Ferio. [k30]That's a relief, eh?"
  },
  {
   "id": "ST01A_09",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「どうしてそこで　フェリオが出て来るんですか？」",
-  "en": ""
+  "en": "Why does Ferio come into this?"
  },
  {
   "id": "ST01A_10",
   "speaker": "ランティア",
   "box": "event_lower",
   "jp": "「てれるな、てれるな。[k40][c]おまえたち二人の仲の良さを知らないやつは村にいないぞ」",
-  "en": ""
+  "en": "Don't be shy, don't be shy.[k40][c]There isn't a soul in the village who doesn't know how close you two are."
  },
  {
   "id": "ST01A_11",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「そんな！[k35]ただ、フェリオとは幼なじみというだけで・・・」",
-  "en": ""
+  "en": "It's not like that! [k35]Ferio and I just grew up together, that's all..."
  },
  {
   "id": "ST01A_12",
   "speaker": "ランティア",
   "box": "event_lower",
   "jp": "「じゃ、[k25]きらいなのか？」",
-  "en": ""
+  "en": "So, [k25]you don't like her?"
  },
  {
   "id": "ST01A_13",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「そ、そんなことは決して・・・」",
-  "en": ""
+  "en": "N-no, I'd never say that..."
  },
  {
   "id": "ST01A_14",
   "speaker": "ランティア",
   "box": "event_lower",
   "jp": "「ハハハ！」",
-  "en": ""
+  "en": "Ha ha ha!"
  },
  {
   "id": "ST01A_15",
   "speaker": "ランティア",
   "box": "event_lower",
   "jp": "「ん？[k50]あれは？」",
-  "en": ""
+  "en": "Hm? [k50]What's that?"
  },
  {
   "id": "ST01A_16",
   "speaker": "ランティア",
   "box": "event_lower",
   "jp": "「アリシアじゃないか。[k45]どうしたんだあわてて？」",
-  "en": ""
+  "en": "Isn't that Alicia? [k45]Why is she in such a hurry?"
  },
  {
   "id": "ST01A_17",
   "speaker": "アリシア",
   "box": "event_lower",
   "jp": "「[w10]は、[k50]は[w4]やく村に・・・フェリオさまが！」",
-  "en": ""
+  "en": "[w10]H-hurry, [k50][w4]to the village... It's Ferio-sama!"
  },
  {
   "id": "ST01A_18",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「フェリオがどうしたんだ！」",
-  "en": ""
+  "en": "What's happened to Ferio!?"
  },
  {
   "id": "ST01A_19",
   "speaker": "アリシア",
   "box": "event_lower",
   "jp": "「魔物にさらわれそうなんです！」",
-  "en": ""
+  "en": "Monsters are trying to carry her off!"
  },
  {
   "id": "ST01A_20",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「！！」",
-  "en": ""
+  "en": "!!"
  },
  {
   "id": "ST01A_21",
   "speaker": "ランティア",
   "box": "event_lower",
   "jp": "「アーク、",
-  "en": ""
+  "en": "Arc,"
  },
  {
   "id": "ST01A_22",
   "speaker": "ランティア",
   "box": "event_lower",
   "jp": "急ぐぞ！」",
-  "en": ""
+  "en": "we have to hurry!"
  },
  {
   "id": "ST01A_23",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「はい！！」",
-  "en": ""
+  "en": "Yes, sir!!"
  }
 ]

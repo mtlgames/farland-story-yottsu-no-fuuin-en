@@ -4,34 +4,34 @@
   "speaker": "イワン",
   "box": "event_lower",
   "jp": "「だまされないぞ！[k40]またウツセミだな！」",
-  "en": ""
+  "en": "You won't fool me! [k40]It's that Cast-off Shell again!"
  },
  {
   "id": "ST05I_02",
   "speaker": "ランティア",
   "box": "event_lower",
   "jp": "「いや、[k30]こんどは倒せたようだ・・・」",
-  "en": ""
+  "en": "No, [k30]I think we got him this time..."
  },
  {
   "id": "ST05I_03",
   "speaker": "イワン",
   "box": "event_lower",
   "jp": "「・・・ははは！オレたちの力を思い知ったか！！」",
-  "en": ""
+  "en": "...Ha ha ha! Now ya know what we're made of!!"
  },
  {
   "id": "ST05I_04",
   "speaker": "リーサ",
   "box": "event_lower",
   "jp": "「なんかドッと疲れが出たわね・・・」",
-  "en": ""
+  "en": "Why do I suddenly feel so tired...?"
  },
  {
   "id": "ST05I_05",
   "speaker": "ルシーダ",
   "box": "event_lower",
   "jp": "「さ、[k40]この先がセイレーンの島よ」",
-  "en": ""
+  "en": "Now, [k40]the Sirens' island is just ahead."
  }
 ]

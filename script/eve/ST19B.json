@@ -4,20 +4,20 @@
   "speaker": "ディーノ",
   "box": "event_upper",
   "jp": "「なんだ！[k50]彫像が突然かわったぞ！」",
-  "en": ""
+  "en": "What the!? [k50]That statue just changed!"
  },
  {
   "id": "ST19B_02",
   "speaker": "エレノア",
   "box": "event_upper",
   "jp": "「ドッペルゲンガーよ！[k60]一番近くに来た人の姿と能力をそっくりマネするわ」",
-  "en": ""
+  "en": "A Doppelganger! [k60]It copies the looks and powers of whoever comes closest!"
  },
  {
   "id": "ST19B_03",
   "speaker": "ディーノ",
   "box": "event_upper",
   "jp": "「それじゃあうかつに近づけないじゃないか！」",
-  "en": ""
+  "en": "Then we can't just walk up to it!"
  }
 ]

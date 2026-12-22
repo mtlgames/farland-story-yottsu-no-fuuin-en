@@ -4,13 +4,13 @@
   "speaker": "カイゼル",
   "box": "event_upper",
   "jp": "「さぁ、[k30]血を吸って差し上げますよ。[k50]たぁっぷりとね」",
-  "en": ""
+  "en": "Come, [k30]allow me to drink your blood. [k50]Every laaast drop."
  },
  {
   "id": "ST16D_02",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「や、やめろ・・・」",
-  "en": ""
+  "en": "S-stop it..."
  }
 ]

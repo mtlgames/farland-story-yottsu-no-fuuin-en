@@ -4,62 +4,62 @@
   "speaker": "村長 (カイの祖父)",
   "box": "event_upper",
   "jp": "「おぉ、[k50]村を救って下さったのか」",
-  "en": ""
+  "en": "Ohh, [k50]so it was you who saved our village?"
  },
  {
   "id": "ST08A_02",
   "speaker": "イワン",
   "box": "event_upper",
   "jp": "「ハハハ！！[k50]ユウシャとしてトウゼンのことですよ！」",
-  "en": ""
+  "en": "Ha ha ha!! [k50]All in a day's work for a hero, guv'nor!"
  },
  {
   "id": "ST08A_03",
   "speaker": "村長 (カイの祖父)",
   "box": "event_upper",
   "jp": "「なんとお礼を言えばいいのか・・・」",
-  "en": ""
+  "en": "I don't know how I can ever thank you..."
  },
  {
   "id": "ST08A_04",
   "speaker": "ランティア",
   "box": "event_upper",
   "jp": "「顔色が冴えませんな？[k65]どうなされたのですか？」",
-  "en": ""
+  "en": "You look rather pale. [k65]Is something the matter?"
  },
  {
   "id": "ST08A_05",
   "speaker": "村長 (カイの祖父)",
   "box": "event_upper",
   "jp": "「・・・[k60]実はこの先に魔族が砦を築きましてな・・・。[k180][c]そこに村に若い者が連れて行かれて・・・孫のカイまで・・・」",
-  "en": ""
+  "en": "...[k60]The truth is, demons have built a fort up ahead...[k180][c]They dragged our young folk off there... even my grandson, Kai..."
  },
  {
   "id": "ST08A_06",
   "speaker": "ディーノ",
   "box": "event_upper",
   "jp": "「お孫さんまで？[k50]それはお気の毒に・・・」",
-  "en": ""
+  "en": "Even your grandson? [k50]That's awful. I'm really sorry..."
  },
  {
   "id": "ST08A_07",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「よし、[k40]砦を潰しに行こう。[k50]村の人々を解放するんだ」",
-  "en": ""
+  "en": "All right, [k40]let's go and crush that fort. [k50]We'll set the villagers free."
  },
  {
   "id": "ST08A_08",
   "speaker": "ゴダール",
   "box": "event_upper",
   "jp": "「おォッ！」",
-  "en": ""
+  "en": "Indeed we shall!"
  },
  {
   "id": "ST08A_09",
   "speaker": "ドカティ",
   "box": "event_upper",
   "jp": "「ふふっ、[k40]アークめ。[k50]リーダーらしくなって来たの」",
-  "en": ""
+  "en": "Heh heh, [k40]that Arc. [k50]The lad's starting to look like a leader, eh?"
  }
 ]

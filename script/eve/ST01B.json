@@ -4,20 +4,20 @@
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「そこをどけ！」",
-  "en": ""
+  "en": "Get out of my way!"
  },
  {
   "id": "ST01B_02",
   "speaker": "魔軍隊長",
   "box": "event_lower",
   "jp": "「ほぉ。[k50][w6]戦おうという物好きがまだいたか！」",
-  "en": ""
+  "en": "Oho. [k50][w6]So there's still someone fool enough to fight!"
  },
  {
   "id": "ST01B_03",
   "speaker": "ランティア",
   "box": "event_upper",
   "jp": "「アーク気をつけろ！[k35][w5]間違いなく魔界の者だぞ」",
-  "en": ""
+  "en": "Careful, Arc! [k35][w5]They're from the Demon World, no doubt about it!"
  }
 ]

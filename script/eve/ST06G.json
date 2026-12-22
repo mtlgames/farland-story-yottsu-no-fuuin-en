@@ -4,97 +4,97 @@
   "speaker": "ゴダール",
   "box": "event_upper",
   "jp": "「あれが番人ですかな？」",
-  "en": ""
+  "en": "Would that be the guardian, I wonder?"
  },
  {
   "id": "ST06G_02",
   "speaker": "パミラ",
   "box": "event_upper",
   "jp": "「そうですの。アリーナさま、早くお願いしますの」",
-  "en": ""
+  "en": "Indeed it is. Alina-sama, do make haste, if you please."
  },
  {
   "id": "ST06G_03",
   "speaker": "アリーナ",
   "box": "event_upper",
   "jp": "「はいはい」",
-  "en": ""
+  "en": "Yeah, yeah."
  },
  {
   "id": "ST06G_04",
   "speaker": "ミリア",
   "box": "event_upper",
   "jp": "「早くしてね。番人はあなたの言うことしか聞かないんだから」",
-  "en": ""
+  "en": "Hurry it up, okay? The guardian listens to no one but you, you know."
  },
  {
   "id": "ST06G_05",
   "speaker": "アリーナ",
   "box": "event_upper",
   "jp": "「はぁ～いっ！」",
-  "en": ""
+  "en": "Okaaay!"
  },
  {
   "id": "ST06G_06",
   "speaker": "アリーナ",
   "box": "event_upper",
   "jp": "「ゴーレム、[k30]どいて。[k50]カギを取り出したいの」",
-  "en": ""
+  "en": "Golem, [k30]move aside. [k50]I want to get the key out."
  },
  {
   "id": "ST06G_07",
   "speaker": "アリーナ",
   "box": "event_upper",
   "jp": "「そうよ。そこをどきなさい」",
-  "en": ""
+  "en": "That's right. Get out of the way."
  },
  {
   "id": "ST06G_08",
   "speaker": "アリーナ",
   "box": "event_upper",
   "jp": "「わたしがわからないの！？",
-  "en": ""
+  "en": "Don't you know who I am!?"
  },
  {
   "id": "ST06G_09",
   "speaker": "アリーナ",
   "box": "event_upper",
   "jp": "キーッ。[k50]この恩知らずめぇ、[k40]お仕置きよっ！」",
-  "en": ""
+  "en": "Grrr! [k50]You ungrateful lump! [k40]You're asking for a spanking!"
  },
  {
   "id": "ST06G_10",
   "speaker": "パミラ",
   "box": "event_upper",
   "jp": "「アリーナさま、[k30]下がって下さいの！」",
-  "en": ""
+  "en": "Alina-sama, [k30]stand back, if you please!"
  },
  {
   "id": "ST06G_11",
   "speaker": "ルシーダ",
   "box": "event_upper",
   "jp": "「魔族と区別がつかないみたいね・・・」",
-  "en": ""
+  "en": "It can't tell you from a demon, it seems..."
  },
  {
   "id": "ST06G_12",
   "speaker": "アリーナ",
   "box": "event_upper",
   "jp": "「むっかぁぁ！」",
-  "en": ""
+  "en": "Ooooh, I'm so maaad!"
  },
  {
   "id": "ST06G_13",
   "speaker": "ドカティ",
   "box": "event_upper",
   "jp": "「仕方ない、[k30]倒すしかないじゃろ」",
-  "en": ""
+  "en": "No help for it, [k30]we'll have to fight it, eh?"
  },
  {
   "id": "ST06G_14",
   "speaker": "パミラ",
   "box": "event_upper",
   "jp": "「気をつけて下さいの！[k60]ゴーレムは魔法の攻撃を受け付けないんですの！」",
-  "en": ""
+  "en": "Do be careful, if you please! [k60]Magic attacks simply have no effect on a Golem!"
  }
 ]

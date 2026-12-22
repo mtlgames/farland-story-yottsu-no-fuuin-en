@@ -4,125 +4,125 @@
   "speaker": "ライア",
   "box": "event_upper",
   "jp": "「あの、すいません・・・」",
-  "en": ""
+  "en": "Um, excuse me..."
  },
  {
   "id": "ST18B_02",
   "speaker": "ウィル",
   "box": "event_lower",
   "jp": "「え？」",
-  "en": ""
+  "en": "Yes?"
  },
  {
   "id": "ST18B_03",
   "speaker": "ゴダール",
   "box": "event_lower",
   "jp": "「ほぉ、[k90]こりゃすごい美人ですなぁ」",
-  "en": ""
+  "en": "Oho! [k90]Now there's a rare beauty, if I may say so!"
  },
  {
   "id": "ST18B_04",
   "speaker": "パミラ",
   "box": "event_lower",
   "jp": "「どうなさったんですの？」",
-  "en": ""
+  "en": "Is something the matter, if I may ask?"
  },
  {
   "id": "ST18B_05",
   "speaker": "ライア",
   "box": "event_upper",
   "jp": "「数日前に、[k50]わたしの許嫁のウォルターがこの街に来たはずなんですが、",
-  "en": ""
+  "en": "A few days ago, [k50]my fiance Walter should have come to this town,"
  },
  {
   "id": "ST18B_06",
   "speaker": "ライア",
   "box": "event_upper",
   "jp": "誰もいないものですから」",
-  "en": ""
+  "en": "but there's no one here at all."
  },
  {
   "id": "ST18B_07",
   "speaker": "ディーノ",
   "box": "event_lower",
   "jp": "「誰もいない？」",
-  "en": ""
+  "en": "No one here?"
  },
  {
   "id": "ST18B_08",
   "speaker": "ライア",
   "box": "event_upper",
   "jp": "「そうなんです。街に誰もいないんです」",
-  "en": ""
+  "en": "That's right. There isn't a soul in town."
  },
  {
   "id": "ST18B_09",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「ボクたちも、今来たばかりなもので」",
-  "en": ""
+  "en": "We only just got here ourselves."
  },
  {
   "id": "ST18B_10",
   "speaker": "ライア",
   "box": "event_upper",
   "jp": "「そうですか・・・。[k60]ここに来たことは確かなんですが・・・」",
-  "en": ""
+  "en": "I see... [k60]I'm certain he came here, though..."
  },
  {
   "id": "ST18B_11",
   "speaker": "アリーナ",
   "box": "event_upper",
   "jp": "「え、[k40]うそっ！」",
-  "en": ""
+  "en": "Huh? [k40]No way!"
  },
  {
   "id": "ST18B_12",
   "speaker": "アリシア",
   "box": "event_upper",
   "jp": "「ゴースト！[k50]隠れていたのね！」",
-  "en": ""
+  "en": "Ghosts! [k50]So they were hiding!"
  },
  {
   "id": "ST18B_13",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「ライアさん。[k70]これはボクたちと一緒に来た方がいいですね」",
-  "en": ""
+  "en": "Raia-san, [k70]I think you'd better come with us."
  },
  {
   "id": "ST18B_14",
   "speaker": "ライア",
   "box": "event_upper",
   "jp": "「え？ですが・・・」",
-  "en": ""
+  "en": "Pardon? But..."
  },
  {
   "id": "ST18B_15",
   "speaker": "ゴダール",
   "box": "event_upper",
   "jp": "「ここにいるのは確実なんじゃろ？[k50]ならば見つかるまで一緒に行けばいい」",
-  "en": ""
+  "en": "You're certain he's here, eh? [k50]Then come along with us till we find him!"
  },
  {
   "id": "ST18B_16",
   "speaker": "ライア",
   "box": "event_upper",
   "jp": "「いいんですか？」",
-  "en": ""
+  "en": "May I really?"
  },
  {
   "id": "ST18B_17",
   "speaker": "フェリオ",
   "box": "event_upper",
   "jp": "「もちろん」",
-  "en": ""
+  "en": "Of course."
  },
  {
   "id": "ST18B_18",
   "speaker": "ライア",
   "box": "event_upper",
   "jp": "「それじゃ、[k40]お願いします。[k50][c]わたしの魔法では、お役に立てないかもしれませんが」",
-  "en": ""
+  "en": "Then, [k40]please take me with you.[k50][c]Though I'm afraid my magic may not be much help."
  }
 ]

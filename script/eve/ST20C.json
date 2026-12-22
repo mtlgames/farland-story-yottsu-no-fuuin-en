@@ -4,55 +4,55 @@
   "speaker": "ディーノ",
   "box": "event_lower",
   "jp": "「女の子？」",
-  "en": ""
+  "en": "A girl?"
  },
  {
   "id": "ST20C_02",
   "speaker": "リーサ",
   "box": "event_lower",
   "jp": "「離れて！[k50]その娘は雪の精霊よ！」",
-  "en": ""
+  "en": "Get back! [k50]That girl is a snow spirit!"
  },
  {
   "id": "ST20C_03",
   "speaker": "ウィル",
   "box": "event_lower",
   "jp": "「え！？」",
-  "en": ""
+  "en": "What!?"
  },
  {
   "id": "ST20C_04",
   "speaker": "ルシーダ",
   "box": "event_lower",
   "jp": "「わたしがわからないの？[k50]エルフ族の長、ルシーダよ！」",
-  "en": ""
+  "en": "Don't you know me? [k50]I'm Lucida, chief of the elves!"
  },
  {
   "id": "ST20C_05",
   "speaker": "リーサ",
   "box": "event_lower",
   "jp": "「しょうがない。[k60]きっついお灸が必要ね。[k80]戦いましょう！」",
-  "en": ""
+  "en": "There's no help for it. [k60]She needs to be taught a good, hard lesson. [k80]Let's fight!"
  },
  {
   "id": "ST20C_06",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「でも、[k30]殺したりしたら・・・」",
-  "en": ""
+  "en": "But [k30]if we end up killing her..."
  },
  {
   "id": "ST20C_07",
   "speaker": "ルシーダ",
   "box": "event_lower",
   "jp": "「前にも言ったでしょ。[k50]精霊は、倒しても精霊界に還るだけだって」",
-  "en": ""
+  "en": "You've been told before, haven't you? [k50]Beat a spirit, and it only goes back to the spirit world."
  },
  {
   "id": "ST20C_08",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「そうだった。[k60]それなら心置きなく行くぞ！！」",
-  "en": ""
+  "en": "That's right! [k60]Then we don't have to hold back. Let's go!!"
  }
 ]

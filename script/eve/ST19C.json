@@ -4,41 +4,41 @@
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「おまえがこの城の主か」",
-  "en": ""
+  "en": "Are you the master of this castle?"
  },
  {
   "id": "ST19C_02",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「さぁ、[k50]『フェルサリアの剣』を返してもらおうか」",
-  "en": ""
+  "en": "Now, [k50]give back the Sword of Felsaria!"
  },
  {
   "id": "ST19C_03",
   "speaker": "ライア",
   "box": "event_lower",
   "jp": "「あなたがやったのね！[k50]わたしのウォルターを！」",
-  "en": ""
+  "en": "It was you! [k50]You did that to my Walter!"
  },
  {
   "id": "ST19C_04",
   "speaker": "ライア",
   "box": "event_lower",
   "jp": "「ゆるさない！[k50]あなたを殺して仇を討つわ！！」",
-  "en": ""
+  "en": "I'll never forgive you! [k50]I'll kill you and avenge him!!"
  },
  {
   "id": "ST19C_05",
   "speaker": "ゴダール",
   "box": "event_lower",
   "jp": "「できるもんならやってみるんだな。[k50]我々は魔王すら倒して来たんだぞ」",
-  "en": ""
+  "en": "Try it if you can! [k50]We've beaten the Demon King himself, I'll have you know!"
  },
  {
   "id": "ST19C_06",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「何！？違うと言うのか！？」",
-  "en": ""
+  "en": "What!? You mean he wasn't!?"
  }
 ]

@@ -4,41 +4,41 @@
   "speaker": "アリーナ",
   "box": "event_lower",
   "jp": "「なんて重苦しい空間なのかしら・・・」",
-  "en": ""
+  "en": "Ugh, this place feels so heavy..."
  },
  {
   "id": "ST14A_02",
   "speaker": "ザヴェル",
   "box": "event_upper",
   "jp": "「ようこそ、我が聖地、[k110]狭間の領域へ」",
-  "en": ""
+  "en": "Welcome to my holy land, [k110]the realm between."
  },
  {
   "id": "ST14A_03",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「誰だおまえは！」",
-  "en": ""
+  "en": "Who are you!"
  },
  {
   "id": "ST14A_04",
   "speaker": "ザヴェル",
   "box": "event_upper",
   "jp": "「魔の一族の統率者ザヴェル。[k160][c]　『フェルサリアの剣』を奪って、[k80]そちらの世界に行ってやる」",
-  "en": ""
+  "en": "Zavel, ruler of the demon race.[k160][c]I shall seize the Sword of Felsaria [k80]and cross into your world!"
  },
  {
   "id": "ST14A_05",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「そうはさせないぞ！」",
-  "en": ""
+  "en": "I won't let you!"
  },
  {
   "id": "ST14A_06",
   "speaker": "ザヴェル",
   "box": "event_upper",
   "jp": "「フハハハ！[k160]勇ましいな！[k90]だが人間ごときに破れるわたしではない！」",
-  "en": ""
+  "en": "Fwahahaha! [k160]How brave! [k90]But I will not fall to a mere human!"
  }
 ]

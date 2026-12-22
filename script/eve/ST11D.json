@@ -4,41 +4,41 @@
   "speaker": "ドカティ",
   "box": "event_upper",
   "jp": "「とうとう聖剣が手に入るぞ！」",
-  "en": ""
+  "en": "The Holy Sword is ours at last!"
  },
  {
   "id": "ST11D_02",
   "speaker": "ローブの敵",
   "box": "event_lower",
   "jp": "「ぐぉ、お、[k30]そうはさせるか・・・」",
-  "en": ""
+  "en": "Grrgh... I-[k30]I won't let you..."
  },
  {
   "id": "ST11D_03",
   "speaker": "ドカティ",
   "box": "event_upper",
   "jp": "「なんと、[k20]まだ生きておったのか！」",
-  "en": ""
+  "en": "What, [k20]you're still alive!?"
  },
  {
   "id": "ST11D_04",
   "speaker": "ローブの敵",
   "box": "event_lower",
   "jp": "「我が命を以て、[k30]この場に魔界の者共を遣わし給え！」",
-  "en": ""
+  "en": "I offer up my own life! [k30]Send forth the hosts of the Demon World to this place!"
  },
  {
   "id": "ST11D_05",
   "speaker": "ディーノ",
   "box": "event_upper",
   "jp": "「デーモン！？[k50]魔王直属の下僕たちっ！[k50][c]こんなんじゃ封印もかなりやばいようだな」",
-  "en": ""
+  "en": "Daemons!? [k50]The Demon King's own servants![k50][c]If they're here, the seals must be in pretty bad shape."
  },
  {
   "id": "ST11D_06",
   "speaker": "ドカティ",
   "box": "event_upper",
   "jp": "「ヤツらの間にある箱が、最後の鍵じゃ！[k50]なんとしても渡してはならん！」",
-  "en": ""
+  "en": "The last seal key's in that chest between them! [k50]We mustn't let them have it, whatever happens!"
  }
 ]

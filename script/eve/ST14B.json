@@ -4,13 +4,13 @@
   "speaker": "ザヴェル",
   "box": "event_upper",
   "jp": "「ははは！[k50]口ほどにもない。[k60]愚か者が！」",
-  "en": ""
+  "en": "Hahaha! [k50]All talk and nothing more. [k60]You fools!"
  },
  {
   "id": "ST14B_02",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「つ、強い・・・。[k90]かなうはずがないじゃないか・・・」",
-  "en": ""
+  "en": "H-he's strong... [k90]We never had a chance..."
  }
 ]

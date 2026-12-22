@@ -11,6 +11,7 @@ import argparse
 import re
 import subprocess
 import sys
+from functools import cache
 from pathlib import Path
 
 sys.path.append(str(Path(__file__).resolve().parent))
@@ -21,6 +22,7 @@ ROOT = Path(__file__).resolve().parents[1]
 BOXES = ROOT / "docs/boxes.tsv"
 
 
+@cache
 def boxes():
     """{group: {"px", "rows", "font", "centre", "shot"}}"""
     out = {}
@@ -29,6 +31,14 @@ def boxes():
             group, _, px, shot, _, rows, number, centre = ln.split("\t")
             out[group] = {"px": int(px), "rows": int(rows), "font": int(number), "centre": centre == "1", "shot": shot}
     return out
+
+
+def flow(text, group):
+    """The text as the build writes it: dialogue is kept as running text in script/ and broken into lines here."""
+    if not group.startswith("event"):
+        return text
+    box = boxes()[group]
+    return english.wrap(text, box["px"], box["font"])
 
 
 JAPANESE = re.compile(r"[\u3041-\u30ff\u4e00-\u9fff\uff66-\uff9f\uff10-\uff5a]")
@@ -47,7 +57,8 @@ def problems(e, box):
     out = []
     if e["box"] == "attack" and not e["en"].startswith("\n[_][_]"):
         out.append(f"{e['id']} (attack): must start with a line break and [_][_], it follows \"X attacks!\"")
-    pages = [p for text in (e["en"], *e.get("en_at", {}).values()) for p in english.layout(text, box["font"])]
+    pages = [p for text in (e["en"], *e.get("en_at", {}).values())
+             for p in english.layout(flow(text, e["box"]), box["font"])]
     for n, page in enumerate(pages, 1):
         where = f"{e['id']} ({e['box']})" + (f" page {n}" if n > 1 else "")
         if (wide := max(page.values())) > box["px"]:

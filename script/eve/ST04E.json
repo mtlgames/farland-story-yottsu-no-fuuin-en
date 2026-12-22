@@ -4,62 +4,62 @@
   "speaker": "ダークエルフ",
   "box": "event_upper",
   "jp": "「ほぉ、わたしに剣を向けるつもりか？ムダだぞ！」",
-  "en": ""
+  "en": "Oh? You mean to turn your sword on me? It's useless!"
  },
  {
   "id": "ST04E_02",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「てあぁ！」",
-  "en": ""
+  "en": "Haaah!"
  },
  {
   "id": "ST04E_03",
   "speaker": "ランティア",
   "box": "event_lower",
   "jp": "「てあぁ！」",
-  "en": ""
+  "en": "Hah!"
  },
  {
   "id": "ST04E_04",
   "speaker": "ゴダール",
   "box": "event_lower",
   "jp": "「てあぁ！」",
-  "en": ""
+  "en": "Hraaah!"
  },
  {
   "id": "ST04E_05",
   "speaker": "ドカティ",
   "box": "event_lower",
   "jp": "「てあぁ！」",
-  "en": ""
+  "en": "Graaah!"
  },
  {
   "id": "ST04E_06",
   "speaker": "ディーノ",
   "box": "event_lower",
   "jp": "「てあぁ！」",
-  "en": ""
+  "en": "Yaaah!"
  },
  {
   "id": "ST04E_07",
   "speaker": "アリシア",
   "box": "event_lower",
   "jp": "「たぁ！」",
-  "en": ""
+  "en": "Yah!"
  },
  {
   "id": "ST04E_08",
   "speaker": "リーサ",
   "box": "event_lower",
   "jp": "「たぁ！」",
-  "en": ""
+  "en": "Hyah!"
  },
  {
   "id": "ST04E_09",
   "speaker": "ダークエルフ",
   "box": "event_upper",
   "jp": "「ほらごらん。[k50]精霊たちがいるかぎり、わたしを倒すことはできないのよ！」",
-  "en": ""
+  "en": "There, you see? [k50]As long as the spirits are here, you can never defeat me!"
  }
 ]

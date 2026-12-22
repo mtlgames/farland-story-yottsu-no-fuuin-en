@@ -4,125 +4,125 @@
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「そう簡単に行くものか！」",
-  "en": ""
+  "en": "It won't be that easy!"
  },
  {
   "id": "ST25A_02",
   "speaker": "エレノア",
   "box": "event_lower",
   "jp": "「勝手なことを言わないで！」",
-  "en": ""
+  "en": "Don't you decide that for us!"
  },
  {
   "id": "ST25A_03",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「そうだ。[k50]おまえを倒してフェルサリアに平和を取り戻す！」",
-  "en": ""
+  "en": "That's right. [k50]We'll defeat you and bring peace back to Felsaria!"
  },
  {
   "id": "ST25A_04",
   "speaker": "ランティア",
   "box": "event_lower",
   "jp": "「いよいよですな、[k30]殿下」",
-  "en": ""
+  "en": "The time has come, [k30]Your Highness."
  },
  {
   "id": "ST25A_05",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「あぁ、[k50]みんな頼むよ。[k50]ボクに力を貸してくれ」",
-  "en": ""
+  "en": "Yes. [k50]I'm counting on you all. [k50]Lend me your strength!"
  },
  {
   "id": "ST25A_06",
   "speaker": "アリーナ",
   "box": "event_lower",
   "jp": "「もちろん！」",
-  "en": ""
+  "en": "You bet we will!"
  },
  {
   "id": "ST25A_07",
   "speaker": "パミラ",
   "box": "event_lower",
   "jp": "「当たり前ですの！」",
-  "en": ""
+  "en": "But of course we will, indeed we will!"
  },
  {
   "id": "ST25A_08",
   "speaker": "ルシーダ",
   "box": "event_lower",
   "jp": "「やるわよ！」",
-  "en": ""
+  "en": "Let's do this, my dears!"
  },
  {
   "id": "ST25A_09",
   "speaker": "リーサ",
   "box": "event_lower",
   "jp": "「がんばりましょう」",
-  "en": ""
+  "en": "Let's all do our best."
  },
  {
   "id": "ST25A_10",
   "speaker": "ディーノ",
   "box": "event_lower",
   "jp": "「もちろんだぜ、[k30]アーク」",
-  "en": ""
+  "en": "Sure thing, [k30]Arc!"
  },
  {
   "id": "ST25A_11",
   "speaker": "ウィル",
   "box": "event_lower",
   "jp": "「非力ながら！」",
-  "en": ""
+  "en": "What little strength I have is yours!"
  },
  {
   "id": "ST25A_12",
   "speaker": "ライア",
   "box": "event_lower",
   "jp": "「絶対に勝ちましょう」",
-  "en": ""
+  "en": "Let's win this, whatever it takes."
  },
  {
   "id": "ST25A_13",
   "speaker": "ドカティ",
   "box": "event_lower",
   "jp": "「全力で行きますぞ！」",
-  "en": ""
+  "en": "We'll give it all we've got, I tell you!"
  },
  {
   "id": "ST25A_14",
   "speaker": "ゴダール",
   "box": "event_lower",
   "jp": "「ここで決着をつけましょう」",
-  "en": ""
+  "en": "Indeed! Let us settle this here and now!"
  },
  {
   "id": "ST25A_15",
   "speaker": "ランティア",
   "box": "event_lower",
   "jp": "「どこまでもついて行きますよ」",
-  "en": ""
+  "en": "I'll follow you anywhere."
  },
  {
   "id": "ST25A_16",
   "speaker": "アリシア",
   "box": "event_lower",
   "jp": "「一生懸命やります！」",
-  "en": ""
+  "en": "I'll try my very hardest!"
  },
  {
   "id": "ST25A_17",
   "speaker": "エレノア",
   "box": "event_lower",
   "jp": "「やっと、[k20]役に立てるのね」",
-  "en": ""
+  "en": "At last, [k20]I can be of some use."
  },
  {
   "id": "ST25A_18",
   "speaker": "フェリオ",
   "box": "event_lower",
   "jp": "「アーク。[k50]わたくし、[k20]信じてます。[k90]あなたならできる！」",
-  "en": ""
+  "en": "Arc. [k50]I [k20]believe in you. [k90]You can do it!"
  }
 ]

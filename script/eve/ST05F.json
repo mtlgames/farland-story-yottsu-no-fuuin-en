@@ -4,41 +4,41 @@
   "speaker": "デミトス",
   "box": "event_upper",
   "jp": "「ほぉ、[k40][w6]あんなでかい音を立ててやって来るとはどんな馬鹿者かと思うたが[k90][c]意外にまともそうでござるな」",
-  "en": ""
+  "en": "Oho. [k40][w6]I wondered what manner of fool would come with such a din,[k90][c]yet verily, you seem surprisingly sane."
  },
  {
   "id": "ST05F_02",
   "speaker": "イワン",
   "box": "event_lower",
   "jp": "「ほめてユダンさせようとしてもムダだぞ！」",
-  "en": ""
+  "en": "Flatter us all ya like, we won't drop our guard!"
  },
  {
   "id": "ST05F_03",
   "speaker": "ディーノ",
   "box": "event_lower",
   "jp": "「だれも誉めてないって・・・」",
-  "en": ""
+  "en": "Nobody's flattering you..."
  },
  {
   "id": "ST05F_04",
   "speaker": "デミトス",
   "box": "event_upper",
   "jp": "「されど、ここに着いたがうぬらの不運！[k90][c]このデミトスの華麗な忍術で殺してくれる」",
-  "en": ""
+  "en": "Alas for you that you came here![k90][c]You shall perish by the splendid ninja arts of Demitos!"
  },
  {
   "id": "ST05F_05",
   "speaker": "ランティア",
   "box": "event_lower",
   "jp": "「やられるのはどっちかな？」",
-  "en": ""
+  "en": "Which of us will, I wonder?"
  },
  {
   "id": "ST05F_06",
   "speaker": "デミトス",
   "box": "event_upper",
   "jp": "「ふっ、[k30]笑止千万」",
-  "en": ""
+  "en": "Hmph. [k30]'Tis laughable."
  }
 ]

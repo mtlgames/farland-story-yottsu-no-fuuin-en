@@ -4,41 +4,41 @@
   "speaker": "アリシア",
   "box": "event_lower",
   "jp": "「メル！[k50]こんなところに捕まっていたのね！」",
-  "en": ""
+  "en": "Mel! [k50]So this is where they were keeping you!"
  },
  {
   "id": "ST09B_02",
   "speaker": "メル",
   "box": "event_lower",
   "jp": "「アリシアさまぁ！[k50]それに、アークさんもぉ！」",
-  "en": ""
+  "en": "Alicia-samaaa! [k50]And Arc-san tooo!"
  },
  {
   "id": "ST09B_03",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「フェリオがどこにいるか知らないか！？」",
-  "en": ""
+  "en": "Do you know where Ferio is!?"
  },
  {
   "id": "ST09B_04",
   "speaker": "メル",
   "box": "event_lower",
   "jp": "「ん～・・・[k60]フェリオさまのぉ、[k40]お姿は見てませんがぁ。[k90][c]この奥にぃ、[k40]まだぁ部屋があるみたいですぅ」",
-  "en": ""
+  "en": "Mmmm... [k60]I haven't seen [k40]Ferio-samaaa.[k90][c]But I thiiink [k40]there are more rooms further innn."
  },
  {
   "id": "ST09B_05",
   "speaker": "ランティア",
   "box": "event_lower",
   "jp": "「よし、[k30]行こう！」",
-  "en": ""
+  "en": "All right, [k30]let's go!"
  },
  {
   "id": "ST09B_06",
   "speaker": "メル",
   "box": "event_lower",
   "jp": "「ワタシぃもぉ、[k75]行きますぅ」",
-  "en": ""
+  "en": "I'm coming [k75]toooo."
  }
 ]

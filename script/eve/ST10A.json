@@ -4,27 +4,27 @@
   "speaker": "ドカティ",
   "box": "event_upper",
   "jp": "「この先なんだが・・・」",
-  "en": ""
+  "en": "It's just up ahead, lad, but..."
  },
  {
   "id": "ST10A_02",
   "speaker": "ランティア",
   "box": "event_upper",
   "jp": "「どうも常に先回りされているようだな。[k60]あんな物々しい城まで造りやがって」",
-  "en": ""
+  "en": "They're always one step ahead of us. [k60]They even went and built that monstrosity of a castle."
  },
  {
   "id": "ST10A_03",
   "speaker": "ドカティ",
   "box": "event_upper",
   "jp": "「かと言って回り道をしている時間はない」",
-  "en": ""
+  "en": "Bah, we've no time to go the long way round, either."
  },
  {
   "id": "ST10A_04",
   "speaker": "ゴダール",
   "box": "event_upper",
   "jp": "「城に押し掛けるわけですな」",
-  "en": ""
+  "en": "So we pay the castle an uninvited visit. Indeed!"
  }
 ]

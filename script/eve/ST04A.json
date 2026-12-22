@@ -4,104 +4,104 @@
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「じゃ、[k30]王都で何かが起きてるんですね？」",
-  "en": ""
+  "en": "Then [k30]something is happening in the capital?"
  },
  {
   "id": "ST04A_02",
   "speaker": "ドカティ",
   "box": "event_upper",
   "jp": "「そうじゃな。[k50]こんなに魔物がはびこるということは[k60][c]　魔界と現世がつながってしまったということ」",
-  "en": ""
+  "en": "So it seems, lad. [k50]With monsters running wild like this,[k60][c]the Demon World and the mortal world must have been joined."
  },
  {
   "id": "ST04A_03",
   "speaker": "アリシア",
   "box": "event_lower",
   "jp": "「でも、[k55][c]魔界と現世をつなげるなんて[k25]王様くらいしかできないんじゃありませんか？」",
-  "en": ""
+  "en": "But...[k55][c]Joining the Demon World and the mortal world? [k25]Who could do that but the king?"
  },
  {
   "id": "ST04A_04",
   "speaker": "ディーノ",
   "box": "event_upper",
   "jp": "「ま、[k20]まさか！」",
-  "en": ""
+  "en": "N-no, [k20]it can't be!"
  },
  {
   "id": "ST04A_05",
   "speaker": "ドカティ",
   "box": "event_upper",
   "jp": "「かもしれん、[k55]ということじゃ」",
-  "en": ""
+  "en": "It may be so. [k55]That's all I'm saying."
  },
  {
   "id": "ST04A_06",
   "speaker": "ランティア",
   "box": "event_upper",
   "jp": "「いずれにせよ王都に行ってみればはっきりする」",
-  "en": ""
+  "en": "Either way, we'll find out when we get to the capital."
  },
  {
   "id": "ST04A_07",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「それじゃどうして精霊の森になんかに寄り道するんですか？」",
-  "en": ""
+  "en": "Then why are we making a detour through the Forest of Spirits?"
  },
  {
   "id": "ST04A_08",
   "speaker": "ドカティ",
   "box": "event_upper",
   "jp": "「エルフ族は魔法に最も詳しいのでな」",
-  "en": ""
+  "en": "Because no one knows more of magic than the elves, my boy."
  },
  {
   "id": "ST04A_09",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「なるほど、[k45]それで・・・」",
-  "en": ""
+  "en": "I see. [k45]So that's why..."
  },
  {
   "id": "ST04A_10",
   "speaker": "ランティア",
   "box": "event_upper",
   "jp": "「しかし、ここも変わった・・・」",
-  "en": ""
+  "en": "Still, this place has changed too..."
  },
  {
   "id": "ST04A_11",
   "speaker": "ドカティ",
   "box": "event_upper",
   "jp": "「こんな不気味な森ではなかったのにな・・・」",
-  "en": ""
+  "en": "It was never such an eerie forest, I tell you..."
  },
  {
   "id": "ST04A_12",
   "speaker": "アリシア",
   "box": "event_upper",
   "jp": "「あっ、[k40]あれは！？」",
-  "en": ""
+  "en": "Ah! [k40]What's that!?"
  },
  {
   "id": "ST04A_13",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「精霊だ！」",
-  "en": ""
+  "en": "It's a spirit!"
  },
  {
   "id": "ST04A_14",
   "speaker": "ランティア",
   "box": "event_lower",
   "jp": "「精霊が襲って来るなんて！！」",
-  "en": ""
+  "en": "Spirits, attacking us!?"
  },
  {
   "id": "ST04A_15",
   "speaker": "ドカティ",
   "box": "event_lower",
   "jp": "「とにかく[k20]戦うぞ！」",
-  "en": ""
+  "en": "Never mind that, [k20]fight!"
  }
 ]

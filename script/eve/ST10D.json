@@ -4,160 +4,160 @@
   "speaker": "アリシア",
   "box": "event_lower",
   "jp": "「やっかいな敵でしたね・・・」",
-  "en": ""
+  "en": "He was a troublesome foe, wasn't he..."
  },
  {
   "id": "ST10D_02",
   "speaker": "ドカティ",
   "box": "event_lower",
   "jp": "「まったくじゃ。[k90][c]こんなヤツらがうようよいるんだ、[k70]魔王復活が近いのかもしれん」",
-  "en": ""
+  "en": "He was that.[k90][c]With his sort crawling all over, [k70]the Demon King's revival may be near."
  },
  {
   "id": "ST10D_03",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「封印か・・・。",
-  "en": ""
+  "en": "The seals..."
  },
  {
   "id": "ST10D_04",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "ウィルさん。[k50]教えてくれませんか。[k50]封印とはなんなのか」",
-  "en": ""
+  "en": "Will-san. [k50]Would you please tell me [k50]what the seals really are?"
  },
  {
   "id": "ST10D_05",
   "speaker": "ウィル",
   "box": "event_lower",
   "jp": "「そうですね。[k45]そろそろお話してもいいでしょう・・・。[k70][c]封印を解くために４つの鍵が必要なことはすでにご存じですね」",
-  "en": ""
+  "en": "Yes. [k45]I suppose it is time I told you...[k70][c]You already know that four keys are needed to undo the seals, don't you?"
  },
  {
   "id": "ST10D_06",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「はい」",
-  "en": ""
+  "en": "Yes."
  },
  {
   "id": "ST10D_07",
   "speaker": "ウィル",
   "box": "event_lower",
   "jp": "「魔界と現世の間のつながりというのは非常に弱いものなんです。[k120][c]４つの鍵を使えば、[k20]魔界はもちろんのこと[k140][c]それ以外の世界とも道をつなぐことができます」",
-  "en": ""
+  "en": "The link between the Demon World and the mortal world is a very weak one.[k120][c]With the four keys, [k20]one can open a road to the Demon World, of course,[k140][c]and to other worlds as well."
  },
  {
   "id": "ST10D_08",
   "speaker": "ルシーダ",
   "box": "event_lower",
   "jp": "「つまり・・・[k50][c]封印の鍵と呼んでるのは『鍵』というよりは『扉』みたいなものなのよ」",
-  "en": ""
+  "en": "In other words...[k50][c]what we call the keys to the seals are really less like keys and more like doors, dear."
  },
  {
   "id": "ST10D_09",
   "speaker": "ウィル",
   "box": "event_lower",
   "jp": "「さすが。　[k45]その方がわかりやすいですね。[k55][c]鍵が一つでもあれば、[k30]少しだけ魔界とつながりを持てるわけです」",
-  "en": ""
+  "en": "Well put. [k45]That is easier to grasp.[k55][c]With even one key, [k30]one can form a slight link with the Demon World."
  },
  {
   "id": "ST10D_10",
   "speaker": "ゴダール",
   "box": "event_lower",
   "jp": "「それで小さな魔物たちが増えたわけですな」",
-  "en": ""
+  "en": "And hence the small monsters have been multiplying, I daresay."
  },
  {
   "id": "ST10D_11",
   "speaker": "ウィル",
   "box": "event_lower",
   "jp": "「そうです。[k30]そして、[k30]フェリオ殿・・・[k80]いや、偉大なる神々の力を受け継いだ[k90][c]『司教』の力を用いれば、[k20]魔界ともっとも強いつながりを持てるのです」",
-  "en": ""
+  "en": "Precisely. [k30]And [k30]with Ferio-dono... [k80]or rather, with the power of the great gods[k90][c]that a bishop inherits, [k20]one can form the strongest link of all with the Demon World."
  },
  {
   "id": "ST10D_12",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「フェリオが？[k50]どうして？」",
-  "en": ""
+  "en": "Ferio? [k50]But why?"
  },
  {
   "id": "ST10D_13",
   "speaker": "ウィル",
   "box": "event_lower",
   "jp": "「魔界との扉となる鍵は魔力によって造られたものです。[k120][c]その力がより強ければ、[k20]強力な者を呼び出せます。",
-  "en": ""
+  "en": "The keys, those doors to the Demon World, were made with magical power.[k120][c]The stronger that power, [k20]the mightier the being one can summon."
  },
  {
   "id": "ST10D_14",
   "speaker": "ウィル",
   "box": "event_lower",
   "jp": "つまり、[k30]魔王を」",
-  "en": ""
+  "en": "In short, [k30]the Demon King."
  },
  {
   "id": "ST10D_15",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「・・・」",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "ST10D_16",
   "speaker": "ウィル",
   "box": "event_lower",
   "jp": "「そして、現世においてもっとも強い力は、[k90][c]『王』か『司教』の魂に与えられているのです。[k50]『王』が亡くなられた今、[k85][c]魔王を復活させる力を持つ者はフェリオ殿だけ」",
-  "en": ""
+  "en": "And the strongest power in the mortal world[k90][c]is granted to the soul of a king or a bishop. [k50]Now that the king is dead,[k85][c]only Ferio-dono has the power to revive the Demon King."
  },
  {
   "id": "ST10D_17",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「そ、[k20]それじゃ、[k30]もうフェリオは！！」",
-  "en": ""
+  "en": "Th-[k20]then [k30]Ferio is already...!!"
  },
  {
   "id": "ST10D_18",
   "speaker": "ランティア",
   "box": "event_lower",
   "jp": "「安心しろアーク。フェリオはまだ司教としての儀式を受けていない。[k110][c]１８歳になるまでは、[k30]誰も正式な司教にはなれないんだ」",
-  "en": ""
+  "en": "Don't worry, Arc. Ferio hasn't undergone the bishop's rite yet.[k110][c]Until the age of 18, [k30]no one can become a true bishop."
  },
  {
   "id": "ST10D_19",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「そんなこと、わからないでしょう！[k55]もしかしたら・・・」",
-  "en": ""
+  "en": "You can't be sure of that! [k55]What if..."
  },
  {
   "id": "ST10D_20",
   "speaker": "ウィル",
   "box": "event_lower",
   "jp": "「それはありえません。[k50]女王の最終目的は魔王の復活です。[k110][c]フェリオ殿が司教となるまでは、[k30]生かしておくはずです」",
-  "en": ""
+  "en": "That is not possible. [k50]The Queen's final goal is the Demon King's revival.[k110][c]Until Ferio-dono becomes bishop, [k30]the Queen is sure to keep her alive."
  },
  {
   "id": "ST10D_21",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「フェリオ・・・」",
-  "en": ""
+  "en": "Ferio..."
  },
  {
   "id": "ST10D_22",
   "speaker": "ランティア",
   "box": "event_lower",
   "jp": "「今はそれを信じるしかないだろう？」",
-  "en": ""
+  "en": "For now, all we can do is believe that. Right?"
  },
  {
   "id": "ST10D_23",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「はい・・・[k60]そうですね。[k60]待ってろよ、[k30]フェリオ、[k30]絶対に助けるからな！」",
-  "en": ""
+  "en": "Yes... [k60]You're right. [k60]Wait for me, [k30]Ferio. [k30]I'll save you, no matter what!"
  }
 ]

@@ -4,27 +4,27 @@
   "speaker": "ドカティ",
   "box": "event_lower",
   "jp": "「この方角に、黒い騎士は逃げて行ったんじゃな？」",
-  "en": ""
+  "en": "So this is the way the Black Knight fled, eh?"
  },
  {
   "id": "ST03A_02",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「はい。[k20]ほとんど飛ぶように・・・」",
-  "en": ""
+  "en": "Yes. [k20]He was practically flying..."
  },
  {
   "id": "ST03A_03",
   "speaker": "アリシア",
   "box": "event_lower",
   "jp": "「なにか手がかりがあればいいんですが・・・」",
-  "en": ""
+  "en": "If only we had some kind of clue..."
  },
  {
   "id": "ST03A_04",
   "speaker": "ゴダール",
   "box": "event_lower",
   "jp": "「どっちにしても、[k40]あの魔物たちを倒さねばなりませんな」",
-  "en": ""
+  "en": "Either way, [k40]we shall have to deal with those monsters first."
  }
 ]

@@ -4,41 +4,41 @@
   "speaker": "ドカティ",
   "box": "event_lower",
   "jp": "「なつかしいな・・・」",
-  "en": ""
+  "en": "This takes me back..."
  },
  {
   "id": "ST11A_02",
   "speaker": "ランティア",
   "box": "event_lower",
   "jp": "「あぁ・・・」",
-  "en": ""
+  "en": "Yes..."
  },
  {
   "id": "ST11A_03",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「ここは？」",
-  "en": ""
+  "en": "What is this place?"
  },
  {
   "id": "ST11A_04",
   "speaker": "ドカティ",
   "box": "event_lower",
   "jp": "「かつてドワーフたちが築いた砦がある。[k100][c]『フェルサリアの剣』を守るためだけに造られた砦がな」",
-  "en": ""
+  "en": "There's a fort here the Dwarves built long ago.[k100][c]A fort made for one thing only: to guard the Sword of Felsaria."
  },
  {
   "id": "ST11A_05",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「そこまでしても守らなければならないものなんですね？」",
-  "en": ""
+  "en": "It's so precious that they had to go that far to protect it?"
  },
  {
   "id": "ST11A_06",
   "speaker": "ウィル",
   "box": "event_lower",
   "jp": "「そうです。[k50]今となってはドワーフの守る[k80][c]『フェルサリアの剣』だけが文字通り最後の砦です・・・」",
-  "en": ""
+  "en": "It is. [k50]As things stand, the sword the Dwarves guard,[k80][c]the Sword of Felsaria, is quite literally our last stronghold..."
  }
 ]

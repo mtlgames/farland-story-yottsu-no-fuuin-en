@@ -166,14 +166,18 @@ def differs_from_original(image):
 
 
 def english(markers=False):
-    """{path on disc: bytes} of every file with text, English where script/ has it; markers: ids everywhere else."""
+    """{path on disc: bytes} of every file with text or redrawn graphics, English where script/ has it.
+    markers: ids for the strings without English, and the original graphics."""
     disc.extract()                      # script reads the EXE when it is imported
     import script
     rows = script.load()
     if markers:
         from markers import fill_script
         fill_script(rows)
-    return script.game_files(rows)
+        return script.game_files(rows)
+    import gfx
+    out = script.game_files(rows)
+    return out | gfx.files(out[EXE])
 
 
 def grown():

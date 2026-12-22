@@ -4,97 +4,97 @@
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「はぁ、はぁ・・・[k60]なんとか倒せたな」",
-  "en": ""
+  "en": "Huff, huff... [k60]We beat her somehow."
  },
  {
   "id": "ST08D_02",
   "speaker": "アリシア",
   "box": "event_upper",
   "jp": "「早く村の人を！」",
-  "en": ""
+  "en": "Quick, we have to help the villagers!"
  },
  {
   "id": "ST08D_03",
   "speaker": "ランティア",
   "box": "event_upper",
   "jp": "「ここにいるぞ！」",
-  "en": ""
+  "en": "They're over here!"
  },
  {
   "id": "ST08D_04",
   "speaker": "カイ",
   "box": "event_lower",
   "jp": "「た、たすかった・・・",
-  "en": ""
+  "en": "W-we're saved..."
  },
  {
   "id": "ST08D_05",
   "speaker": "カイ",
   "box": "event_lower",
   "jp": "あなたがたは？」",
-  "en": ""
+  "en": "Who are you all?"
  },
  {
   "id": "ST08D_06",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「ボクはアーク。[k50]ケガはないかい？」",
-  "en": ""
+  "en": "I'm Arc. [k50]Are you hurt?"
  },
  {
   "id": "ST08D_07",
   "speaker": "カイ",
   "box": "event_lower",
   "jp": "「ええ。[k50]たすけてくれてありがとう。[k50]ぼくはカイといいます」",
-  "en": ""
+  "en": "No, I'm fine. [k50]Thank you for saving me. [k50]My name is Kai."
  },
  {
   "id": "ST08D_08",
   "speaker": "ルシーダ",
   "box": "event_upper",
   "jp": "「カイ君？[k50]おじいさんが心配していたわよ。[k50]早く帰ってあげなさい」",
-  "en": ""
+  "en": "Kai-kun? [k50]Your grandpa was worried about you, dear. [k50]Hurry on home to him."
  },
  {
   "id": "ST08D_09",
   "speaker": "カイ",
   "box": "event_lower",
   "jp": "「おじいさんが・・・。[k50]でも、[k30]まだ帰るわけには行きません」",
-  "en": ""
+  "en": "Grandpa was... [k50]But [k30]I can't go home yet."
  },
  {
   "id": "ST08D_10",
   "speaker": "パミラ",
   "box": "event_upper",
   "jp": "「どうしてですの？」",
-  "en": ""
+  "en": "And why ever not, if you please?"
  },
  {
   "id": "ST08D_11",
   "speaker": "カイ",
   "box": "event_lower",
   "jp": "「魔族に連れて行かれた友だちがたくさんいるんです。[k90][c]それなのに、[k20]ぼくだけが帰るわけにはいきません！」",
-  "en": ""
+  "en": "The demons took away lots of my friends.[k90][c]I can't be [k20]the only one who goes home!"
  },
  {
   "id": "ST08D_12",
   "speaker": "ドカティ",
   "box": "event_upper",
   "jp": "「男の子じゃな。」",
-  "en": ""
+  "en": "Spoken like a brave lad, eh?"
  },
  {
   "id": "ST08D_13",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「それじゃ、[k30]ボクたちと一緒に来るかい？[k50]おじいさんに許しをもらって」",
-  "en": ""
+  "en": "Then [k30]would you like to come with us? [k50]If your grandpa says yes."
  },
  {
   "id": "ST08D_14",
   "speaker": "カイ",
   "box": "event_lower",
   "jp": "「はい！！[k45]おじいさんには誰かに連絡してもらいます」",
-  "en": ""
+  "en": "Yes, please!! [k45]I'll ask someone to let Grandpa know."
  }
 ]

@@ -4,223 +4,223 @@
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「フェリオ！」",
-  "en": ""
+  "en": "Ferio!"
  },
  {
   "id": "ST09G_02",
   "speaker": "フェリオ",
   "box": "event_upper",
   "jp": "「あ・・・あ・ぁ・く・・・？」",
-  "en": ""
+  "en": "Ah... A...a...rc...?"
  },
  {
   "id": "ST09G_03",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「フェリオ、[k30]しっかりしろ！！」",
-  "en": ""
+  "en": "Ferio, [k30]hold on!!"
  },
  {
   "id": "ST09G_04",
   "speaker": "ドカティ",
   "box": "event_lower",
   "jp": "「なに！」",
-  "en": ""
+  "en": "What the--!"
  },
  {
   "id": "ST09G_05",
   "speaker": "ルシーダ",
   "box": "event_lower",
   "jp": "「閉じこめられたわ！」",
-  "en": ""
+  "en": "We're shut in!"
  },
  {
   "id": "ST09G_06",
   "speaker": "アリーナ",
   "box": "event_lower",
   "jp": "「キャァー！」",
-  "en": ""
+  "en": "Eeeek!"
  },
  {
   "id": "ST09G_07",
   "speaker": "ミリア",
   "box": "event_lower",
   "jp": "「どうしたの、[k30]アリーナ！」",
-  "en": ""
+  "en": "What's wrong, [k30]Alina!?"
  },
  {
   "id": "ST09G_08",
   "speaker": "アリーナ",
   "box": "event_lower",
   "jp": "「そ、[k30]そのコに『器の鍵』を取られちゃった！」",
-  "en": ""
+  "en": "Th-[k30]that girl took my vessel key thingy!"
  },
  {
   "id": "ST09G_09",
   "speaker": "パミラ",
   "box": "event_lower",
   "jp": "「『鳴動の器』ですのっ！",
-  "en": ""
+  "en": "It is the Resounding Vessel, if you please!"
  },
  {
   "id": "ST09G_10",
   "speaker": "パミラ",
   "box": "event_lower",
   "jp": "もうアリーナさまってばなんど言えば」",
-  "en": ""
+  "en": "Really, Alina-sama, how many times must I tell you--"
  },
  {
   "id": "ST09G_11",
   "speaker": "少女 (エレノア)",
   "box": "event_lower",
   "jp": "「ふふふ、ごめんなさいね」",
-  "en": ""
+  "en": "Hee hee hee. So sorry about that."
  },
  {
   "id": "ST09G_12",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「誰だおまえは！」",
-  "en": ""
+  "en": "Who are you!?"
  },
  {
   "id": "ST09G_13",
   "speaker": "ダークプリンセス (エレノア)",
   "box": "event_lower",
   "jp": "「あたしはエレノア。[k50]ダークプリンセスなんて呼んでくれる人もいるわ」",
-  "en": ""
+  "en": "I'm Eleanor. [k50]Though some people are kind enough to call me the Dark Princess."
  },
  {
   "id": "ST09G_14",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「ダーク・・・プリンセス・・・」",
-  "en": ""
+  "en": "The Dark... Princess..."
  },
  {
   "id": "ST09G_15",
   "speaker": "ダークプリンセス (エレノア)",
   "box": "event_lower",
   "jp": "「どうしても『鳴動の器』が必要だってお母さまが言うから、[k130][c]大芝居をうっちゃったのよ。[k90][c]そっちの頭のいい人にバレそうだったからドキドキしたけどね」",
-  "en": ""
+  "en": "Mother said she simply had to have the Resounding Vessel,[k130][c]so I put on a grand little show.[k90][c]That clever one there nearly saw through me, though. My heart was pounding."
  },
  {
   "id": "ST09G_16",
   "speaker": "ウィル",
   "box": "event_lower",
   "jp": "「気づかなくて残念ですよ。[k70]貴女が女王の娘だったとはね」",
-  "en": ""
+  "en": "I regret that I did not notice. [k70]So you are the Queen's daughter."
  },
  {
   "id": "ST09G_17",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「『器』を返せ！[k50]いやと言うなら力づくでも返してもらう！」",
-  "en": ""
+  "en": "Give back the Vessel! [k50]If you won't, I'll take it back by force!"
  },
  {
   "id": "ST09G_18",
   "speaker": "ダークプリンセス (エレノア)",
   "box": "event_lower",
   "jp": "「うふふ。[k50]ダァメ。[k50]『器』も、[k30]あなたのイイヒトも返してあげない」",
-  "en": ""
+  "en": "Hee hee. [k50]Uh-uh. [k50]You can't have the Vessel [k30]or your sweetheart back."
  },
  {
   "id": "ST09G_19",
   "speaker": "フェリオ",
   "box": "event_upper",
   "jp": "「あぁく・・・」",
-  "en": ""
+  "en": "Aaarc..."
  },
  {
   "id": "ST09G_20",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「フェリオ！」",
-  "en": ""
+  "en": "Ferio!"
  },
  {
   "id": "ST09G_21",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「なに！？」",
-  "en": ""
+  "en": "What!?"
  },
  {
   "id": "ST09G_22",
   "speaker": "ダークプリンセス (エレノア)",
   "box": "event_lower",
   "jp": "「残念ねぇ。[k50]あなたが見てるのは、[k30]あたしの影。[k60]それに、その司教ちゃんもね。[k120][c]だからいくら切ってもムダよ」",
-  "en": ""
+  "en": "What a pity. [k50]What you're looking at [k30]is only a shadow of me. [k60]Bishop-chan there is one, too.[k120][c]So slash away all you like. It's no use."
  },
  {
   "id": "ST09G_23",
   "speaker": "ウィル",
   "box": "event_lower",
   "jp": "「なんと・・・[k50]そんな高度な魔法まで使えるのか・・・」",
-  "en": ""
+  "en": "Good heavens... [k50]She can even use magic as advanced as that..."
  },
  {
   "id": "ST09G_24",
   "speaker": "ダークプリンセス (エレノア)",
   "box": "event_lower",
   "jp": "「そう。[k50]それに、[k30]こんなこともできるのよ」",
-  "en": ""
+  "en": "That's right. [k50]And [k30]I can do this, too."
  },
  {
   "id": "ST09G_25",
   "speaker": "黒騎士 (ディヴァ)",
   "box": "event_upper",
   "jp": "「久々だな、[k30]アーク。[k50]やっとここまで来てくれたのか」",
-  "en": ""
+  "en": "It has been a while, [k30]Arc. [k50]So you have come this far at last."
  },
  {
   "id": "ST09G_26",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「おまえは！」",
-  "en": ""
+  "en": "It's you!"
  },
  {
   "id": "ST09G_27",
   "speaker": "ダークプリンセス (エレノア)",
   "box": "event_lower",
   "jp": "「あとは任せたわ。[k50]そうそう、アークさん。[k80][c]この黒騎士も影だから、倒しても本体は傷つかないわよ。[k130][c]でも、[k30]こっちからの攻撃は本物よ・・・がんばってね、[w12]アーク★」",
-  "en": ""
+  "en": "I'll leave the rest to you. [k50]Oh, that reminds me, Arc-san.[k80][c]This Black Knight is a shadow too. Even if you beat him, the real one won't be hurt.[k130][c]But [k30]his attacks on you are real... So do your best, [w12]Arc★"
  },
  {
   "id": "ST09G_28",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「消えた！？」",
-  "en": ""
+  "en": "She vanished!?"
  },
  {
   "id": "ST09G_29",
   "speaker": "黒騎士 (ディヴァ)",
   "box": "event_upper",
   "jp": "「どっちを見ている！　[k50]相手はわたしだぞ、アーク！」",
-  "en": ""
+  "en": "Eyes on me! [k50]I am your opponent, Arc!"
  },
  {
   "id": "ST09G_30",
   "speaker": "ディーノ",
   "box": "event_lower",
   "jp": "「こ、[k30]この声・・・[k50]まさか・・・」",
-  "en": ""
+  "en": "Th-[k30]that voice... [k50]It can't be..."
  },
  {
   "id": "ST09G_31",
   "speaker": "ランティア",
   "box": "event_lower",
   "jp": "「ディーノ！[k40]ぼけっとするな、[k30]黒騎士が来るぞ！！」",
-  "en": ""
+  "en": "Dino! [k40]Don't just stand there! [k30]The Black Knight's coming!!"
  },
  {
   "id": "ST09G_32",
   "speaker": "ディーノ",
   "box": "event_lower",
   "jp": "「は、[k20]はい！！」",
-  "en": ""
+  "en": "R-[k20]right!!"
  }
 ]

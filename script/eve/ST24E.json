@@ -4,97 +4,97 @@
   "speaker": "フェリオ",
   "box": "event_lower",
   "jp": "「みんな下がって。[k70]とどめは、お雪ちゃんから借りた、[k50]この杖でさすわ！」",
-  "en": ""
+  "en": "Everyone, stand back. [k70]I'll finish him with this staff, [k50]the one Oyuki-chan lent me!"
  },
  {
   "id": "ST24E_02",
   "speaker": "エレノア",
   "box": "event_lower",
   "jp": "「これで終わりよ！」",
-  "en": ""
+  "en": "This is the end for you!"
  },
  {
   "id": "ST24E_03",
   "speaker": "ギル",
   "box": "event_upper",
   "jp": "「ややや、[k40]やめてくれぇ！[k50]ワタシはまだ滅びたくないんだ！[k50]い、[k20]嫌だぁ！」",
-  "en": ""
+  "en": "N-n-no, [k40]stop it! [k50]I don't want to perish yet! [k50]N-[k20]nooo!"
  },
  {
   "id": "ST24E_04",
   "speaker": "ウィル",
   "box": "event_lower",
   "jp": "「なんて往生際の悪いヤツだ」",
-  "en": ""
+  "en": "My word, he simply won't accept that it's over."
  },
  {
   "id": "ST24E_05",
   "speaker": "エレノア",
   "box": "event_lower",
   "jp": "「お兄さまは？」",
-  "en": ""
+  "en": "Where's my brother?"
  },
  {
   "id": "ST24E_06",
   "speaker": "フェリオ",
   "box": "event_lower",
   "jp": "「アーク！」",
-  "en": ""
+  "en": "Arc!"
  },
  {
   "id": "ST24E_07",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「動いた・・・。[k80]ありがとう、[k30]エレノア」",
-  "en": ""
+  "en": "I can move... [k80]Thank you, [k30]Eleanor."
  },
  {
   "id": "ST24E_08",
   "speaker": "エレノア",
   "box": "event_lower",
   "jp": "「いいのよ、[k50]このくらい」",
-  "en": ""
+  "en": "Don't mention it. [k50]It was nothing."
  },
  {
   "id": "ST24E_09",
   "speaker": "フェリオ",
   "box": "event_lower",
   "jp": "「よかったぁ・・・」",
-  "en": ""
+  "en": "Thank goodness..."
  },
  {
   "id": "ST24E_10",
   "speaker": "ギル",
   "box": "event_upper",
   "jp": "「・・・イマイラさま、[k90]お助けを・・・。[k60]あなた様のお力があれば、[k50][c]ワタシはまたよみがえることができまする・・・」",
-  "en": ""
+  "en": "...Imaira-sama... [k90]help me... [k60]If you would lend me your power,[k50][c]I could rise again, I could..."
  },
  {
   "id": "ST24E_11",
   "speaker": "ギル",
   "box": "event_upper",
   "jp": "「どうか・・・[k50]お力を・・・」",
-  "en": ""
+  "en": "I beg you... [k50]your power..."
  },
  {
   "id": "ST24E_12",
   "speaker": "ギル",
   "box": "event_upper",
   "jp": "「ギャァ！！！」",
-  "en": ""
+  "en": "Gyaaah!!!"
  },
  {
   "id": "ST24E_13",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「ギルを一撃で・・・」",
-  "en": ""
+  "en": "She killed Gil with one blow..."
  },
  {
   "id": "ST24E_14",
   "speaker": "ドカティ",
   "box": "event_lower",
   "jp": "「なんと言う力じゃ・・・」",
-  "en": ""
+  "en": "Such monstrous power, I tell you..."
  }
 ]

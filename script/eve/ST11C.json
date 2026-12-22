@@ -4,531 +4,531 @@
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「さぁ、スイッチを踏むぞ」",
-  "en": ""
+  "en": "Okay, I'm stepping on the switch."
  },
  {
   "id": "ST11C_02",
   "speaker": "ランティア",
   "box": "event_lower",
   "jp": "「よし、スイッチを踏むぞ」",
-  "en": ""
+  "en": "Right. Here goes the switch."
  },
  {
   "id": "ST11C_03",
   "speaker": "ゴダール",
   "box": "event_lower",
   "jp": "「さて、スイッチを踏みますかな」",
-  "en": ""
+  "en": "Now then, I shall step on the switch, if I may."
  },
  {
   "id": "ST11C_04",
   "speaker": "ドカティ",
   "box": "event_lower",
   "jp": "「それ、スイッチを踏むぞ」",
-  "en": ""
+  "en": "Here goes! I'm stepping on the switch!"
  },
  {
   "id": "ST11C_05",
   "speaker": "ディーノ",
   "box": "event_lower",
   "jp": "「よし、スイッチを踏むぞ」",
-  "en": ""
+  "en": "All right, I'm hitting the switch."
  },
  {
   "id": "ST11C_06",
   "speaker": "イワン",
   "box": "event_lower",
   "jp": "「じゃ、スイッチを踏むかな」",
-  "en": ""
+  "en": "Guess I'll give the switch a stomp, then."
  },
  {
   "id": "ST11C_07",
   "speaker": "ウィル",
   "box": "event_lower",
   "jp": "「さ、スイッチを踏みます」",
-  "en": ""
+  "en": "Now, I am going to step on the switch."
  },
  {
   "id": "ST11C_08",
   "speaker": "カイ",
   "box": "event_lower",
   "jp": "「じゃ、スイッチを踏みますね」",
-  "en": ""
+  "en": "Um, I'll step on the switch now!"
  },
  {
   "id": "ST11C_09",
   "speaker": "アリシア",
   "box": "event_lower",
   "jp": "「スイッチを踏みますね」",
-  "en": ""
+  "en": "I'll step on the switch now, everyone."
  },
  {
   "id": "ST11C_10",
   "speaker": "リーサ",
   "box": "event_lower",
   "jp": "「やっぱりあたしが踏むのぉ？」",
-  "en": ""
+  "en": "So I have to be the one to step on it after all?"
  },
  {
   "id": "ST11C_11",
   "speaker": "ルシーダ",
   "box": "event_lower",
   "jp": "「それじゃ、スイッチを踏みますね」",
-  "en": ""
+  "en": "Well then, I'll step on the switch, dears."
  },
  {
   "id": "ST11C_12",
   "speaker": "アリーナ",
   "box": "event_lower",
   "jp": "「スイッチを踏むわよ」",
-  "en": ""
+  "en": "I'm gonna step on the switch!"
  },
  {
   "id": "ST11C_13",
   "speaker": "ミリア",
   "box": "event_lower",
   "jp": "「スイッチを踏んでみるわよ」",
-  "en": ""
+  "en": "Let's see what the switch does, la-la!"
  },
  {
   "id": "ST11C_14",
   "speaker": "パミラ",
   "box": "event_lower",
   "jp": "「スイッチを踏んでみますの」",
-  "en": ""
+  "en": "I shall try the switch, if you please."
  },
  {
   "id": "ST11C_15",
   "speaker": "メル",
   "box": "event_lower",
   "jp": "「じゃぁ、スイッチを踏みますぅ」",
-  "en": ""
+  "en": "Okaaay, I'm stepping on the switch nowww."
  },
  {
   "id": "ST11C_16",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「見張られていたのか・・・」",
-  "en": ""
+  "en": "We were being watched..."
  },
  {
   "id": "ST11C_17",
   "speaker": "ランティア",
   "box": "event_lower",
   "jp": "「見張られていたのか・・・」",
-  "en": ""
+  "en": "So we had an audience..."
  },
  {
   "id": "ST11C_18",
   "speaker": "ゴダール",
   "box": "event_lower",
   "jp": "「見張られていたのか・・・」",
-  "en": ""
+  "en": "We were being watched, it would seem..."
  },
  {
   "id": "ST11C_19",
   "speaker": "ドカティ",
   "box": "event_lower",
   "jp": "「見張られていたんじゃな・・・」",
-  "en": ""
+  "en": "Bah, they had their eyes on us..."
  },
  {
   "id": "ST11C_20",
   "speaker": "ディーノ",
   "box": "event_lower",
   "jp": "「見張られていたのか・・・」",
-  "en": ""
+  "en": "They were watching us, huh..."
  },
  {
   "id": "ST11C_21",
   "speaker": "イワン",
   "box": "event_lower",
   "jp": "「見張られていたのか・・・」",
-  "en": ""
+  "en": "They were spyin' on us..."
  },
  {
   "id": "ST11C_22",
   "speaker": "ウィル",
   "box": "event_lower",
   "jp": "「見張られていたのですね・・・」",
-  "en": ""
+  "en": "It appears we were being watched..."
  },
  {
   "id": "ST11C_23",
   "speaker": "カイ",
   "box": "event_lower",
   "jp": "「見張られていたのか・・・」",
-  "en": ""
+  "en": "They were watching us all along..."
  },
  {
   "id": "ST11C_24",
   "speaker": "アリシア",
   "box": "event_lower",
   "jp": "「見張られていたってわけね・・・」",
-  "en": ""
+  "en": "Then someone was watching us..."
  },
  {
   "id": "ST11C_25",
   "speaker": "リーサ",
   "box": "event_lower",
   "jp": "「見張られていたみたいね・・・」",
-  "en": ""
+  "en": "We were being watched, apparently..."
  },
  {
   "id": "ST11C_26",
   "speaker": "ルシーダ",
   "box": "event_lower",
   "jp": "「見張られていたのね・・・」",
-  "en": ""
+  "en": "My, my. We were being watched..."
  },
  {
   "id": "ST11C_27",
   "speaker": "アリーナ",
   "box": "event_lower",
   "jp": "「見張られていたんだわ・・・」",
-  "en": ""
+  "en": "They were totally watching us...!"
  },
  {
   "id": "ST11C_28",
   "speaker": "ミリア",
   "box": "event_lower",
   "jp": "「見張られていたってわけね・・・」",
-  "en": ""
+  "en": "Ooh, so somebody was peeking at us..."
  },
  {
   "id": "ST11C_29",
   "speaker": "パミラ",
   "box": "event_lower",
   "jp": "「見張られていたんですのね・・・」",
-  "en": ""
+  "en": "We were being watched, I do believe..."
  },
  {
   "id": "ST11C_30",
   "speaker": "メル",
   "box": "event_lower",
   "jp": "「見張られていたのね・・・」",
-  "en": ""
+  "en": "Somebody was waaatching us..."
  },
  {
   "id": "ST11C_31",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「あ、そこは・・・」",
-  "en": ""
+  "en": "Ah, that spot is..."
  },
  {
   "id": "ST11C_32",
   "speaker": "ランティア",
   "box": "event_lower",
   "jp": "「あ、そこは・・・」",
-  "en": ""
+  "en": "Ah. I wouldn't stand..."
  },
  {
   "id": "ST11C_33",
   "speaker": "ゴダール",
   "box": "event_lower",
   "jp": "「あ、そこは・・・」",
-  "en": ""
+  "en": "Ah, if I may, that spot..."
  },
  {
   "id": "ST11C_34",
   "speaker": "ドカティ",
   "box": "event_lower",
   "jp": "「お、そこは・・・」",
-  "en": ""
+  "en": "Oh, not there, you..."
  },
  {
   "id": "ST11C_35",
   "speaker": "ディーノ",
   "box": "event_lower",
   "jp": "「あ、そこは・・・」",
-  "en": ""
+  "en": "Hey, that spot's..."
  },
  {
   "id": "ST11C_36",
   "speaker": "イワン",
   "box": "event_lower",
   "jp": "「あ、そこは・・・」",
-  "en": ""
+  "en": "Whoa, pal, that's the..."
  },
  {
   "id": "ST11C_37",
   "speaker": "ウィル",
   "box": "event_lower",
   "jp": "「あ、[k30]そこは・・・」",
-  "en": ""
+  "en": "Ah, [k30]that would be the..."
  },
  {
   "id": "ST11C_38",
   "speaker": "カイ",
   "box": "event_lower",
   "jp": "「あ、そこは・・・」",
-  "en": ""
+  "en": "Um, that's where..."
  },
  {
   "id": "ST11C_39",
   "speaker": "アリシア",
   "box": "event_lower",
   "jp": "「あ、そこは・・・」",
-  "en": ""
+  "en": "Oh, please, not there..."
  },
  {
   "id": "ST11C_40",
   "speaker": "リーサ",
   "box": "event_lower",
   "jp": "「あ、そこは・・・」",
-  "en": ""
+  "en": "Ah, you do know that's..."
  },
  {
   "id": "ST11C_41",
   "speaker": "ルシーダ",
   "box": "event_lower",
   "jp": "「あ、そこは・・・」",
-  "en": ""
+  "en": "Oh dear, that spot is..."
  },
  {
   "id": "ST11C_42",
   "speaker": "アリーナ",
   "box": "event_lower",
   "jp": "「あ、そこは・・・」",
-  "en": ""
+  "en": "Hey, wait, that's the..."
  },
  {
   "id": "ST11C_43",
   "speaker": "ミリア",
   "box": "event_lower",
   "jp": "「あ、そこは・・・」",
-  "en": ""
+  "en": "Ooh, I wouldn't step there..."
  },
  {
   "id": "ST11C_44",
   "speaker": "パミラ",
   "box": "event_lower",
   "jp": "「あ、[k30]そこは・・・」",
-  "en": ""
+  "en": "Oh, [k30]not there, if you please..."
  },
  {
   "id": "ST11C_45",
   "speaker": "メル",
   "box": "event_lower",
   "jp": "「あ、そこは・・・」",
-  "en": ""
+  "en": "Umm, not theeere..."
  },
  {
   "id": "ST11C_46",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「消えた・・・！」",
-  "en": ""
+  "en": "He vanished...!"
  },
  {
   "id": "ST11C_47",
   "speaker": "ランティア",
   "box": "event_lower",
   "jp": "「消えた・・・！」",
-  "en": ""
+  "en": "Gone, just like that...!"
  },
  {
   "id": "ST11C_48",
   "speaker": "ゴダール",
   "box": "event_lower",
   "jp": "「消えた・・・！」",
-  "en": ""
+  "en": "Indeed, he's vanished...!"
  },
  {
   "id": "ST11C_49",
   "speaker": "ドカティ",
   "box": "event_lower",
   "jp": "「消えた・・・！」",
-  "en": ""
+  "en": "By my beard, he's gone...!"
  },
  {
   "id": "ST11C_50",
   "speaker": "ディーノ",
   "box": "event_lower",
   "jp": "「消えた・・・！」",
-  "en": ""
+  "en": "Whoa, he's gone...!"
  },
  {
   "id": "ST11C_51",
   "speaker": "イワン",
   "box": "event_lower",
   "jp": "「消えた・・・！」",
-  "en": ""
+  "en": "Yikes, he up and vanished...!"
  },
  {
   "id": "ST11C_52",
   "speaker": "ウィル",
   "box": "event_lower",
   "jp": "「消えた・・・！」",
-  "en": ""
+  "en": "He has disappeared...!"
  },
  {
   "id": "ST11C_53",
   "speaker": "カイ",
   "box": "event_lower",
   "jp": "「消えた・・・！」",
-  "en": ""
+  "en": "He disappeared...!"
  },
  {
   "id": "ST11C_54",
   "speaker": "アリシア",
   "box": "event_lower",
   "jp": "「消えた・・・！」",
-  "en": ""
+  "en": "Oh my, he's vanished...!"
  },
  {
   "id": "ST11C_55",
   "speaker": "リーサ",
   "box": "event_lower",
   "jp": "「消えた・・・！」",
-  "en": ""
+  "en": "And there he goes. Vanished...!"
  },
  {
   "id": "ST11C_56",
   "speaker": "ルシーダ",
   "box": "event_lower",
   "jp": "「消えた・・・！」",
-  "en": ""
+  "en": "My, he's vanished...!"
  },
  {
   "id": "ST11C_57",
   "speaker": "アリーナ",
   "box": "event_lower",
   "jp": "「消えた・・・！」",
-  "en": ""
+  "en": "No way, he's gone...!"
  },
  {
   "id": "ST11C_58",
   "speaker": "ミリア",
   "box": "event_lower",
   "jp": "「消えちゃったわ・・・！」",
-  "en": ""
+  "en": "Poof, he's all gone...!"
  },
  {
   "id": "ST11C_59",
   "speaker": "パミラ",
   "box": "event_lower",
   "jp": "「消えちゃいましたの・・・！」",
-  "en": ""
+  "en": "Goodness me, he has vanished, indeed he has...!"
  },
  {
   "id": "ST11C_60",
   "speaker": "メル",
   "box": "event_lower",
   "jp": "「消えた・・・！」",
-  "en": ""
+  "en": "He's gooone...!"
  },
  {
   "id": "ST11C_61",
   "speaker": "ローブの敵",
   "box": "event_upper",
   "jp": "「ここは、どこだ？・・・[k50]うわっ！？」",
-  "en": ""
+  "en": "Where am I...? [k50]Uwaah!?"
  },
  {
   "id": "ST11C_62",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「やっかいなことになったようですね」",
-  "en": ""
+  "en": "It looks like we're in trouble."
  },
  {
   "id": "ST11C_63",
   "speaker": "ランティア",
   "box": "event_lower",
   "jp": "「やっかいなことになったようだな」",
-  "en": ""
+  "en": "Well, this looks like trouble."
  },
  {
   "id": "ST11C_64",
   "speaker": "ゴダール",
   "box": "event_lower",
   "jp": "「やっかいなことになったようだな」",
-  "en": ""
+  "en": "A troublesome turn of events, I daresay."
  },
  {
   "id": "ST11C_65",
   "speaker": "ドカティ",
   "box": "event_lower",
   "jp": "「やっかいなことになったようじゃな」",
-  "en": ""
+  "en": "Bah, looks like we're in a fine mess now."
  },
  {
   "id": "ST11C_66",
   "speaker": "ディーノ",
   "box": "event_lower",
   "jp": "「やっかいなことになったようだな」",
-  "en": ""
+  "en": "Looks like things just got messy."
  },
  {
   "id": "ST11C_67",
   "speaker": "イワン",
   "box": "event_lower",
   "jp": "「やっかいなことになったようだな」",
-  "en": ""
+  "en": "Looks like we're in a real pickle, guv'nor."
  },
  {
   "id": "ST11C_68",
   "speaker": "ウィル",
   "box": "event_lower",
   "jp": "「やっかいなことになったようだな」",
-  "en": ""
+  "en": "We appear to be in some difficulty."
  },
  {
   "id": "ST11C_69",
   "speaker": "カイ",
   "box": "event_lower",
   "jp": "「やっかいなことになったようだな」",
-  "en": ""
+  "en": "I think we're in trouble now."
  },
  {
   "id": "ST11C_70",
   "speaker": "アリシア",
   "box": "event_lower",
   "jp": "「なんだか、よくないフンイキね」",
-  "en": ""
+  "en": "Somehow I have a bad feeling about this."
  },
  {
   "id": "ST11C_71",
   "speaker": "リーサ",
   "box": "event_lower",
   "jp": "「なんだか、よくないフンイキね」",
-  "en": ""
+  "en": "I can't say I like the mood in here."
  },
  {
   "id": "ST11C_72",
   "speaker": "ルシーダ",
   "box": "event_lower",
   "jp": "「なんだか、よくないフンイキね」",
-  "en": ""
+  "en": "My, the mood here isn't very pleasant, is it?"
  },
  {
   "id": "ST11C_73",
   "speaker": "アリーナ",
   "box": "event_lower",
   "jp": "「なんだか、よくないフンイキね」",
-  "en": ""
+  "en": "Ugh, I don't like the feel of this!"
  },
  {
   "id": "ST11C_74",
   "speaker": "ミリア",
   "box": "event_lower",
   "jp": "「なんだか、よくないフンイキね」",
-  "en": ""
+  "en": "Ooh, the air's gone all nasty somehow."
  },
  {
   "id": "ST11C_75",
   "speaker": "パミラ",
   "box": "event_lower",
   "jp": "「なんだか、よくないフンイキですの」",
-  "en": ""
+  "en": "Such a disagreeable atmosphere, I must say."
  },
  {
   "id": "ST11C_76",
   "speaker": "メル",
   "box": "event_lower",
   "jp": "「なんだか、よくないフンイキね」",
-  "en": ""
+  "en": "It feels kinda baaad in here."
  }
 ]

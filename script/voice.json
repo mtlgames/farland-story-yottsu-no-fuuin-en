@@ -1,0 +1,1692 @@
+[
+ {
+  "id": "ST01D_v02",
+  "file": "ST01D",
+  "voice": 2,
+  "after": 0,
+  "speaker": "黒騎士",
+  "box": "event_lower",
+  "jp": "だが、もう遅い！",
+  "en": "But you are too late!"
+ },
+ {
+  "id": "ST01S01_v01",
+  "file": "ST01S01",
+  "voice": 1,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "やぁ！",
+  "en": "Hi there!"
+ },
+ {
+  "id": "ST01S01_v02",
+  "file": "ST01S01",
+  "voice": 2,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "ここにいれば",
+  "en": "As long as you're here,"
+ },
+ {
+  "id": "ST01S01_v03",
+  "file": "ST01S01",
+  "voice": 3,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "体力を回復することができるよ",
+  "en": "you can get your strength back."
+ },
+ {
+  "id": "ST02S01_v01",
+  "file": "ST02S01",
+  "voice": 1,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "この聖域には無敵のドワーフたちがいるから",
+  "en": "We've got the invincible Dwarves here in this sanctuary,"
+ },
+ {
+  "id": "ST02S01_v02",
+  "file": "ST02S01",
+  "voice": 2,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "魔軍が来ても大丈夫さ",
+  "en": "so even if the demon army comes, we'll be fine."
+ },
+ {
+  "id": "ST02S01_v03",
+  "file": "ST02S01",
+  "voice": 3,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "でも、ここ二日ほど姿を見ないから不安だな",
+  "en": "But nobody's seen them for a couple of days, and that worries me."
+ },
+ {
+  "id": "ST02S02_v01",
+  "file": "ST02S02",
+  "voice": 1,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "北東には、",
+  "en": "To the northeast,"
+ },
+ {
+  "id": "ST02S02_v02",
+  "file": "ST02S02",
+  "voice": 2,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "ドワーフたちの村がある",
+  "en": "there's a village of Dwarves."
+ },
+ {
+  "id": "ST02S02_v03",
+  "file": "ST02S02",
+  "voice": 3,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "彼らがいるからここら辺は魔軍が少ないんだ",
+  "en": "Thanks to them, we don't get much of the demon army around here."
+ },
+ {
+  "id": "ST02S03_v01",
+  "file": "ST02S03",
+  "voice": 1,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "我らの長を頼んだぞ",
+  "en": "Take good care of our chief, will you?"
+ },
+ {
+  "id": "ST03E_v01",
+  "file": "ST03E",
+  "voice": 1,
+  "after": 0,
+  "speaker": "メガデス",
+  "box": "event_lower",
+  "jp": "そ、そんな・・・",
+  "en": "N-no... It can't be..."
+ },
+ {
+  "id": "ST03E_v02",
+  "file": "ST03E",
+  "voice": 2,
+  "after": 0,
+  "speaker": "メガデス",
+  "box": "event_lower",
+  "jp": "これでは何のために私は人間を捨てたのだ",
+  "en": "Then what did I throw away my humanity for?"
+ },
+ {
+  "id": "ST03E_v04",
+  "file": "ST03E",
+  "voice": 4,
+  "after": 1,
+  "speaker": "メガデス",
+  "box": "event_lower",
+  "jp": "ドカティ団長・・・私はあなたになりたかったんですよ",
+  "en": "Captain Dokati... I wanted to be you, you know."
+ },
+ {
+  "id": "ST03E_v05",
+  "file": "ST03E",
+  "voice": 5,
+  "after": 1,
+  "speaker": "メガデス",
+  "box": "event_lower",
+  "jp": "あなたのような偉大な騎士にね",
+  "en": "A great knight, just like you."
+ },
+ {
+  "id": "ST03S01_v01",
+  "file": "ST03S01",
+  "voice": 1,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "あんたらが反乱軍かい？",
+  "en": "Are you folks the rebels?"
+ },
+ {
+  "id": "ST03S01_v02",
+  "file": "ST03S01",
+  "voice": 2,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "なんでも、あんたらに対して討伐部隊が組織されたらしい",
+  "en": "I hear they've put together a force to hunt you down."
+ },
+ {
+  "id": "ST03S01_v03",
+  "file": "ST03S01",
+  "voice": 3,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "気をつけた方がいいよ",
+  "en": "You'd better watch out."
+ },
+ {
+  "id": "ST03S02_v01",
+  "file": "ST03S02",
+  "voice": 1,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "あんたたち反乱軍を討伐するために",
+  "en": "To hunt down you rebels,"
+ },
+ {
+  "id": "ST03S02_v02",
+  "file": "ST03S02",
+  "voice": 2,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "増援部隊が派遣されたんだって",
+  "en": "they've sent in reinforcements, I hear."
+ },
+ {
+  "id": "ST03S03_v01",
+  "file": "ST03S03",
+  "voice": 1,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "噂によると、新しく来た指揮官は、元々王国騎士団にいたものらしい",
+  "en": "Rumor has it the new commander used to be one of the kingdom's own knights."
+ },
+ {
+  "id": "ST03S04_v01",
+  "file": "ST03S04",
+  "voice": 1,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "魔軍がいなくなって助かったよ",
+  "en": "The demon army's gone, and what a relief that is!"
+ },
+ {
+  "id": "ST03S05_v01",
+  "file": "ST03S05",
+  "voice": 1,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "南に見える島は、ここから浅瀬を伝っていけば歩いて渡れるんだよ",
+  "en": "See that island to the south? Follow the shallows from here, and you can walk across to it."
+ },
+ {
+  "id": "ST04H_v01",
+  "file": "ST04H",
+  "voice": 1,
+  "after": 0,
+  "speaker": "ダークエルフ",
+  "box": "event_lower",
+  "jp": "くそ、私が森の支配者になれるはずだったのに",
+  "en": "Curse it... I was supposed to become ruler of the forest!"
+ },
+ {
+  "id": "ST04S01_v01",
+  "file": "ST04S01",
+  "voice": 1,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "美しかった森も、今はこんなに荒れ果ててしまった",
+  "en": "This forest was so beautiful once, and now look how ravaged it is."
+ },
+ {
+  "id": "ST04S02_v01",
+  "file": "ST04S02",
+  "voice": 1,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "普段はおとなしかった精霊たちなのに",
+  "en": "The spirits were always so gentle."
+ },
+ {
+  "id": "ST04S02_v02",
+  "file": "ST04S02",
+  "voice": 2,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "どうしてあんなに凶暴になってしまったんだろう",
+  "en": "Whatever could have made them so ferocious?"
+ },
+ {
+  "id": "ST04S03_v01",
+  "file": "ST04S03",
+  "voice": 1,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "こんなところまで人が入ってくるなんて",
+  "en": "Imagine, people coming all the way out here!"
+ },
+ {
+  "id": "ST04S03_v02",
+  "file": "ST04S03",
+  "voice": 2,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "あの精霊たちの中をよく抜けてこられましたね",
+  "en": "It's a wonder you made it past all those spirits."
+ },
+ {
+  "id": "ST05I_v02",
+  "file": "ST05I",
+  "voice": 2,
+  "after": 0,
+  "speaker": "デミトス",
+  "box": "event_lower",
+  "jp": "不覚！",
+  "en": "Verily, I was careless!"
+ },
+ {
+  "id": "ST05S01_v01",
+  "file": "ST05S01",
+  "voice": 1,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "精霊は、それぞれあるものを打ち消す力がある",
+  "en": "Each kind of spirit has the power to cancel out a certain thing."
+ },
+ {
+  "id": "ST05S01_v02",
+  "file": "ST05S01",
+  "voice": 2,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "炎は守り",
+  "en": "Fire cancels defense."
+ },
+ {
+  "id": "ST05S01_v03",
+  "file": "ST05S01",
+  "voice": 3,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "雷は知恵",
+  "en": "Lightning cancels intelligence."
+ },
+ {
+  "id": "ST05S01_v04",
+  "file": "ST05S01",
+  "voice": 4,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "土は力",
+  "en": "Earth cancels attack."
+ },
+ {
+  "id": "ST05S01_v05",
+  "file": "ST05S01",
+  "voice": 5,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "そして風は魔力",
+  "en": "And wind cancels magic defense."
+ },
+ {
+  "id": "ST05S01_v06",
+  "file": "ST05S01",
+  "voice": 6,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "これらの精霊を味方につければ",
+  "en": "Get these spirits on your side,"
+ },
+ {
+  "id": "ST05S01_v07",
+  "file": "ST05S01",
+  "voice": 7,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "非常に心強いだろう",
+  "en": "and they'll be a tremendous help."
+ },
+ {
+  "id": "ST05S02_v01",
+  "file": "ST05S02",
+  "voice": 1,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "北の山には昔",
+  "en": "In the mountains to the north, long ago,"
+ },
+ {
+  "id": "ST05S02_v02",
+  "file": "ST05S02",
+  "voice": 2,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "風の精霊たちが住んでいたそうだ",
+  "en": "there lived spirits of the wind, they say."
+ },
+ {
+  "id": "ST05S02_v03",
+  "file": "ST05S02",
+  "voice": 3,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "この辺に伝わる昔話だがね",
+  "en": "It's just an old tale from around here, mind you."
+ },
+ {
+  "id": "ST05S03_v01",
+  "file": "ST05S03",
+  "voice": 1,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "西の山の向こうにラメ・ニクト城がある",
+  "en": "Beyond the mountains to the west lies Rame Nikt Castle."
+ },
+ {
+  "id": "ST05S03_v02",
+  "file": "ST05S03",
+  "voice": 2,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "普通に行くには山の谷を通って行くしかないんだが",
+  "en": "Normally, the only way there is through the mountain valley."
+ },
+ {
+  "id": "ST05S03_v03",
+  "file": "ST05S03",
+  "voice": 3,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "魔軍が固めていて誰も通ることができないんだ",
+  "en": "But the demon army holds it, and nobody can get through."
+ },
+ {
+  "id": "ST06S01_v01",
+  "file": "ST06S01",
+  "voice": 1,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "向こうの島に古い遺跡のようなものが見えるだろう",
+  "en": "See those old ruins, or whatever they are, on the island over there?"
+ },
+ {
+  "id": "ST06S01_v02",
+  "file": "ST06S01",
+  "voice": 2,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "昔はセイレーンたちの街があったそうだ",
+  "en": "They say there was a city of Sirens there long ago."
+ },
+ {
+  "id": "ST06S02_v01",
+  "file": "ST06S02",
+  "voice": 1,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "ここはセイレーン族の住む街です",
+  "en": "This is the city where the Siren people live."
+ },
+ {
+  "id": "ST06S03_v01",
+  "file": "ST06S03",
+  "voice": 1,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "昔はハーピーなんかいなかったのに",
+  "en": "We never used to have any Harpies here."
+ },
+ {
+  "id": "ST06S03_v02",
+  "file": "ST06S03",
+  "voice": 2,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "どうしてあんな魔物が徘徊するようになったのかしら",
+  "en": "I wonder why monsters like that ever started prowling about."
+ },
+ {
+  "id": "ST07D_v01",
+  "file": "ST07D",
+  "voice": 1,
+  "after": 0,
+  "speaker": "サッキュバス",
+  "box": "event_lower",
+  "jp": "まさか、私が負けるなんて",
+  "en": "It caaan't be... Me, beaten?"
+ },
+ {
+  "id": "ST07G_v01",
+  "file": "ST07G",
+  "voice": 1,
+  "after": 0,
+  "speaker": "サッキュバス",
+  "box": "event_lower",
+  "jp": "そんな・・・",
+  "en": "Nooo..."
+ },
+ {
+  "id": "ST07G_v02",
+  "file": "ST07G",
+  "voice": 2,
+  "after": 0,
+  "speaker": "サッキュバス",
+  "box": "event_lower",
+  "jp": "私が・・・",
+  "en": "How could I..."
+ },
+ {
+  "id": "ST07G_v03",
+  "file": "ST07G",
+  "voice": 3,
+  "after": 0,
+  "speaker": "サッキュバス",
+  "box": "event_lower",
+  "jp": "負ける・・・",
+  "en": "lose..."
+ },
+ {
+  "id": "ST07G_v04",
+  "file": "ST07G",
+  "voice": 4,
+  "after": 0,
+  "speaker": "サッキュバス",
+  "box": "event_lower",
+  "jp": "なんて・・・",
+  "en": "like this..."
+ },
+ {
+  "id": "ST07G_v05",
+  "file": "ST07G",
+  "voice": 5,
+  "after": 0,
+  "speaker": "サッキュバス",
+  "box": "event_lower",
+  "jp": "負けちゃうなんて",
+  "en": "Me, of all people, beaten..."
+ },
+ {
+  "id": "ST07S01_v01",
+  "file": "ST07S01",
+  "voice": 1,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "最近、全然船が来ないんで、暇でしょうがないよ",
+  "en": "No ships have come in at all lately. I'm bored out of my mind."
+ },
+ {
+  "id": "ST07S02_v01",
+  "file": "ST07S02",
+  "voice": 1,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "このところ、変な夢を見ることが多いんだ",
+  "en": "I've been having a lot of strange dreams these days."
+ },
+ {
+  "id": "ST07S02_v02",
+  "file": "ST07S02",
+  "voice": 2,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "えらく綺麗な姉ちゃんが出てくるんだがね",
+  "en": "There's this awfully pretty lady in them, you see."
+ },
+ {
+  "id": "ST07S03_v01",
+  "file": "ST07S03",
+  "voice": 1,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "なんかおかしな夢を見ていたような・・・",
+  "en": "I feel like I was having some kind of funny dream..."
+ },
+ {
+  "id": "ST07S03_v02",
+  "file": "ST07S03",
+  "voice": 2,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "しかも、体中のふしぶしが痛いのはなぜだろう？",
+  "en": "And why does every joint in my body ache?"
+ },
+ {
+  "id": "ST08S01_v01",
+  "file": "ST08S01",
+  "voice": 1,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "魔軍に刃向かった者は、みんな山の上の砦に連れて行かれてしまった",
+  "en": "Everyone who stood up to the demon army was taken away to the fort on the mountain."
+ },
+ {
+  "id": "ST08S01_v02",
+  "file": "ST08S01",
+  "voice": 2,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "あそこには恐ろしい魔物がいて、誰も助けに行くことができない",
+  "en": "There's a terrible monster there, so nobody can go and save them."
+ },
+ {
+  "id": "ST08S02_v01",
+  "file": "ST08S02",
+  "voice": 1,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "この村からもたくさんの若者が魔軍の砦に連れて行かれてしまったよ",
+  "en": "A lot of young people from this village were taken to the demon army's fort too."
+ },
+ {
+  "id": "ST08S03_v01",
+  "file": "ST08S03",
+  "voice": 1,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "あの魔物は、かなり前にも一度現れたことがあるらしい。その時に奴を倒した武器が、どこかに隠されているらしい",
+  "en": "They say that monster appeared once before, a long while back.[k40][c]And the weapon that beat it then is supposed to be hidden away somewhere."
+ },
+ {
+  "id": "ST08S04_v01",
+  "file": "ST08S04",
+  "voice": 1,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "山に近づこうとすると、必ず山の上から怪しい光線を浴びせられておしまいじゃ",
+  "en": "Go near that mountain, and a weird ray hits you from the top, every time. Then you're done for, I tell you."
+ },
+ {
+  "id": "ST08S04_v02",
+  "file": "ST08S04",
+  "voice": 2,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "懐へ入れればなんとか倒せるかもしれないが",
+  "en": "If you could get in close, though, you just might beat that monster."
+ },
+ {
+  "id": "ST10D_v01",
+  "file": "ST10D",
+  "voice": 1,
+  "after": 0,
+  "speaker": "ハイゼン",
+  "box": "event_lower",
+  "jp": "肉体すべてがやられては復活できん・・・",
+  "en": "My entire body, destroyed... I cannot rise again..."
+ },
+ {
+  "id": "ST10S01_v01",
+  "file": "ST10S01",
+  "voice": 1,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "城の魔物は、自らをハイゼン公爵と称して、悪行の限りを尽くしている",
+  "en": "The monster in the castle calls himself Duke Heisen, and there's no evil he won't do."
+ },
+ {
+  "id": "ST10S01_v02",
+  "file": "ST10S01",
+  "voice": 2,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "また、色々と珍しい宝物を城のあちこちに隠しているそうだ",
+  "en": "They also say he's hidden all sorts of rare treasures around the castle."
+ },
+ {
+  "id": "ST10S02_v01",
+  "file": "ST10S02",
+  "voice": 1,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "最近、街の若い娘がよく行方不明になるんだ",
+  "en": "Young women keep going missing from town lately."
+ },
+ {
+  "id": "ST10S02_v02",
+  "file": "ST10S02",
+  "voice": 2,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "たぶん、城の魔物にさらわれたのだろう。恐ろしいことだ",
+  "en": "The monster in the castle must have carried them off. It's a dreadful thing."
+ },
+ {
+  "id": "ST10S03_v01",
+  "file": "ST10S03",
+  "voice": 1,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "近頃、幽霊やら骸骨の化け物をよく見るようになった。おそらく、城に住む魔物の仕業だろう",
+  "en": "We've been seeing a lot of ghosts and skeleton creatures lately.[k40][c]It must be the work of the monster living in the castle."
+ },
+ {
+  "id": "ST11C_v16",
+  "file": "ST11C",
+  "voice": 16,
+  "after": 15,
+  "speaker": "ローブの敵",
+  "box": "event_lower",
+  "jp": "扉を開けてくれて感謝するよ",
+  "en": "My thanks for opening the door."
+ },
+ {
+  "id": "ST11C_v17",
+  "file": "ST11C",
+  "voice": 17,
+  "after": 15,
+  "speaker": "ローブの敵",
+  "box": "event_lower",
+  "jp": "お礼と言ってはなんだが",
+  "en": "By way of showing my gratitude,"
+ },
+ {
+  "id": "ST11C_v18",
+  "file": "ST11C",
+  "voice": 18,
+  "after": 15,
+  "speaker": "ローブの敵",
+  "box": "event_lower",
+  "jp": "お前らには、ここで・・・",
+  "en": "right here and now..."
+ },
+ {
+  "id": "ST11C_v19",
+  "file": "ST11C",
+  "voice": 19,
+  "after": 15,
+  "speaker": "ローブの敵",
+  "box": "event_lower",
+  "jp": "死んでもらう",
+  "en": "you shall die."
+ },
+ {
+  "id": "ST11C_v35",
+  "file": "ST11C",
+  "voice": 35,
+  "after": 30,
+  "speaker": "ローブの敵",
+  "box": "event_lower",
+  "jp": "そういうことだ",
+  "en": "Quite so."
+ },
+ {
+  "id": "ST11C_v36",
+  "file": "ST11C",
+  "voice": 36,
+  "after": 30,
+  "speaker": "ローブの敵",
+  "box": "event_lower",
+  "jp": "では、",
+  "en": "And now,"
+ },
+ {
+  "id": "ST11C_v37",
+  "file": "ST11C",
+  "voice": 37,
+  "after": 30,
+  "speaker": "ローブの敵",
+  "box": "event_lower",
+  "jp": "お先に中に入らせてもらおう",
+  "en": "I shall go in ahead of you."
+ },
+ {
+  "id": "ST11S01_v01",
+  "file": "ST11S01",
+  "voice": 1,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "このあたりには、",
+  "en": "Around these parts,"
+ },
+ {
+  "id": "ST11S01_v02",
+  "file": "ST11S01",
+  "voice": 2,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "昔、ドワーフたちが住んでいたらしい",
+  "en": "Dwarves used to live here long ago, or so I hear."
+ },
+ {
+  "id": "ST12S01_v01",
+  "file": "ST12S01",
+  "voice": 1,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "黒騎士は魔界で作られた鎧に守られていて、魔法の威力が半減されてしまうらしい",
+  "en": "They say the Black Knight's armor was made in the Demon World, and it cuts the force of magic in half."
+ },
+ {
+  "id": "ST12S02_v01",
+  "file": "ST12S02",
+  "voice": 1,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "精霊の加護がある武器を売っているのは、ここだけなんだよ",
+  "en": "This is the only place that sells weapons with the blessing of the spirits, you know."
+ },
+ {
+  "id": "ST12S03_v01",
+  "file": "ST12S03",
+  "voice": 1,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "ここから先は非常に危険だ",
+  "en": "It's extremely dangerous from here on."
+ },
+ {
+  "id": "ST12S03_v02",
+  "file": "ST12S03",
+  "voice": 2,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "薬はできるだけたくさん持って行った方がいいよ",
+  "en": "You'd better take as much medicine as you can carry."
+ },
+ {
+  "id": "ST13S01_v01",
+  "file": "ST13S01",
+  "voice": 1,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "ご武運をお祈りしています",
+  "en": "I'll be praying for your success in battle."
+ },
+ {
+  "id": "ST13S02_v01",
+  "file": "ST13S02",
+  "voice": 1,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "あともう少しだ。頑張ってくれ",
+  "en": "Just a little farther now. Hang in there!"
+ },
+ {
+  "id": "ST14D_v11",
+  "file": "ST14D",
+  "voice": 11,
+  "after": 10,
+  "speaker": "騎士",
+  "box": "event_lower",
+  "jp": "魔物が城に突入しようとしております！",
+  "en": "Monsters are trying to storm the castle, sir!"
+ },
+ {
+  "id": "ST14D_v14",
+  "file": "ST14D",
+  "voice": 14,
+  "after": 12,
+  "speaker": "騎士",
+  "box": "event_lower",
+  "jp": "はい！",
+  "en": "Yes, sir!"
+ },
+ {
+  "id": "ST14E_v07",
+  "file": "ST14E",
+  "voice": 7,
+  "after": 6,
+  "speaker": "騎士",
+  "box": "event_lower",
+  "jp": "陛下！聖剣が！聖剣が盗まれました！",
+  "en": "Your Majesty! The Holy Sword! The Holy Sword has been stolen!"
+ },
+ {
+  "id": "ST15S01_v01",
+  "file": "ST15S01",
+  "voice": 1,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "この間、翼を生やしたでっかい化け物が、西の空から北に向かって飛んでいったよ",
+  "en": "The other day, a great big monster with wings flew by, out of the western sky and off to the north."
+ },
+ {
+  "id": "ST15S01_v02",
+  "file": "ST15S01",
+  "voice": 2,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "ああ、そういえば、なんか長いものを口にくわえてたみたいだったな",
+  "en": "Oh, now that I think of it, it seemed to have something long in its mouth."
+ },
+ {
+  "id": "ST15S01_v03",
+  "file": "ST15S01",
+  "voice": 3,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "まだあんなのが残ってたんだね",
+  "en": "So there are still things like that left."
+ },
+ {
+  "id": "ST15S01_v04",
+  "file": "ST15S01",
+  "voice": 4,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "恐ろしいことだ",
+  "en": "It's a frightening thought."
+ },
+ {
+  "id": "ST15S02_v01",
+  "file": "ST15S02",
+  "voice": 1,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "いきなり化け物がやってきて驚いたよ",
+  "en": "That monster came out of nowhere! Gave me quite a shock."
+ },
+ {
+  "id": "ST16E_v01",
+  "file": "ST16E",
+  "voice": 1,
+  "after": 0,
+  "speaker": "カイゼル",
+  "box": "event_lower",
+  "jp": "ハイゼンの仇は討てなかったか",
+  "en": "So I could not avenge Heisen..."
+ },
+ {
+  "id": "ST16E_v03",
+  "file": "ST16E",
+  "voice": 3,
+  "after": 1,
+  "speaker": "カイゼル",
+  "box": "event_lower",
+  "jp": "まあいい。この先に待っているのは恐怖だけだ",
+  "en": "No matter. Only terror awaits you beyond this point."
+ },
+ {
+  "id": "ST16S01_v01",
+  "file": "ST16S01",
+  "voice": 1,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "昨夜、村の娘がさらわれた。お城の化け物にさらわれたに違いない",
+  "en": "Last night, a girl from the village was carried off. It must have been the monster in the castle."
+ },
+ {
+  "id": "ST16S01_v02",
+  "file": "ST16S01",
+  "voice": 2,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "どうしたらいいんだろう",
+  "en": "What are we going to do?"
+ },
+ {
+  "id": "ST16S02_v01",
+  "file": "ST16S02",
+  "voice": 1,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "なぜまた魔物たちが現れるようになったんだろう",
+  "en": "Why have the monsters started showing up again?"
+ },
+ {
+  "id": "ST16S02_v02",
+  "file": "ST16S02",
+  "voice": 2,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "魔王は倒されたというのに",
+  "en": "And after the Demon King was defeated, too."
+ },
+ {
+  "id": "ST17S01_v01",
+  "file": "ST17S01",
+  "voice": 1,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "魔王が倒されて以来、平和が戻ったというのに、ここ数日はまた魔軍がやってきて、どうしようかと思いました",
+  "en": "We'd had peace ever since the Demon King was defeated.[k40][c]Then, these last few days, the demon army came back, and I didn't know what we'd do."
+ },
+ {
+  "id": "ST17S01_v02",
+  "file": "ST17S01",
+  "voice": 2,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "けれど、ここもあなた方のおかげで、また平和な生活ができそうです。どうもありがとうございました",
+  "en": "But thanks to you, it looks like we can live in peace here again. Thank you so very much."
+ },
+ {
+  "id": "ST19C_v01",
+  "file": "ST19C",
+  "voice": 1,
+  "after": 0,
+  "speaker": "ギル",
+  "box": "event_lower",
+  "jp": "いやになぁ、騒がしいと思ったら、あなた方でしたか",
+  "en": "Oh my, such a racket. And here it was only you lot."
+ },
+ {
+  "id": "ST19C_v03",
+  "file": "ST19C",
+  "voice": 3,
+  "after": 1,
+  "speaker": "ギル",
+  "box": "event_lower",
+  "jp": "まあ、そんなもんです。まさかここが見つかるとは思いませんでしたよ",
+  "en": "Well, something like that. I never dreamed you'd find this place, you know."
+ },
+ {
+  "id": "ST19C_v05",
+  "file": "ST19C",
+  "voice": 5,
+  "after": 2,
+  "speaker": "ギル",
+  "box": "event_lower",
+  "jp": "それは無理な相談ですよ。やっと手に入れたんですからね。村人たちをしもべにしたところでもありますし",
+  "en": "Oh, I couldn't possibly. Not after all the trouble I took to get it.[k40][c]And I've just made the villagers my servants, too."
+ },
+ {
+  "id": "ST19C_v07",
+  "file": "ST19C",
+  "voice": 7,
+  "after": 3,
+  "speaker": "ギル",
+  "box": "event_lower",
+  "jp": "ウォルター？ああ、彼ですか！",
+  "en": "Walter? Ahh, him!"
+ },
+ {
+  "id": "ST19C_v08",
+  "file": "ST19C",
+  "voice": 8,
+  "after": 3,
+  "speaker": "ギル",
+  "box": "event_lower",
+  "jp": "体格がいいんでね、門番にさせましたが、やすやすと城に入れてしまうあたり、見かけ倒しだったようですな",
+  "en": "Such a fine build, so I made him my gatekeeper.[k40][c]But he let you stroll right in, so I suppose he was all show."
+ },
+ {
+  "id": "ST19C_v10",
+  "file": "ST19C",
+  "voice": 10,
+  "after": 4,
+  "speaker": "ギル",
+  "box": "event_lower",
+  "jp": "すぐに彼のもとに送ってやりますよ。すぐにね",
+  "en": "I'll send you to join him right away, dear. Right away."
+ },
+ {
+  "id": "ST19C_v12",
+  "file": "ST19C",
+  "voice": 12,
+  "after": 5,
+  "speaker": "ギル",
+  "box": "event_lower",
+  "jp": "魔王って、何？ザヴェルが？魔王？あなた方、本当に愉快だ。あんな奴を魔王だと思っていたとは！",
+  "en": "Demon King? What, Zavel? The Demon King? Oh, you people are a delight![k40][c]Fancy taking the likes of him for the Demon King!"
+ },
+ {
+  "id": "ST19C_v14",
+  "file": "ST19C",
+  "voice": 14,
+  "after": 6,
+  "speaker": "ギル",
+  "box": "event_lower",
+  "jp": "これは、おしゃべりが過ぎましたな。安心してください。あなたの剣で真の魔王を復活させてみせますから。そのためには、アーク殿下、死んでください",
+  "en": "Oh dear, I've said too much. Don't you worry, I'll revive the true Demon King with that sword of yours.[k40][c]So, Prince Arc, do be a dear and die."
+ },
+ {
+  "id": "ST19D_v01",
+  "file": "ST19D",
+  "voice": 1,
+  "after": 0,
+  "speaker": "ギル",
+  "box": "event_lower",
+  "jp": "弱い！",
+  "en": "Weak!"
+ },
+ {
+  "id": "ST19D_v02",
+  "file": "ST19D",
+  "voice": 2,
+  "after": 0,
+  "speaker": "ギル",
+  "box": "event_lower",
+  "jp": "弱すぎる。これで王になろうとは間違いですな",
+  "en": "Far too weak. You, a king? Oh, there must be some mistake."
+ },
+ {
+  "id": "ST19E_v01",
+  "file": "ST19E",
+  "voice": 1,
+  "after": 0,
+  "speaker": "ギル",
+  "box": "event_lower",
+  "jp": "なかなかやりますねぇ",
+  "en": "My, my, you're rather good."
+ },
+ {
+  "id": "ST19E_v04",
+  "file": "ST19E",
+  "voice": 4,
+  "after": 2,
+  "speaker": "ギル",
+  "box": "event_lower",
+  "jp": "ああ、これはこれは、エレノア様。お母様譲りの聡明さは失われてませんな",
+  "en": "Well, well, if it isn't Eleanor-sama. You still have your mother's keen wits, I see."
+ },
+ {
+  "id": "ST19E_v06",
+  "file": "ST19E",
+  "voice": 6,
+  "after": 3,
+  "speaker": "ギル",
+  "box": "event_lower",
+  "jp": "これはまた嫌われたもんですな",
+  "en": "Oh my, I do seem to be unpopular."
+ },
+ {
+  "id": "ST19E_v09",
+  "file": "ST19E",
+  "voice": 9,
+  "after": 5,
+  "speaker": "ギル",
+  "box": "event_lower",
+  "jp": "いやー、助かりましたよ。人間が私を浄化させるなんてことは、無理無理。でもね、さすがにこの状態で戦うわけにはいきません。今日のところは失礼いたします",
+  "en": "Phew, what a relief! A human purify me? Never, never![k40][c]Still, I can't very well fight in this state. I'll take my leave for today."
+ },
+ {
+  "id": "ST19E_v13",
+  "file": "ST19E",
+  "voice": 13,
+  "after": 8,
+  "speaker": "ギル",
+  "box": "event_lower",
+  "jp": "このままあなた方を地獄に送って差し上げます。これ以上邪魔されてはかないませんのでね",
+  "en": "I'm sending you all straight to hell. I can't have you getting in my way any more, you know."
+ },
+ {
+  "id": "ST19E_v15",
+  "file": "ST19E",
+  "voice": 15,
+  "after": 9,
+  "speaker": "ギル",
+  "box": "event_lower",
+  "jp": "もう遅いですよ。では、アーク殿下、ごきげんよう",
+  "en": "Oh, it's far too late. Farewell, then, Prince Arc."
+ },
+ {
+  "id": "ST20A_v01",
+  "file": "ST20A",
+  "voice": 1,
+  "after": 0,
+  "speaker": "ディヴァ",
+  "box": "event_lower",
+  "jp": "アーク",
+  "en": "\"Arc.\""
+ },
+ {
+  "id": "ST20A_v02",
+  "file": "ST20A",
+  "voice": 2,
+  "after": 0,
+  "speaker": "ディヴァ",
+  "box": "event_lower",
+  "jp": "起きろ",
+  "en": "\"Wake up.\""
+ },
+ {
+  "id": "ST20C_v04",
+  "file": "ST20C",
+  "voice": 4,
+  "after": 3,
+  "speaker": "雪の精霊",
+  "box": "event_lower",
+  "jp": "殺す",
+  "en": "Kill."
+ },
+ {
+  "id": "ST20C_v06",
+  "file": "ST20C",
+  "voice": 6,
+  "after": 4,
+  "speaker": "雪の精霊",
+  "box": "event_lower",
+  "jp": "殺す！",
+  "en": "I'll kill you!"
+ },
+ {
+  "id": "ST20S01_v01",
+  "file": "ST20S01",
+  "voice": 1,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "まだ雪が降るには早すぎます。一体どういうことなんでしょうか",
+  "en": "It's still too early for snow. What in the world is going on?"
+ },
+ {
+  "id": "ST20S02_v01",
+  "file": "ST20S02",
+  "voice": 1,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "子供たちは雪が降って喜んでいるようだが。ほれ、そこらに雪だるまだの雪うさぎだのを作ってるだろ",
+  "en": "The children seem happy about the snow, at least.[k40][c]Look, they're making snowmen and snow rabbits and what have you all over the place."
+ },
+ {
+  "id": "ST21S01_v01",
+  "file": "ST21S01",
+  "voice": 1,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "ここはその昔、ドラゴンの聖地だった。今では魔物と一緒にされとるが、昔は気高い生き物だったのじゃよ",
+  "en": "Long ago, this was a holy place of the dragons.[k40][c]They get lumped in with monsters now, but they were noble creatures once, I tell you."
+ },
+ {
+  "id": "ST21S01_v02",
+  "file": "ST21S01",
+  "voice": 2,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "この山のどこかに、そのドラゴンの魂が宿った武器があるそうじゃが、使う者を選ぶそうな",
+  "en": "Somewhere on this mountain, they say, is a weapon with the soul of a dragon in it.[k40][c]But it chooses who may use it, so I hear."
+ },
+ {
+  "id": "ST21S02_v01",
+  "file": "ST21S02",
+  "voice": 1,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "ほほほ、こういう雪で作った家を、かまくらというんじゃよ。中は意外と暖かいじゃろ。さあ、また何か欲しくなったら寄ってくれ",
+  "en": "Ho ho ho! A house made of snow like this is called a kamakura, you know.[k40][c]Warmer inside than you'd think, eh? Now, drop by again if you need anything else."
+ },
+ {
+  "id": "ST22B_v01",
+  "file": "ST22B",
+  "voice": 1,
+  "after": 0,
+  "speaker": "ギル",
+  "box": "event_lower",
+  "jp": "おや、来てしまったのね。ドラゴン・ロードあたりでくたばってくれることを期待してたんですけどね",
+  "en": "Oh my, you've come after all. And here I was, hoping you'd drop dead somewhere along the Dragon Road."
+ },
+ {
+  "id": "ST22B_v03",
+  "file": "ST22B",
+  "voice": 3,
+  "after": 1,
+  "speaker": "ギル",
+  "box": "event_lower",
+  "jp": "そうはいきませんよ。もうちょっとで復活の方法がわかるんですから。あなた方のお相手は、こいつが代わりにしますから",
+  "en": "Oh, I can't have that. I'm this close to learning how the revival is done.[k40][c]This fellow will be keeping you company in my place."
+ },
+ {
+  "id": "ST22B_v05",
+  "file": "ST22B",
+  "voice": 5,
+  "after": 2,
+  "speaker": "ギル",
+  "box": "event_lower",
+  "jp": "こいつと遊んでてください。できればここで命を落としてほしいもんですな",
+  "en": "Do play with him a while. And if you could manage to lose your lives here, I'd be so obliged."
+ },
+ {
+  "id": "ST22B_v09",
+  "file": "ST22B",
+  "voice": 9,
+  "after": 5,
+  "speaker": "ギル",
+  "box": "event_lower",
+  "jp": "あなた方が知る必要はありません。では私は失礼しますね。これでも結構忙しいんです",
+  "en": "Oh, that's nothing you need to know. Now, if you'll excuse me. I'm a rather busy man, believe it or not."
+ },
+ {
+  "id": "ST22S01_v01",
+  "file": "ST22S01",
+  "voice": 1,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "武器の中には、不思議な力があって、凄まじい威力を発揮するものがあるという",
+  "en": "Some weapons, it is said, hold a mysterious power and can strike with tremendous force."
+ },
+ {
+  "id": "ST22S01_v02",
+  "file": "ST22S01",
+  "voice": 2,
+  "after": 0,
+  "speaker": "店の人",
+  "box": "event_lower",
+  "jp": "だが、そういった武器は、使う方にもそれなりの力量を要求するだろう",
+  "en": "But a weapon like that will demand a good deal of skill from the one who wields it."
+ },
+ {
+  "id": "ST23B_v03",
+  "file": "ST23B",
+  "voice": 3,
+  "after": 2,
+  "speaker": "ギル",
+  "box": "event_lower",
+  "jp": "来ましたね、アーク殿下",
+  "en": "So you've come, Prince Arc."
+ },
+ {
+  "id": "ST23B_v05",
+  "file": "ST23B",
+  "voice": 5,
+  "after": 3,
+  "speaker": "ギル",
+  "box": "event_lower",
+  "jp": "それはどうですかね。私よりもね、最高のお相手を用意しましたよ",
+  "en": "Oh, has it, now? I've arranged a partner for you, the very finest. Far better than little me."
+ },
+ {
+  "id": "ST23B_v07",
+  "file": "ST23B",
+  "voice": 7,
+  "after": 4,
+  "speaker": "ギル",
+  "box": "event_lower",
+  "jp": "行ってみれば分かりますよ",
+  "en": "Go and see, and you'll find out."
+ },
+ {
+  "id": "ST23C_v03",
+  "file": "ST23C",
+  "voice": 3,
+  "after": 2,
+  "speaker": "ギル",
+  "box": "event_lower",
+  "jp": "もう少しで儀式が終わりますんでね。この方にもう一働きしてもらいましょう",
+  "en": "The ritual is so very nearly done, you see. So I'll have this lady do one more little job for me."
+ },
+ {
+  "id": "ST23D_v15",
+  "file": "ST23D",
+  "voice": 15,
+  "after": 10,
+  "speaker": "ギル",
+  "box": "event_lower",
+  "jp": "はいはいはいはいはい、親子の感動の対面は終わりましたかな",
+  "en": "Yes, yes, yes, yes, yes. Are we quite finished with the touching family reunion?"
+ },
+ {
+  "id": "ST23D_v17",
+  "file": "ST23D",
+  "voice": 17,
+  "after": 11,
+  "speaker": "ギル",
+  "box": "event_lower",
+  "jp": "その女王も最後まで役立たずでしたな",
+  "en": "That Queen was useless right to the very end, wasn't she?"
+ },
+ {
+  "id": "ST23D_v19",
+  "file": "ST23D",
+  "voice": 19,
+  "after": 12,
+  "speaker": "ギル",
+  "box": "event_lower",
+  "jp": "それこそ自業自得ですよ。自分の夫を殺すために、この城で儀式を行っていたというのに",
+  "en": "She brought it on herself, my dear. It was she who held rituals in this very castle, to kill her own husband."
+ },
+ {
+  "id": "ST23D_v21",
+  "file": "ST23D",
+  "voice": 21,
+  "after": 13,
+  "speaker": "ギル",
+  "box": "event_lower",
+  "jp": "そうですよ、アーク殿下。あなたの父君です",
+  "en": "That's right, Prince Arc. Your own father."
+ },
+ {
+  "id": "ST23D_v23",
+  "file": "ST23D",
+  "voice": 23,
+  "after": 14,
+  "speaker": "ギル",
+  "box": "event_lower",
+  "jp": "女王、あなたはもう必要ないわ。消えてください",
+  "en": "Queen, dear, I've no more need of you. Do vanish."
+ },
+ {
+  "id": "ST23D_v25",
+  "file": "ST23D",
+  "voice": 25,
+  "after": 15,
+  "speaker": "ギル",
+  "box": "event_lower",
+  "jp": "すぐ楽になりますよ。死の世界でゆっくりしてください",
+  "en": "It will all be over soon. Have a nice, long rest in the world of the dead."
+ },
+ {
+  "id": "ST23D_v27",
+  "file": "ST23D",
+  "voice": 27,
+  "after": 16,
+  "speaker": "ギル",
+  "box": "event_lower",
+  "jp": "あなた方もご招待しますよ",
+  "en": "Oh, you're all invited too."
+ },
+ {
+  "id": "ST23D_v30",
+  "file": "ST23D",
+  "voice": 30,
+  "after": 18,
+  "speaker": "ギル",
+  "box": "event_lower",
+  "jp": "あら！しまった！あら！あら！いつの間に！",
+  "en": "Oh! Oh, no! Oh my, oh my! When did she get hold of that!?"
+ },
+ {
+  "id": "ST23D_v32",
+  "file": "ST23D",
+  "voice": 32,
+  "after": 19,
+  "speaker": "ギル",
+  "box": "event_lower",
+  "jp": "おのれ！最後まで邪魔を！もう、こうしてくれるわ！",
+  "en": "Curse you! In my way to the bitter end! That does it, I'll finish you!"
+ },
+ {
+  "id": "ST23D_v35",
+  "file": "ST23D",
+  "voice": 35,
+  "after": 21,
+  "speaker": "ギル",
+  "box": "event_lower",
+  "jp": "ヒャーッヒャッヒャッヒャッ！苦しめ、苦しめ！次はあなた方の番ですよ。さあ、来ていただきましょう、私の魔界に！",
+  "en": "Hyaaa ha ha ha ha! Suffer, suffer! You people are next.[k40][c]Now then, do come along, into my very own Demon World!"
+ },
+ {
+  "id": "ST23D_v37",
+  "file": "ST23D",
+  "voice": 37,
+  "after": 22,
+  "speaker": "ギル",
+  "box": "event_lower",
+  "jp": "無理ですよ。私の力には逆らえません",
+  "en": "It's no use, dears. You can't resist my power."
+ },
+ {
+  "id": "ST24B_v06",
+  "file": "ST24B",
+  "voice": 6,
+  "after": 4,
+  "speaker": "ギル",
+  "box": "event_lower",
+  "jp": "その通り！そしてね、この騎士たちは、フェルサリアの剣でしか、とどめをさせませんのよ",
+  "en": "Quite right! And, you know, only the Sword of Felsaria can finish off these knights of mine."
+ },
+ {
+  "id": "ST24B_v08",
+  "file": "ST24B",
+  "voice": 8,
+  "after": 5,
+  "speaker": "ギル",
+  "box": "event_lower",
+  "jp": "ですからアーク殿、あなたはおとなしくしていてください",
+  "en": "And so, Arc-dono, I'll have you stay nice and quiet."
+ },
+ {
+  "id": "ST24B_v12",
+  "file": "ST24B",
+  "voice": 12,
+  "after": 8,
+  "speaker": "ギル",
+  "box": "event_lower",
+  "jp": "ここは私の作った魔界ですからね。でも残念ながら、命までは奪えないんですよ。まあ、フェルサリアの剣が使えなければ、皆さん死の世界にお連れできるんでしょうけど",
+  "en": "This is a Demon World of my own making, you see. Sadly, that alone won't let me take your lives.[k40][c]Still, if you can't use the Sword of Felsaria, I daresay I can take you all to the world of the dead."
+ },
+ {
+  "id": "ST24B_v14",
+  "file": "ST24B",
+  "voice": 14,
+  "after": 9,
+  "speaker": "ギル",
+  "box": "event_lower",
+  "jp": "安心してください。そのうち動けるようになりますよ。生きてればね",
+  "en": "Don't you worry. You'll be able to move again by and by. If you're alive, that is."
+ },
+ {
+  "id": "ST24C_v01",
+  "file": "ST24C",
+  "voice": 1,
+  "after": 0,
+  "speaker": "ギル",
+  "box": "event_lower",
+  "jp": "私としたことが、エレノア様のことをすっかり忘れてましたよ",
+  "en": "Silly me. I'd forgotten all about Eleanor-sama."
+ },
+ {
+  "id": "ST24C_v03",
+  "file": "ST24C",
+  "voice": 3,
+  "after": 1,
+  "speaker": "ギル",
+  "box": "event_lower",
+  "jp": "そうですよ。あら、知らなかった？",
+  "en": "That's right. Oh my, you didn't know?"
+ },
+ {
+  "id": "ST24C_v05",
+  "file": "ST24C",
+  "voice": 5,
+  "after": 2,
+  "speaker": "ギル",
+  "box": "event_lower",
+  "jp": "うるさいわね、ピーピーギャーギャーと。どうしてそう、あなた方は感傷的なんです？弱い者が死んでいくのは当たり前じゃないですか",
+  "en": "Oh, what a racket, all this squawking and squealing. Why must you people be so sentimental?[k40][c]The weak die. That's only natural, isn't it?"
+ },
+ {
+  "id": "ST24C_v07",
+  "file": "ST24C",
+  "voice": 7,
+  "after": 3,
+  "speaker": "ギル",
+  "box": "event_lower",
+  "jp": "それはできませんな。私には、魔界の王を復活させるという使命がありますの。このザヴェルの残していった黒い光を使ってね",
+  "en": "I'm afraid I can't do that. I have a mission, you see: to revive the king of the Demon World.[k40][c]With this black light that Zavel left behind."
+ },
+ {
+  "id": "ST24C_v10",
+  "file": "ST24C",
+  "voice": 10,
+  "after": 5,
+  "speaker": "ギル",
+  "box": "event_lower",
+  "jp": "正解！でもね、やっぱり二つ足りないんです。フェリオ殿の魂と、フェルサリアの剣の力がね",
+  "en": "Correct! But, you know, I'm still two things short.[k40][c]Ferio-dono's soul, and the power of the Sword of Felsaria."
+ },
+ {
+  "id": "ST24C_v12",
+  "file": "ST24C",
+  "voice": 12,
+  "after": 6,
+  "speaker": "ギル",
+  "box": "event_lower",
+  "jp": "それはどうですかな。前の戦いで、私にとどめをさせなかったではありませんか",
+  "en": "Oh, would you? As I recall, you couldn't finish me off in our last fight."
+ },
+ {
+  "id": "ST24D_v01",
+  "file": "ST24D",
+  "voice": 1,
+  "after": 0,
+  "speaker": "ギル",
+  "box": "event_lower",
+  "jp": "やっぱりね、無駄ですよ。私に勝てるなどと本当に思っていらっしゃったなら、笑っちゃうな",
+  "en": "You see? It's no use. If you really thought you could beat me, why, that's just too funny."
+ },
+ {
+  "id": "ST24D_v03",
+  "file": "ST24D",
+  "voice": 3,
+  "after": 1,
+  "speaker": "ギル",
+  "box": "event_lower",
+  "jp": "はい、死んでちょうだい",
+  "en": "All right, now be a dear and die."
+ },
+ {
+  "id": "ST24E_v02",
+  "file": "ST24E",
+  "voice": 2,
+  "after": 1,
+  "speaker": "ギル",
+  "box": "event_lower",
+  "jp": "あれ？そ、それは、ライトセプター！どうしてそんなものを！",
+  "en": "Hm? Th-that's the Light Scepter! What are you doing with a thing like that!?"
+ },
+ {
+  "id": "ST24E_v12",
+  "file": "ST24E",
+  "voice": 12,
+  "after": 10,
+  "speaker": "イマイラ",
+  "box": "event_lower",
+  "jp": "愚か者が",
+  "en": "You fool."
+ },
+ {
+  "id": "ST24E_v14",
+  "file": "ST24E",
+  "voice": 14,
+  "after": 11,
+  "speaker": "イマイラ",
+  "box": "event_lower",
+  "jp": "死ね！",
+  "en": "Die!"
+ },
+ {
+  "id": "ST24E_v18",
+  "file": "ST24E",
+  "voice": 18,
+  "after": 14,
+  "speaker": "イマイラ",
+  "box": "event_lower",
+  "jp": "まったく、ザヴェルといい、ギルといい、役に立たん。仕方あるまい。魔界の王イマイラが、自らお前たちを殺して、復活の足掛かりにしてやろう",
+  "en": "Really. First Zavel, now Gil. Useless, both of them. It can't be helped.[k40][c]I, Imaira, king of the Demon World, shall kill you myself and make you a foothold for my revival."
+ },
+ {
+  "id": "ST25A_v01",
+  "file": "ST25A",
+  "voice": 1,
+  "after": 0,
+  "speaker": "イマイラ",
+  "box": "event_lower",
+  "jp": "ここに来た人間は、お前たちが初めてだ。最初で最後だがな",
+  "en": "You are the first humans ever to come here. The first, and the last."
+ },
+ {
+  "id": "ST25A_v03",
+  "file": "ST25A",
+  "voice": 3,
+  "after": 1,
+  "speaker": "イマイラ",
+  "box": "event_lower",
+  "jp": "私に殺されるのだ。光栄に思えよ",
+  "en": "You are to be killed by me. Consider it an honor."
+ },
+ {
+  "id": "ST25A_v06",
+  "file": "ST25A",
+  "voice": 6,
+  "after": 3,
+  "speaker": "イマイラ",
+  "box": "event_lower",
+  "jp": "お前たちなど、私から見ればゴミに等しいのだぞ。まあいい、やってみるがいい",
+  "en": "To me, you are no better than refuse. No matter. Try, if you like."
+ },
+ {
+  "id": "ST25B_v01",
+  "file": "ST25B",
+  "voice": 1,
+  "after": 0,
+  "speaker": "イマイラ",
+  "box": "event_lower",
+  "jp": "虫ケラめ。暇つぶしにもならん",
+  "en": "Insects. You are not even a diversion."
+ },
+ {
+  "id": "ST25B_v03",
+  "file": "ST25B",
+  "voice": 3,
+  "after": 1,
+  "speaker": "イマイラ",
+  "box": "event_lower",
+  "jp": "目障りだ。死ね！",
+  "en": "You offend my eyes. Die!"
+ }
+]

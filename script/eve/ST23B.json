@@ -4,34 +4,34 @@
   "speaker": "エレノア",
   "box": "event_lower",
   "jp": "「ここよ！」",
-  "en": ""
+  "en": "In here!"
  },
  {
   "id": "ST23B_02",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「よーし！」",
-  "en": ""
+  "en": "All right!"
  },
  {
   "id": "ST23B_03",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「ギル！[k60]いよいよおまえの最後の時だ！」",
-  "en": ""
+  "en": "Gil! [k60]Your time has finally come!"
  },
  {
   "id": "ST23B_04",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「なんだと？[k80]誰だそれは」",
-  "en": ""
+  "en": "What? [k80]Who is it?"
  },
  {
   "id": "ST23B_05",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「よーし、[k40]みんな気をつけろ」",
-  "en": ""
+  "en": "All right. [k40]Everyone, be careful."
  }
 ]

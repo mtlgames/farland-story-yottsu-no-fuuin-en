@@ -4,48 +4,48 @@
   "speaker": "カイゼル",
   "box": "event_upper",
   "jp": "「ようこそ、[k30]我が安息の居城へ。[k70]我が名はカイゼル伯爵、[k60]この地を統括せし者」",
-  "en": ""
+  "en": "Welcome [k30]to my castle of repose. [k70]I am Count Kaiser, [k60]the ruler of these lands."
  },
  {
   "id": "ST16C_02",
   "speaker": "アリシア",
   "box": "event_lower",
   "jp": "「ヴァ、ヴァンパイア！？」",
-  "en": ""
+  "en": "V-Vampire!?"
  },
  {
   "id": "ST16C_03",
   "speaker": "カイゼル",
   "box": "event_upper",
   "jp": "「いかにも」",
-  "en": ""
+  "en": "Indeed I am."
  },
  {
   "id": "ST16C_04",
   "speaker": "ディーノ",
   "box": "event_lower",
   "jp": "「バカな。[k40]魔物は全て退治したはずなのに・・・」",
-  "en": ""
+  "en": "No way. [k40]We wiped out all the monsters..."
  },
  {
   "id": "ST16C_05",
   "speaker": "カイゼル",
   "box": "event_upper",
   "jp": "「あれで終わりだと思ったんですか？」",
-  "en": ""
+  "en": "Did you believe that was the end of it?"
  },
  {
   "id": "ST16C_06",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「なんだと！[k50]どう言う意味だ！」",
-  "en": ""
+  "en": "What! [k50]What do you mean!"
  },
  {
   "id": "ST16C_07",
   "speaker": "カイゼル",
   "box": "event_upper",
   "jp": "「ふふ、[k60]あなたがたが知る必要はありませんよ。[k120]ここで死ぬんですからね！」",
-  "en": ""
+  "en": "Heh heh, [k60]you have no need to know. [k120]For you are going to die here!"
  }
 ]

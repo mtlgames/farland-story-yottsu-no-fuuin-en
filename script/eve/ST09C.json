@@ -4,13 +4,13 @@
   "speaker": "メル",
   "box": "event_upper",
   "jp": "「この先にぃ、[k20]フェリオさまがぁ、[k40]捕まっているかもしれませぇん！」",
-  "en": ""
+  "en": "Ferio-samaaa [k20]might be locked up [k40]just aheeead!"
  },
  {
   "id": "ST09C_02",
   "speaker": "ランティア",
   "box": "event_upper",
   "jp": "「その前にこいつを倒さなくちゃならないわけだ」",
-  "en": ""
+  "en": "But first we have to beat this one, I take it."
  }
 ]

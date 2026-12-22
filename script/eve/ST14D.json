@@ -4,146 +4,146 @@
   "speaker": "ドカティ",
   "box": "event_lower",
   "jp": "「やっと王が城に戻って参りましたな」",
-  "en": ""
+  "en": "At last, the King has come home to his castle!"
  },
  {
   "id": "ST14D_02",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「やめて下さいよ。[k50]ボクが王だなんて、[k35]まだ信じられないんですから」",
-  "en": ""
+  "en": "Oh, please don't. [k50]Me, a king? [k35]I still can't believe it."
  },
  {
   "id": "ST14D_03",
   "speaker": "フェリオ",
   "box": "event_lower",
   "jp": "「もう。[k50]まだそんなこと言ってるのですか？[k65]戴冠式まで一週間もないのに」",
-  "en": ""
+  "en": "Honestly! [k50]Are you still saying that? [k65]Your coronation's less than a week away!"
  },
  {
   "id": "ST14D_04",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「あぁ、そうだったね」",
-  "en": ""
+  "en": "Ah, right. So it is."
  },
  {
   "id": "ST14D_05",
   "speaker": "ドカティ",
   "box": "event_lower",
   "jp": "「なんだ、[k50]もうフェリオ殿に頭が上がらんのですか？」",
-  "en": ""
+  "en": "What's this, [k50]under Ferio-dono's thumb already, eh?"
  },
  {
   "id": "ST14D_06",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「ドカティ！」",
-  "en": ""
+  "en": "Dokati!"
  },
  {
   "id": "ST14D_07",
   "speaker": "フェリオ",
   "box": "event_lower",
   "jp": "「ドカティさん！」",
-  "en": ""
+  "en": "Dokati-san!"
  },
  {
   "id": "ST14D_08",
   "speaker": "ドカティ",
   "box": "event_lower",
   "jp": "「ははは！[k120]戴冠式の次は結婚式ですな」",
-  "en": ""
+  "en": "Ha ha ha! [k120]After the coronation comes the wedding, I tell you!"
  },
  {
   "id": "ST14D_09",
   "speaker": "フェリオ",
   "box": "event_lower",
   "jp": "「もう・・・」",
-  "en": ""
+  "en": "Honestly..."
  },
  {
   "id": "ST14D_10",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「なんだ今のは！」",
-  "en": ""
+  "en": "What was that!?"
  },
  {
   "id": "ST14D_11",
   "speaker": "ドカティ",
   "box": "event_lower",
   "jp": "「なんと！」",
-  "en": ""
+  "en": "By my beard!"
  },
  {
   "id": "ST14D_12",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「すぐに騎士をやれ！[k50]ボクもすぐに行く！」",
-  "en": ""
+  "en": "Send the knights, now! [k50]I'll be right there!"
  },
  {
   "id": "ST14D_13",
   "speaker": "エレノア",
   "box": "event_upper",
   "jp": "「あたしも行くわ」",
-  "en": ""
+  "en": "I'm going too."
  },
  {
   "id": "ST14D_14",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「でも[k30]キミはケガが治ってないだろう」",
-  "en": ""
+  "en": "But [k30]your wounds haven't healed yet."
  },
  {
   "id": "ST14D_15",
   "speaker": "エレノア",
   "box": "event_upper",
   "jp": "「もう平気よ」",
-  "en": ""
+  "en": "I'm fine now."
  },
  {
   "id": "ST14D_16",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「でも・・・」",
-  "en": ""
+  "en": "But..."
  },
  {
   "id": "ST14D_17",
   "speaker": "エレノア",
   "box": "event_upper",
   "jp": "「あたしがまた魔物の味方になると思うの？」",
-  "en": ""
+  "en": "What, you think I'll side with the monsters again?"
  },
  {
   "id": "ST14D_18",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「そんなことはないよ」",
-  "en": ""
+  "en": "No, of course not."
  },
  {
   "id": "ST14D_19",
   "speaker": "エレノア",
   "box": "event_upper",
   "jp": "「なら戦わせて。[k50]おにいさまたちの味方だってことを証明するだけよ」",
-  "en": ""
+  "en": "Then let me fight. [k50]I only want to prove I'm with you and the others, Brother."
  },
  {
   "id": "ST14D_20",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「わかった・・・。[k50]でも、くれぐれも気をつけて」",
-  "en": ""
+  "en": "All right... [k50]But please, be very careful."
  },
  {
   "id": "ST14D_21",
   "speaker": "エレノア",
   "box": "event_upper",
   "jp": "「はい・・・」",
-  "en": ""
+  "en": "I will..."
  }
 ]

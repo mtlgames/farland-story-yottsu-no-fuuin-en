@@ -4,83 +4,83 @@
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「強かった・・・。[k50]あれで影なのか？」",
-  "en": ""
+  "en": "He was strong... [k50]And that was a shadow?"
  },
  {
   "id": "ST09I_02",
   "speaker": "パミラ",
   "box": "event_lower",
   "jp": "「本体はもっと強いんでしょうかの？」",
-  "en": ""
+  "en": "Would the real one be stronger still, if I may ask?"
  },
  {
   "id": "ST09I_03",
   "speaker": "ランティア",
   "box": "event_upper",
   "jp": "「だったら、[k30]もっと鍛えねばな・・・」",
-  "en": ""
+  "en": "Then [k30]we'll just have to train harder..."
  },
  {
   "id": "ST09I_04",
   "speaker": "アリーナ",
   "box": "event_lower",
   "jp": "「ごめんなさい・・・。[k50]わたしがもっとしっかりしてれば、[k50]盗まれたりなんか」",
-  "en": ""
+  "en": "I'm sorry... [k50]If I'd only been more careful, [k50]it wouldn't have been stolen..."
  },
  {
   "id": "ST09I_05",
   "speaker": "ドカティ",
   "box": "event_upper",
   "jp": "「過ぎたことは仕方がない。[k90][c]しかし、[k20]こうなったからには最後の鍵を一刻も早く取りに行かねばならんな」",
-  "en": ""
+  "en": "What's done is done, lass.[k90][c]But [k20]now we must go and get the last key, and not a moment to lose."
  },
  {
   "id": "ST09I_06",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「最後の鍵・・・」",
-  "en": ""
+  "en": "The last key..."
  },
  {
   "id": "ST09I_07",
   "speaker": "ドカティ",
   "box": "event_upper",
   "jp": "「そう。[k50]４つの鍵の内でもっとも重要な鍵、[k100][c]ドワーフ族に預けられた『フェルサリアの剣』だ」",
-  "en": ""
+  "en": "That's right. [k50]The most important of all four,[k100][c]the one entrusted to the Dwarves: the Sword of Felsaria."
  },
  {
   "id": "ST09I_08",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「聖なる剣・・・[k60]伝説の聖剣ですね？」",
-  "en": ""
+  "en": "The sacred sword... [k60]You mean the legendary Holy Sword?"
  },
  {
   "id": "ST09I_09",
   "speaker": "ランティア",
   "box": "event_upper",
   "jp": "「そうだ。[k50]そして、[k30]その剣を扱えるのはおまえしかいない・・・」",
-  "en": ""
+  "en": "Yes. [k50]And [k30]you're the only one who can wield that sword..."
  },
  {
   "id": "ST09I_10",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「ボクが、[k60]どうして？」",
-  "en": ""
+  "en": "Me? [k60]But why?"
  },
  {
   "id": "ST09I_11",
   "speaker": "ドカティ",
   "box": "event_upper",
   "jp": "「時が来たら教えよう・・・」",
-  "en": ""
+  "en": "When the time comes, I'll tell you, lad..."
  },
  {
   "id": "ST09I_12",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「はぁ？」",
-  "en": ""
+  "en": "Huh?"
  }
 ]

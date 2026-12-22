@@ -4,97 +4,97 @@
   "speaker": "メガデス",
   "box": "event_upper",
   "jp": "[w5]「ついにここまで来たか」",
-  "en": ""
+  "en": "[w5]So, you have come this far at last."
  },
  {
   "id": "ST03C_02",
   "speaker": "ランティア",
   "box": "event_upper",
   "jp": "[w5]「貴様！まさか・・・メガデス！」",
-  "en": ""
+  "en": "[w5]You! It can't be... Megades!"
  },
  {
   "id": "ST03C_03",
   "speaker": "メガデス",
   "box": "event_upper",
   "jp": "「いかにも。[k20]お久し振りです。[k30]ドカティ団長、ランティア団長」",
-  "en": ""
+  "en": "The very same. [k20]It has been a long time, [k30]Captain Dokati, Captain Lantia."
  },
  {
   "id": "ST03C_04",
   "speaker": "ランティア",
   "box": "event_upper",
   "jp": "「なぜだ！[k30]なぜ貴様が魔物などに！」",
-  "en": ""
+  "en": "Why!? [k30]Why would you become a monster!?"
  },
  {
   "id": "ST03C_05",
   "speaker": "メガデス",
   "box": "event_upper",
   "jp": "「力ですよ。[k30]魔物になれば力がもらえるんです」",
-  "en": ""
+  "en": "For power, of course. [k30]Become a monster, and power is given to you."
  },
  {
   "id": "ST03C_06",
   "speaker": "ドカティ",
   "box": "event_upper",
   "jp": "「・・・なんてことだ。騎士の誇りはどうした・・」",
-  "en": ""
+  "en": "...How could you. What became of your pride as a knight?"
  },
  {
   "id": "ST03C_07",
   "speaker": "メガデス",
   "box": "event_upper",
   "jp": "「誇り？[k70][w20]ハハハ、[k10][w8]そんなものが役に立ちますか？[k30][c]　それにあなたたちだって逃げ出したじゃありませんか。[k50][c][w6]　王国が乱されたあの日に」",
-  "en": ""
+  "en": "Pride? [k70][w20]Ha ha ha, [k10][w8]what good is that to anyone?[k30][c]Besides, you two ran away yourselves, did you not?[k50][c][w6]On the day the kingdom was thrown into chaos."
  },
  {
   "id": "ST03C_08",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「え！」",
-  "en": ""
+  "en": "What!?"
  },
  {
   "id": "ST03C_09",
   "speaker": "ドカティ",
   "box": "event_upper",
   "jp": "「それは・・・」",
-  "en": ""
+  "en": "That was..."
  },
  {
   "id": "ST03C_10",
   "speaker": "メガデス",
   "box": "event_upper",
   "jp": "「卑怯者に[k30]騎士の誇りなどと言われたくありませんな」",
-  "en": ""
+  "en": "I will not be lectured [k30]on knightly pride by cowards."
  },
  {
   "id": "ST03C_11",
   "speaker": "ランティア",
   "box": "event_upper",
   "jp": "「だまれ！[k20]貴様の邪心と一緒にするな！[k85][c]ドカティがどれだけ悩んだか貴様は知るまい！」",
-  "en": ""
+  "en": "Silence! [k20]Don't compare us to a black heart like yours![k85][c]You have no idea how much Dokati agonized over it!"
  },
  {
   "id": "ST03C_12",
   "speaker": "メガデス",
   "box": "event_upper",
   "jp": "[w5]「えぇ知りませんとも。[k40]でもね、そんなことはどうでもいいんですよ。[k90][c]あなたたちを倒すのがわたしの使命なんですから」",
-  "en": ""
+  "en": "[w5]Indeed, I have none. [k40]But you see, it hardly matters.[k90][c]My mission is simply to destroy you, my dear captains."
  },
  {
   "id": "ST03C_13",
   "speaker": "ランティア",
   "box": "event_upper",
   "jp": "「やってみろ。[k30]貴様に剣の使い方を教えたのはわたしだ」",
-  "en": ""
+  "en": "Go ahead and try. [k30]I'm the one who taught you how to use a sword."
  },
  {
   "id": "ST03C_14",
   "speaker": "メガデス",
   "box": "event_upper",
   "jp": "「フフ、[k45]魔界の力を手にしたんですよ、わたしは」",
-  "en": ""
+  "en": "Heh heh. [k45]But now I hold the power of the Demon World, you see."
  }
 ]

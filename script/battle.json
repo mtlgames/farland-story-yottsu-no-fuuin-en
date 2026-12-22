@@ -7,7 +7,7 @@
   ],
   "box": "attack",
   "jp": "\n  ヒールを唱えた！",
-  "en": ""
+  "en": "\n[_][_]Heal!"
  },
  {
   "id": "atk_BARD_0000",
@@ -19,7 +19,7 @@
   ],
   "box": "attack",
   "jp": "クラッシュビート",
-  "en": ""
+  "en": "\n[_][_]Crash Beat!"
  },
  {
   "id": "atk_BARD_0014",
@@ -31,7 +31,7 @@
   ],
   "box": "attack",
   "jp": "励ましの歌",
-  "en": ""
+  "en": "\n[_][_]Song of Courage!"
  },
  {
   "id": "atk_BARD_0020",
@@ -43,7 +43,7 @@
   ],
   "box": "attack",
   "jp": "ビブラート",
-  "en": ""
+  "en": "\n[_][_]Vibrato!"
  },
  {
   "id": "atk_BISHO_0004",
@@ -53,7 +53,7 @@
   ],
   "box": "attack",
   "jp": "\n  神の加護を唱えた！",
-  "en": ""
+  "en": "\n[_][_]Divine Protection!"
  },
  {
   "id": "atk_BISHO_001c",
@@ -63,7 +63,7 @@
   ],
   "box": "attack",
   "jp": "\n  リザレクトを唱えた！",
-  "en": ""
+  "en": "\n[_][_]Resurrect!"
  },
  {
   "id": "atk_BKNIG_0004",
@@ -73,7 +73,7 @@
   ],
   "box": "attack",
   "jp": "ブラックウェイブ",
-  "en": ""
+  "en": "\n[_][_]Black Wave!"
  },
  {
   "id": "atk_CTHUL_0000",
@@ -83,7 +83,7 @@
   ],
   "box": "attack",
   "jp": "\n  ヒートブリザードを唱えた！",
-  "en": ""
+  "en": "\n[_][_]Heat Blizzard!"
  },
  {
   "id": "atk_CTHUL_0020",
@@ -93,7 +93,7 @@
   ],
   "box": "attack",
   "jp": "\n  地を打つ鉄拳！",
-  "en": ""
+  "en": "\n[_][_]Earth-Pounding Fist!"
  },
  {
   "id": "atk_CTHUL_0034",
@@ -103,7 +103,7 @@
   ],
   "box": "attack",
   "jp": "\n  デスブレイドを唱えた！",
-  "en": ""
+  "en": "\n[_][_]Death Blade!"
  },
  {
   "id": "atk_DEMON_0004",
@@ -113,7 +113,7 @@
   ],
   "box": "attack",
   "jp": "カオスアタック",
-  "en": ""
+  "en": "\n[_][_]Chaos Attack!"
  },
  {
   "id": "atk_ELEME_0004",
@@ -125,7 +125,7 @@
   ],
   "box": "attack",
   "jp": "\n  タイタンの召喚",
-  "en": ""
+  "en": "\n[_][_]Titan is summoned!"
  },
  {
   "id": "atk_ELEME_0018",
@@ -137,7 +137,7 @@
   ],
   "box": "attack",
   "jp": "\n  ジンの召喚",
-  "en": ""
+  "en": "\n[_][_]Djinn is summoned!"
  },
  {
   "id": "atk_ELEME_0028",
@@ -149,7 +149,7 @@
   ],
   "box": "attack",
   "jp": "\n  フリッガの召喚",
-  "en": ""
+  "en": "\n[_][_]Frigga is summoned!"
  },
  {
   "id": "atk_ELEME_003c",
@@ -161,7 +161,7 @@
   ],
   "box": "attack",
   "jp": "\n  イフリートの召喚",
-  "en": ""
+  "en": "\n[_][_]Ifrit is summoned!"
  },
  {
   "id": "atk_FALIY_0004",
@@ -171,7 +171,7 @@
   ],
   "box": "attack",
   "jp": "\n  キュアを唱えた！",
-  "en": ""
+  "en": "\n[_][_]Cure!"
  },
  {
   "id": "atk_GIRU_0000",
@@ -181,7 +181,7 @@
   ],
   "box": "attack",
   "jp": "\n  カースを唱えた",
-  "en": ""
+  "en": "\n[_][_]Curse!"
  },
  {
   "id": "atk_GIRU_0014",
@@ -191,7 +191,7 @@
   ],
   "box": "attack",
   "jp": "\n  ブラックフォグを唱えた！",
-  "en": ""
+  "en": "\n[_][_]Black Fog!"
  },
  {
   "id": "atk_HARPY_16a4",
@@ -201,7 +201,7 @@
   ],
   "box": "attack",
   "jp": "赤い羽根",
-  "en": ""
+  "en": "\n[_][_]Red Feather!"
  },
  {
   "id": "atk_MAGIC_001c",
@@ -217,7 +217,7 @@
   ],
   "box": "attack",
   "jp": "ファイアーボール",
-  "en": ""
+  "en": "\n[_][_]Fireball!"
  },
  {
   "id": "atk_MAGIC_0030",
@@ -235,7 +235,7 @@
   ],
   "box": "attack",
   "jp": "フリーズエッジ",
-  "en": ""
+  "en": "\n[_][_]Freeze Edge!"
  },
  {
   "id": "atk_MEIJI_0054",
@@ -251,7 +251,7 @@
   ],
   "box": "attack",
   "jp": "サンダージャベリン",
-  "en": ""
+  "en": "\n[_][_]Thunder Javelin!"
  },
  {
   "id": "atk_MEIJI_0068",
@@ -261,7 +261,7 @@
   ],
   "box": "attack",
   "jp": "\n  スターゲートを唱えた！",
-  "en": ""
+  "en": "\n[_][_]Star Gate!"
  },
  {
   "id": "atk_MEIJI_0084",
@@ -275,7 +275,7 @@
   ],
   "box": "attack",
   "jp": "\n  フレアストームを唱えた！",
-  "en": ""
+  "en": "\n[_][_]Flare Storm!"
  },
  {
   "id": "atk_MEIJI_00a0",
@@ -285,7 +285,7 @@
   ],
   "box": "attack",
   "jp": "\n  プラネットレイを唱えた！",
-  "en": ""
+  "en": "\n[_][_]Planet Ray!"
  },
  {
   "id": "atk_PRIES_0004",
@@ -295,7 +295,7 @@
   ],
   "box": "attack",
   "jp": "\n  神への祈り！",
-  "en": ""
+  "en": "\n[_][_]Prayer to the Gods!"
  },
  {
   "id": "atk_PRIES_0014",
@@ -305,7 +305,7 @@
   ],
   "box": "attack",
   "jp": "\n  リカヴァーを唱えた！",
-  "en": ""
+  "en": "\n[_][_]Recover!"
  },
  {
   "id": "atk_QUEEN_0000",
@@ -315,7 +315,7 @@
   ],
   "box": "attack",
   "jp": "\n  カースドバレットを唱えた",
-  "en": ""
+  "en": "\n[_][_]Cursed Bullet!"
  },
  {
   "id": "atk_QUEEN_001c",
@@ -325,7 +325,7 @@
   ],
   "box": "attack",
   "jp": "\n  ダークダンサーを唱えた！",
-  "en": ""
+  "en": "\n[_][_]Dark Dancer!"
  },
  {
   "id": "atk_QUEEN_1ce0",
@@ -335,7 +335,7 @@
   ],
   "box": "attack",
   "jp": "連れさる手",
-  "en": ""
+  "en": "\n[_][_]Abducting Hand!"
  },
  {
   "id": "atk_SACCU_0004",
@@ -345,7 +345,7 @@
   ],
   "box": "attack",
   "jp": "\n  魅惑のキッス",
-  "en": ""
+  "en": "\n[_][_]Alluring Kiss!"
  },
  {
   "id": "atk_SATAN_0000",
@@ -355,7 +355,7 @@
   ],
   "box": "attack",
   "jp": "\n  ヘルファイアーを唱えた！",
-  "en": ""
+  "en": "\n[_][_]Hellfire!"
  },
  {
   "id": "atk_SATAN_001c",
@@ -365,7 +365,7 @@
   ],
   "box": "attack",
   "jp": "\n  ドラゴンダンスを唱えた！",
-  "en": ""
+  "en": "\n[_][_]Dragon Dance!"
  },
  {
   "id": "atk_SATAN_0038",
@@ -375,7 +375,7 @@
   ],
   "box": "attack",
   "jp": "\n  レーザーメスを唱えた！",
-  "en": ""
+  "en": "\n[_][_]Laser Scalpel!"
  },
  {
   "id": "atk_VALKY_0020",
@@ -385,7 +385,7 @@
   ],
   "box": "attack",
   "jp": "\n  戦乙女の召喚",
-  "en": ""
+  "en": "\n[_][_]A Valkyrie is summoned!"
  },
  {
   "id": "atk_VALKY_0030",
@@ -395,7 +395,7 @@
   ],
   "box": "attack",
   "jp": "\n  雷竜の召喚",
-  "en": ""
+  "en": "\n[_][_]The Thunder Dragon is summoned!"
  },
  {
   "id": "atk_WILL_007c",
@@ -405,7 +405,7 @@
   ],
   "box": "attack",
   "jp": "ライトニングボルト",
-  "en": ""
+  "en": "\n[_][_]Lightning Bolt!"
  },
  {
   "id": "atk_WILL_00c0",
@@ -415,7 +415,7 @@
   ],
   "box": "attack",
   "jp": "\n  エレックバーンを唱えた！",
-  "en": ""
+  "en": "\n[_][_]Electric Burn!"
  },
  {
   "id": "atk_WIZAR_0054",
@@ -425,7 +425,7 @@
   ],
   "box": "attack",
   "jp": "フレイムバード",
-  "en": ""
+  "en": "\n[_][_]Flame Bird!"
  },
  {
   "id": "atk_WIZAR_0064",
@@ -435,7 +435,7 @@
   ],
   "box": "attack",
   "jp": "\n  フレアソウルを唱えた！",
-  "en": ""
+  "en": "\n[_][_]Flare Soul!"
  },
  {
   "id": "atk_YUKIO_0000",
@@ -445,7 +445,7 @@
   ],
   "box": "attack",
   "jp": "\n  雪の精霊を呼んだ",
-  "en": ""
+  "en": "\n[_][_]The snow spirits come!"
  },
  {
   "id": "atk_YUKIO_0014",
@@ -455,6 +455,6 @@
   ],
   "box": "attack",
   "jp": "\n  「雪だるまさーん！」",
-  "en": ""
+  "en": "\n[_][_]\"Snooowman!\""
  }
 ]

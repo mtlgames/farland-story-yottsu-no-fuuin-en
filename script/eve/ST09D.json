@@ -4,48 +4,48 @@
   "speaker": "少女 (エレノア)",
   "box": "event_lower",
   "jp": "「たすけてー」",
-  "en": ""
+  "en": "Heeelp!"
  },
  {
   "id": "ST09D_02",
   "speaker": "アリーナ",
   "box": "event_upper",
   "jp": "「安心して、[k30]もうだいじょうぶよ」",
-  "en": ""
+  "en": "Don't worry, [k30]you're safe now!"
  },
  {
   "id": "ST09D_03",
   "speaker": "少女 (エレノア)",
   "box": "event_lower",
   "jp": "「はい、[k30]ありがとうございます」",
-  "en": ""
+  "en": "Yes. [k30]Thank you very much."
  },
  {
   "id": "ST09D_04",
   "speaker": "ディーノ",
   "box": "event_upper",
   "jp": "「どうしてこんなところにいるんだい？」",
-  "en": ""
+  "en": "What are you doing in a place like this?"
  },
  {
   "id": "ST09D_05",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「そんなことよりフェリオは！？」",
-  "en": ""
+  "en": "Never mind that, where's Ferio!?"
  },
  {
   "id": "ST09D_06",
   "speaker": "少女 (エレノア)",
   "box": "event_lower",
   "jp": "「司教さまならこの先にいました」",
-  "en": ""
+  "en": "If you mean Bishop-sama, she was just up ahead."
  },
  {
   "id": "ST09D_07",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「そこだ！」",
-  "en": ""
+  "en": "That's where she is!"
  }
 ]

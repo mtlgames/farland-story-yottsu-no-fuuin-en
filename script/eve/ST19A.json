@@ -4,20 +4,20 @@
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「なんて不気味な城だろう・・・」",
-  "en": ""
+  "en": "What an eerie castle..."
  },
  {
   "id": "ST19A_02",
   "speaker": "ディーノ",
   "box": "event_upper",
   "jp": "「でも敵は少なそうだな」",
-  "en": ""
+  "en": "Doesn't look like many enemies, though."
  },
  {
   "id": "ST19A_03",
   "speaker": "エレノア",
   "box": "event_upper",
   "jp": "「そうでもないわよ・・・[k70]敵の気配がかなりあるもの。[k95][c]見た目の数だけじゃなさそうね」",
-  "en": ""
+  "en": "I wouldn't say that... [k70]I sense quite a lot of them.[k95][c]There's more here than meets the eye."
  }
 ]

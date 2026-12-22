@@ -4,20 +4,20 @@
   "speaker": "アリーナ",
   "box": "event_upper",
   "jp": "「この先の港町に行けば船があるはずよ」",
-  "en": ""
+  "en": "There's a port town up ahead. We should find a ship there!"
  },
  {
   "id": "ST07A_02",
   "speaker": "ゴダール",
   "box": "event_upper",
   "jp": "「ふーむ・・・[k50]しかし、[k30]なんとなく妙ですな・・・」",
-  "en": ""
+  "en": "Hmm... [k50]And yet, [k30]something seems a trifle odd, I daresay..."
  },
  {
   "id": "ST07A_03",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「そうですね・・・[k90]なんとなく、静かすぎる・・・」",
-  "en": ""
+  "en": "You're right... [k90]It's somehow too quiet..."
  }
 ]

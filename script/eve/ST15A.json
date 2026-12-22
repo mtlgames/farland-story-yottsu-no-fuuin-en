@@ -4,139 +4,139 @@
   "speaker": "ドカティ",
   "box": "event_upper",
   "jp": "「村が襲われている！」",
-  "en": ""
+  "en": "The village is under attack!"
  },
  {
   "id": "ST15A_02",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「なんてことだ。[k50]魔物は全部いなくなったはずなのに」",
-  "en": ""
+  "en": "This is awful. [k50]The monsters were supposed to be all gone."
  },
  {
   "id": "ST15A_03",
   "speaker": "ウィル",
   "box": "event_upper",
   "jp": "「かと言って、回り道をしている時間はない」",
-  "en": ""
+  "en": "That said, we have no time to go around it, I'm afraid."
  },
  {
   "id": "ST15A_04",
   "speaker": "フェリオ",
   "box": "event_upper",
   "jp": "「ハァ、ハァ・・・[k100]やっと追いつきました」",
-  "en": ""
+  "en": "Huff, huff... [k100]I finally caught up with you."
  },
  {
   "id": "ST15A_05",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「フェリオ！",
-  "en": ""
+  "en": "Ferio!"
  },
  {
   "id": "ST15A_06",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "どうしてここに！？」",
-  "en": ""
+  "en": "What are you doing here!?"
  },
  {
   "id": "ST15A_07",
   "speaker": "フェリオ",
   "box": "event_lower",
   "jp": "「わたしを置いて行くなんて、ひどいじゃありませんか」",
-  "en": ""
+  "en": "Leaving me behind like that! Don't you think that's cruel?"
  },
  {
   "id": "ST15A_08",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「危険すぎる。[k50]まだ敵の正体すらわかっていないというのに！」",
-  "en": ""
+  "en": "It's too dangerous. [k50]We don't even know who the enemy is yet!"
  },
  {
   "id": "ST15A_09",
   "speaker": "フェリオ",
   "box": "event_lower",
   "jp": "「それなら、なおさらわたしが必要でしょう！」",
-  "en": ""
+  "en": "Then you need me all the more, don't you!"
  },
  {
   "id": "ST15A_10",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「強情っ張り！」",
-  "en": ""
+  "en": "You're so stubborn!"
  },
  {
   "id": "ST15A_11",
   "speaker": "フェリオ",
   "box": "event_lower",
   "jp": "「わからずや！」",
-  "en": ""
+  "en": "You're so thickheaded!"
  },
  {
   "id": "ST15A_12",
   "speaker": "ドカティ",
   "box": "event_lower",
   "jp": "「ウワハハハッ！！[k90]いいですのう恋人同士は」",
-  "en": ""
+  "en": "Wahahaha!! [k90]Ah, sweethearts! A fine thing, eh?"
  },
  {
   "id": "ST15A_13",
   "speaker": "ゴダール",
   "box": "event_upper",
   "jp": "「まったく。[k60]若い頃を思い出しますわい」",
-  "en": ""
+  "en": "Quite so. [k60]Takes me back to my own youth, I daresay."
  },
  {
   "id": "ST15A_14",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「そ、そんなんじゃなくて・・・」",
-  "en": ""
+  "en": "I-it's not like that..."
  },
  {
   "id": "ST15A_15",
   "speaker": "エレノア",
   "box": "event_lower",
   "jp": "「要はお互いに心配なんでしょう？[k60]お兄さまもスミにおけないんだから」",
-  "en": ""
+  "en": "You're just worried about each other, aren't you? [k60]Brother, you sly thing."
  },
  {
   "id": "ST15A_16",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「エレノアまで」",
-  "en": ""
+  "en": "Not you too, Eleanor..."
  },
  {
   "id": "ST15A_17",
   "speaker": "フェリオ",
   "box": "event_lower",
   "jp": "「その・・・あの・・・」",
-  "en": ""
+  "en": "Um... well..."
  },
  {
   "id": "ST15A_18",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「しょうがないな・・・[k90]でも、危なくなったら逃げるんだぞ」",
-  "en": ""
+  "en": "Oh, all right... [k90]But if it gets dangerous, you run, okay?"
  },
  {
   "id": "ST15A_19",
   "speaker": "フェリオ",
   "box": "event_lower",
   "jp": "「はい！」",
-  "en": ""
+  "en": "Yes!"
  },
  {
   "id": "ST15A_20",
   "speaker": "ドカティ",
   "box": "event_lower",
   "jp": "「やれやれ・・・」",
-  "en": ""
+  "en": "Good grief..."
  }
 ]

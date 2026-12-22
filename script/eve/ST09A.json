@@ -4,34 +4,34 @@
   "speaker": "ドカティ",
   "box": "event_upper",
   "jp": "「なんじゃあの城は？」",
-  "en": ""
+  "en": "What in blazes is that castle?"
  },
  {
   "id": "ST09A_02",
   "speaker": "ランティア",
   "box": "event_upper",
   "jp": "「あからさまに怪しいな」",
-  "en": ""
+  "en": "Well, that's blatantly suspicious."
  },
  {
   "id": "ST09A_03",
   "speaker": "アリーナ",
   "box": "event_upper",
   "jp": "「入ってみればいいじゃない」",
-  "en": ""
+  "en": "Why don't we just go in and see?"
  },
  {
   "id": "ST09A_04",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「大胆だな、[k30]アリーナは。[k90][c]",
-  "en": ""
+  "en": "You're a bold one, [k30]Alina.[k90][c]"
  },
  {
   "id": "ST09A_05",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "でも、[k30]それが一番確実だ」",
-  "en": ""
+  "en": "But [k30]that is the surest way."
  }
 ]

@@ -4,90 +4,90 @@
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「アリーナ！[k55]それに、[k30]パミラまで！」",
-  "en": ""
+  "en": "Alina! [k55]And [k30]Pamela too!"
  },
  {
   "id": "ST17B_02",
   "speaker": "アリーナ",
   "box": "event_upper",
   "jp": "「助かったぁ・・・[k70]ありがとう、アーク。[k40]じゃなかった、[k15]殿下」",
-  "en": ""
+  "en": "We're saved... [k70]Thanks, Arc. [k40]Oops, I mean, [k15]Your Highness!"
  },
  {
   "id": "ST17B_03",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「アークでいいよ。[k60]テレくさいから」",
-  "en": ""
+  "en": "Just call me Arc. [k60]It's embarrassing."
  },
  {
   "id": "ST17B_04",
   "speaker": "フェリオ",
   "box": "event_lower",
   "jp": "「どうなさったんですか？」",
-  "en": ""
+  "en": "What happened to you?"
  },
  {
   "id": "ST17B_05",
   "speaker": "アリーナ",
   "box": "event_upper",
   "jp": "「戴冠式に向かう途中にこんな建物があったもんだから[k115][c]調べてみようと思ってね。[k70]近づいたらこうよ」",
-  "en": ""
+  "en": "We were on our way to the coronation, and there was this building,[k115][c]so I thought I'd check it out. [k70]We got close, and, well, this!"
  },
  {
   "id": "ST17B_06",
   "speaker": "ウィル",
   "box": "event_lower",
   "jp": "「それはそれは・・・[k90][c][k40]あなたがたの島からだと、この道を通る必要がないのでは？」",
-  "en": ""
+  "en": "Dear me...[k90][c][k40]But coming from your island, surely you had no need to take this road?"
  },
  {
   "id": "ST17B_07",
   "speaker": "パミラ",
   "box": "event_upper",
   "jp": "「それは・・・。[k90][c]アリーナ様ったらすっかりミリアさまの趣味がうつってしまいましたの。[k150][c]それで、[k30]フェルサリア・パレスに行くついでにめずらしいものを探そうって」",
-  "en": ""
+  "en": "Well...[k90][c]Miria-sama's hobby has quite rubbed off on Alina-sama, I must say.[k150][c]So [k30]she would have us hunt for curiosities on the way to Felsaria Palace, if you please!"
  },
  {
   "id": "ST17B_08",
   "speaker": "ゴダール",
   "box": "event_lower",
   "jp": "「ハハハ、[k60]アリーナ様らしいですな」",
-  "en": ""
+  "en": "Ha ha ha, [k60]that's Alina-sama all over, indeed!"
  },
  {
   "id": "ST17B_09",
   "speaker": "アリーナ",
   "box": "event_upper",
   "jp": "「テヘヘェ。[k50]ネ、[k30]アーク、[k30]じゃなかった、[k25]殿下。",
-  "en": ""
+  "en": "Teehee. [k50]Hey, [k30]Arc... [k30]oops, [k25]Your Highness!"
  },
  {
   "id": "ST17B_10",
   "speaker": "アリーナ",
   "box": "event_upper",
   "jp": "わたしたちも仲間に入れてくれるわね？」",
-  "en": ""
+  "en": "You'll let us join you again, won't you?"
  },
  {
   "id": "ST17B_11",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「そりゃ、[k60]ありがたいけど・・・。[k60]またあの戦いの日々に戻るんだよ。[k85][c]それでもいいのかい」",
-  "en": ""
+  "en": "Well, [k60]I'd be glad, but... [k60]It means going back to all that fighting.[k85][c]Are you really okay with that?"
  },
  {
   "id": "ST17B_12",
   "speaker": "アリーナ",
   "box": "event_upper",
   "jp": "「なに言ってんのよ。[k60]あたしたちは仲間でしょ？」",
-  "en": ""
+  "en": "What are you talking about? [k60]We're in this together, aren't we?"
  },
  {
   "id": "ST17B_13",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「ありがとう・・・[k50]心強いよ」",
-  "en": ""
+  "en": "Thank you... [k50]That's a real comfort."
  }
 ]

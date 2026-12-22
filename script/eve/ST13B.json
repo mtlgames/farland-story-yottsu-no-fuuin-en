@@ -4,13 +4,13 @@
   "speaker": "ダークプリンセス (エレノア)",
   "box": "event_upper",
   "jp": "「ごめんね、[k40]お兄さま。[k50]こうするしかなかったの。[k80][c]他の人も殺してあげるから、[k30]寂しがらないでね」",
-  "en": ""
+  "en": "Sorry, [k40]Brother. [k50]I had no other choice.[k80][c]I'll kill the others for you too, [k30]so don't be lonely."
  },
  {
   "id": "ST13B_02",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「や、やめろ・・・くっ・・・」",
-  "en": ""
+  "en": "S-stop it... ngh..."
  }
 ]

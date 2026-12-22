@@ -4,153 +4,153 @@
   "speaker": "ランティア",
   "box": "event_upper",
   "jp": "「くそっ！[k40]城の形がすっかり変わっている！」",
-  "en": ""
+  "en": "Damn! [k40]The castle's shape has changed completely!"
  },
  {
   "id": "ST13A_02",
   "speaker": "ルシーダ",
   "box": "event_lower",
   "jp": "「そうねぇ・・・。[k40]入り口がこれじゃわからないわ」",
-  "en": ""
+  "en": "So it has... [k40]There's no telling where the entrance is now, dear."
  },
  {
   "id": "ST13A_03",
   "speaker": "ドカティ",
   "box": "event_upper",
   "jp": "「どうしたものか・・・」",
-  "en": ""
+  "en": "Now what are we to do, eh..."
  },
  {
   "id": "ST13A_04",
   "speaker": "モハド",
   "box": "event_lower",
   "jp": "「もしや・・・[k40]ドカティか？」",
-  "en": ""
+  "en": "Can it be... [k40]Dokati?"
  },
  {
   "id": "ST13A_05",
   "speaker": "ドカティ",
   "box": "event_upper",
   "jp": "「え？[k40]おぉ！！[k40]モハド大臣ではありませんか！！」",
-  "en": ""
+  "en": "Eh? [k40]Ohh!! [k40]If it isn't Minister Mohad!!"
  },
  {
   "id": "ST13A_06",
   "speaker": "モハド",
   "box": "event_lower",
   "jp": "「やはりか！[k50]それにランティアも！」",
-  "en": ""
+  "en": "I knew it! [k50]And Lantia as well!"
  },
  {
   "id": "ST13A_07",
   "speaker": "ランティア",
   "box": "event_upper",
   "jp": "「よくぞご無事で・・・」",
-  "en": ""
+  "en": "I'm so glad to see you safe, sir..."
  },
  {
   "id": "ST13A_08",
   "speaker": "モハド",
   "box": "event_lower",
   "jp": "「おまえたちもな・・・。[k60]そうか、[k30]仲間を連れてここまで来てくれたのか？」",
-  "en": ""
+  "en": "And I you two... [k60]I see. [k30]So you've brought comrades and come all this way?"
  },
  {
   "id": "ST13A_09",
   "speaker": "ドカティ",
   "box": "event_upper",
   "jp": "「はい」",
-  "en": ""
+  "en": "That we have, sir."
  },
  {
   "id": "ST13A_10",
   "speaker": "モハド",
   "box": "event_lower",
   "jp": "「そうか・・・[k60]だが、[k30]アーク王子がいないのに、[k60][c]王家を復活させる意味があるのだろうか・・・」",
-  "en": ""
+  "en": "I see... [k60]And yet, [k30]with Prince Arc gone,[k60][c]is there any meaning in restoring the royal house, I wonder..."
  },
  {
   "id": "ST13A_11",
   "speaker": "ランティア",
   "box": "event_upper",
   "jp": "「大臣、[k50]アークさまならここにおられます」",
-  "en": ""
+  "en": "Minister, [k50]Arc-sama is right here with us."
  },
  {
   "id": "ST13A_12",
   "speaker": "モハド",
   "box": "event_lower",
   "jp": "「よもや、[k50]その少年が？」",
-  "en": ""
+  "en": "Surely not... [k50]This boy?"
  },
  {
   "id": "ST13A_13",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「はじめまして・・・」",
-  "en": ""
+  "en": "Pleased to meet you, sir..."
  },
  {
   "id": "ST13A_14",
   "speaker": "モハド",
   "box": "event_lower",
   "jp": "「なんと！[k50]おぉ、確かに亡き陛下の面影が・・・。[k160][c]生き恥をさらして来たかいがありました・・・。[k180][c]これで王家の復活がなりますぞ！」",
-  "en": ""
+  "en": "Good heavens! [k50]Ohh, yes, I see His late Majesty in his face...[k160][c]It was worth living on in shame...[k180][c]Now the royal house can rise again!"
  },
  {
   "id": "ST13A_15",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「モハドさん。[k50]それはまた後で・・・。[k50]今は、女王を倒す方が先です」",
-  "en": ""
+  "en": "Mohad-san, [k50]let's save that for later... [k50]Right now, defeating the Queen comes first."
  },
  {
   "id": "ST13A_16",
   "speaker": "モハド",
   "box": "event_lower",
   "jp": "「そうですな。[k90]あまりの喜びだったもので」",
-  "en": ""
+  "en": "Quite so. [k90]Forgive me, my joy ran away with me."
  },
  {
   "id": "ST13A_17",
   "speaker": "ランティア",
   "box": "event_upper",
   "jp": "「そうだ、[k50]この城の入り口をご存じありませんか？」",
-  "en": ""
+  "en": "That reminds me, [k50]would you know the way into this castle?"
  },
  {
   "id": "ST13A_18",
   "speaker": "モハド",
   "box": "event_lower",
   "jp": "「おお、[k30]それならこちらです。[k50]さ、[k20]案内しましょう」",
-  "en": ""
+  "en": "Oh, [k30]that would be this way. [k50]Come, [k20]let me show you."
  },
  {
   "id": "ST13A_19",
   "speaker": "モハド",
   "box": "event_lower",
   "jp": "「さぁ、[k20]ここです。[k60][c]この年でなければ、[k20]一命を投げうつ覚悟でお供するのですが・・・」",
-  "en": ""
+  "en": "Here, [k20]this is the place.[k60][c]Were I not so old, [k20]I would go with you and gladly stake my life..."
  },
  {
   "id": "ST13A_20",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「王家復興のための準備をしておいてください。[k60][c]女王を倒して必ず戻って来ますから」",
-  "en": ""
+  "en": "Please get everything ready to restore the royal house.[k60][c]We'll defeat the Queen, and I promise I'll come back."
  },
  {
   "id": "ST13A_21",
   "speaker": "モハド",
   "box": "event_lower",
   "jp": "「頼もしい。[k40]お待ちしていますぞ」",
-  "en": ""
+  "en": "How reassuring. [k40]I shall be waiting for you."
  },
  {
   "id": "ST13A_22",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「うん」",
-  "en": ""
+  "en": "Right."
  }
 ]

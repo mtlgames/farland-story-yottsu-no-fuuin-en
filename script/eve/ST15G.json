@@ -4,69 +4,69 @@
   "speaker": "ウィル",
   "box": "event_upper",
   "jp": "「違ったようですね・・・」",
-  "en": ""
+  "en": "It seems it wasn't him either..."
  },
  {
   "id": "ST15G_02",
   "speaker": "フェリオ",
   "box": "event_upper",
   "jp": "「でも、これでデーモンは全て倒しましたよ」",
-  "en": ""
+  "en": "But that's every one of the Daemons defeated."
  },
  {
   "id": "ST15G_03",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「おとりだったのか・・・」",
-  "en": ""
+  "en": "So they were decoys..."
  },
  {
   "id": "ST15G_04",
   "speaker": "ドカティ",
   "box": "event_upper",
   "jp": "「そう気落ちなさらずに」",
-  "en": ""
+  "en": "Don't take it so hard, Your Highness."
  },
  {
   "id": "ST15G_05",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「でも、[k60]もう手がかりがない・・・」",
-  "en": ""
+  "en": "But [k60]we have no more leads..."
  },
  {
   "id": "ST15G_06",
   "speaker": "エレノア",
   "box": "event_lower",
   "jp": "「お兄さま、見てあそこ！」",
-  "en": ""
+  "en": "Brother, look, over there!"
  },
  {
   "id": "ST15G_07",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「え？[k50]はっ、あれは！」",
-  "en": ""
+  "en": "Huh? [k50]Ah! That's...!"
  },
  {
   "id": "ST15G_08",
   "speaker": "ゴダール",
   "box": "event_lower",
   "jp": "「むぅっ、[k70]あのデーモンが怪しいですな！」",
-  "en": ""
+  "en": "Hmm! [k70]That Daemon looks suspicious, indeed!"
  },
  {
   "id": "ST15G_09",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「みんな、[k35]追うぞ！」",
-  "en": ""
+  "en": "Everyone, [k35]after him!"
  },
  {
   "id": "ST15G_10",
   "speaker": "ドカティ",
   "box": "event_lower",
   "jp": "「おぉ！」",
-  "en": ""
+  "en": "Aye!"
  }
 ]

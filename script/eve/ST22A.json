@@ -4,48 +4,48 @@
   "speaker": "ドカティ",
   "box": "event_upper",
   "jp": "「ほぉ・・・[k50]これはすごい・・・」",
-  "en": ""
+  "en": "Oho... [k50]Now that is something, I tell you..."
  },
  {
   "id": "ST22A_02",
   "speaker": "ランティア",
   "box": "event_upper",
   "jp": "「よほどわたしたちが恐いようだな、[k40]ギルは」",
-  "en": ""
+  "en": "He must be terrified of us, [k40]our friend Gil."
  },
  {
   "id": "ST22A_03",
   "speaker": "ゴダール",
   "box": "event_upper",
   "jp": "「こうまで徹底した造りだと、[k50]逆に嬉しくなりますな」",
-  "en": ""
+  "en": "When they build it as thoroughly as this, [k50]one is almost flattered, I daresay!"
  },
  {
   "id": "ST22A_04",
   "speaker": "ディーノ",
   "box": "event_upper",
   "jp": "「気楽な人たちだなぁ」",
-  "en": ""
+  "en": "You guys sure are carefree."
  },
  {
   "id": "ST22A_05",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「ハハハ。[k80]でも、[k30]ここが奴の最後の砦だろう。[k120]みろ、[k30]あの奥の城を」",
-  "en": ""
+  "en": "Ha ha ha! [k80]But [k30]this must be his last stronghold. [k120]Look [k30]at that castle back there."
  },
  {
   "id": "ST22A_06",
   "speaker": "ウィル",
   "box": "event_upper",
   "jp": "「まさに、[k30]最後の砦、[k50]ですね」",
-  "en": ""
+  "en": "Truly [k30]a last stronghold, [k50]isn't it?"
  },
  {
   "id": "ST22A_07",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「行こう、[k40]『フェルサリアの剣』はあの中にあるに違いない」",
-  "en": ""
+  "en": "Let's go. [k40]The Sword of Felsaria has to be in there."
  }
 ]

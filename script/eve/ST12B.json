@@ -4,20 +4,20 @@
   "speaker": "黒騎士 (ディヴァ)",
   "box": "event_upper",
   "jp": "「やはり、この力を手に入れて正解だった」",
-  "en": ""
+  "en": "So I was right to claim this power after all."
  },
  {
   "id": "ST12B_02",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「くそぉ・・・」",
-  "en": ""
+  "en": "Damn it..."
  },
  {
   "id": "ST12B_03",
   "speaker": "黒騎士 (ディヴァ)",
   "box": "event_upper",
   "jp": "「なんだ。[k40]まだ生きていたのか？[k50]仕方ない、とどめを刺してやろう。[k90][c]ありがたく思え」",
-  "en": ""
+  "en": "What's this? [k40]Still alive? [k50]Very well, I shall finish you off.[k90][c]Be grateful."
  }
 ]

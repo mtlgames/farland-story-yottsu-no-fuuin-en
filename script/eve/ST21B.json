@@ -4,251 +4,251 @@
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「ふぅ・・・。[k80]なんとか抜け出せたぞ」",
-  "en": ""
+  "en": "Phew... [k80]We made it out somehow."
  },
  {
   "id": "ST21B_02",
   "speaker": "アリーナ",
   "box": "event_lower",
   "jp": "「ブルブルブル・・・・[k50]早くなにかあったかいものを食べましょうよ。[k80][c]羽根が凍っちゃいそう」",
-  "en": ""
+  "en": "Brrrrrr... [k50]Let's hurry up and eat something hot, come ooon![k80][c]My wings are gonna freeze!"
  },
  {
   "id": "ST21B_03",
   "speaker": "パミラ",
   "box": "event_lower",
   "jp": "「そうですの・・・。[k60]もう一歩も歩けませんのぉ！」",
-  "en": ""
+  "en": "Quite so, I must say... [k60]I cannot walk one step more, indeed I can't!"
  },
  {
   "id": "ST21B_04",
   "speaker": "ドカティ",
   "box": "event_upper",
   "jp": "「いやはや、[k40]年寄りにはきつかったぞ」",
-  "en": ""
+  "en": "Whew, by thunder, [k40]that was hard on an old man, I tell you."
  },
  {
   "id": "ST21B_05",
   "speaker": "ゴダール",
   "box": "event_lower",
   "jp": "「神経痛が出ましたか？」",
-  "en": ""
+  "en": "Is your neuralgia acting up, if I may ask?"
  },
  {
   "id": "ST21B_06",
   "speaker": "ドカティ",
   "box": "event_upper",
   "jp": "「ば、[k30]ばかもの！[k40]そこまでひどくないわい！[k80][c]じゃが、[k30]ワシももう歩きたくないのぉ・・・」",
-  "en": ""
+  "en": "F-[k30]fool! [k40]I'm not as far gone as all that![k80][c]Though, by my beard, [k30]I don't care to walk any farther either..."
  },
  {
   "id": "ST21B_07",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「ハハハ、[k110]実はボクもさ」",
-  "en": ""
+  "en": "Ha ha ha! [k110]To tell the truth, neither do I."
  },
  {
   "id": "ST21B_08",
   "speaker": "お雪ちゃん",
   "box": "event_upper",
   "jp": "「そうネヨ。[k50]ユキでうまったドラゴン・ロードをあるいて、[k85][c]ブジにわたれたヒトなんてみたことないものヨ」",
-  "en": ""
+  "en": "That's right, yes! [k50]Dragon Road all buried in snow...[k85][c]I never see anybody walk it and come out okay!"
  },
  {
   "id": "ST21B_09",
   "speaker": "アリシア",
   "box": "event_lower",
   "jp": "「ちょっと・・・[k50]じゃ・・・[k25]危なかったわけね・・・」",
-  "en": ""
+  "en": "Wait... [k50]Then... [k25]we were really in danger..."
  },
  {
   "id": "ST21B_10",
   "speaker": "ウィル",
   "box": "event_lower",
   "jp": "「お雪ちゃん・・・[k50]さん、[k30]人が悪いですよ・・・」",
-  "en": ""
+  "en": "Oyuki-chan... [k50]I mean, Oyuki-san, [k30]that was rather wicked of you..."
  },
  {
   "id": "ST21B_11",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「何！[k50]敵だと！」",
-  "en": ""
+  "en": "What!? [k50]Enemies!?"
  },
  {
   "id": "ST21B_12",
   "speaker": "ディーノ",
   "box": "event_lower",
   "jp": "「そんな・・・[k50]もう魔法を使う気力なんてないぞ・・・」",
-  "en": ""
+  "en": "Oh, no... [k50]I don't have the strength left for any magic..."
  },
  {
   "id": "ST21B_13",
   "speaker": "ウィル",
   "box": "event_lower",
   "jp": "「恥ずかしながらわたしも・・・」",
-  "en": ""
+  "en": "I'm ashamed to say that I don't, either..."
  },
  {
   "id": "ST21B_14",
   "speaker": "ドカティ",
   "box": "event_lower",
   "jp": "「油断したわい・・・」",
-  "en": ""
+  "en": "Bah, we let our guard down..."
  },
  {
   "id": "ST21B_15",
   "speaker": "お雪ちゃん",
   "box": "event_upper",
   "jp": "「みんな、[k30]さがるネ！」",
-  "en": ""
+  "en": "Everybody, [k30]you get back!"
  },
  {
   "id": "ST21B_16",
   "speaker": "アリーナ",
   "box": "event_lower",
   "jp": "「お雪ちゃん？」",
-  "en": ""
+  "en": "Oyuki-chan?"
  },
  {
   "id": "ST21B_17",
   "speaker": "お雪ちゃん",
   "box": "event_upper",
   "jp": "「セーレーのみんな！[k50]わたしにチカラをかしてヨ！」",
-  "en": ""
+  "en": "All you spirits! [k50]You lend me your power, okay!"
  },
  {
   "id": "ST21B_18",
   "speaker": "アリシア",
   "box": "event_lower",
   "jp": "「すごい力ねぇ・・・」",
-  "en": ""
+  "en": "What amazing power..."
  },
  {
   "id": "ST21B_19",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「あぁ。[k70]でも、[k30]なんだかすがすがしい光だよ」",
-  "en": ""
+  "en": "Yes. [k70]But somehow [k30]it's such a fresh, clear light."
  },
  {
   "id": "ST21B_20",
   "speaker": "フェリオ",
   "box": "event_lower",
   "jp": "「聖なる力の息吹を感じます。[k110]お雪ちゃん、[k30]その杖はなんなの？」",
-  "en": ""
+  "en": "I can feel the breath of holy power. [k110]Oyuki-chan, [k30]what is that staff?"
  },
  {
   "id": "ST21B_21",
   "speaker": "お雪ちゃん",
   "box": "event_upper",
   "jp": "「これ？[k50]これはライトセプターってゆうヨ。[k100][c]よいコなセーレーたちのチカラをひとつにまとめたつえネ。[k110][c]セーレーいがいでつかえるのは・・・[k90]かみさまにつかえてるヒトくらいヨ」",
-  "en": ""
+  "en": "This? [k50]This is called Light Scepter, yes.[k100][c]Is staff that puts power of all good little spirits together.[k110][c]Only spirits can use it... [k90]and maybe people who serve God, yes."
  },
  {
   "id": "ST21B_22",
   "speaker": "フェリオ",
   "box": "event_lower",
   "jp": "「そうなの。[k50]それだけの力があれば、[k30]あのギルでも浄化できるわ・・・」",
-  "en": ""
+  "en": "I see. [k50]With that much power, [k30]we could purify even Gil..."
  },
  {
   "id": "ST21B_23",
   "speaker": "ライア",
   "box": "event_lower",
   "jp": "「え！？」",
-  "en": ""
+  "en": "What!?"
  },
  {
   "id": "ST21B_24",
   "speaker": "お雪ちゃん",
   "box": "event_upper",
   "jp": "「じゃ、[k20]これあげヨか？」",
-  "en": ""
+  "en": "Then [k20]I give you this, okay?"
  },
  {
   "id": "ST21B_25",
   "speaker": "フェリオ",
   "box": "event_lower",
   "jp": "「ダメよ。[k50]それはお雪ちゃんの宝物でしょ？」",
-  "en": ""
+  "en": "Oh, no. [k50]That's your treasure, isn't it, Oyuki-chan?"
  },
  {
   "id": "ST21B_26",
   "speaker": "お雪ちゃん",
   "box": "event_upper",
   "jp": "「いいネ、[k20]いいネ。[k60][c]あのおっかないおばけをやっつけてくれるんだったらなんでもあげるヨ」",
-  "en": ""
+  "en": "Is okay, [k20]is okay![k60][c]You go beat up that scary ghost, I give you anything, yes!"
  },
  {
   "id": "ST21B_27",
   "speaker": "フェリオ",
   "box": "event_lower",
   "jp": "「ありがとう。[k50]ギルを浄化させたら必ず返しに来るからね」",
-  "en": ""
+  "en": "Thank you. [k50]Once we've purified Gil, I'll be sure to bring it back."
  },
  {
   "id": "ST21B_28",
   "speaker": "お雪ちゃん",
   "box": "event_upper",
   "jp": "「うん。[k50]ゼッタイあのおばけをたおしてくれなきゃヤだヨ。[k75][c]こわくてねむれないから」",
-  "en": ""
+  "en": "Uh-huh. [k50]You beat that ghost for sure, okay?[k75][c]Is so scary, I can't sleep!"
  },
  {
   "id": "ST21B_29",
   "speaker": "フェリオ",
   "box": "event_lower",
   "jp": "「わかったわ。[k50]約束する」",
-  "en": ""
+  "en": "All right. [k50]I promise."
  },
  {
   "id": "ST21B_30",
   "speaker": "お雪ちゃん",
   "box": "event_upper",
   "jp": "「おねがいだヨ。[k50]・・・それじゃ、[k30]あたしはこれでヤマにかえるネ」",
-  "en": ""
+  "en": "Please, yes! [k50]...Okay, [k30]now I go home to mountain."
  },
  {
   "id": "ST21B_31",
   "speaker": "ルシーダ",
   "box": "event_lower",
   "jp": "「そうね。[k50]あなたの住処の境界線だものね、[k70]ここは」",
-  "en": ""
+  "en": "That's right. [k50]This is where your home ends, [k70]isn't it, dear?"
  },
  {
   "id": "ST21B_32",
   "speaker": "お雪ちゃん",
   "box": "event_upper",
   "jp": "「うん。[k50]みんなかえってきてヨ。[k50]しんじゃヤだかんネ」",
-  "en": ""
+  "en": "Uh-huh. [k50]Everybody come back, okay? [k50]No dying! I not like that!"
  },
  {
   "id": "ST21B_33",
   "speaker": "アリーナ",
   "box": "event_lower",
   "jp": "「まかせて！」",
-  "en": ""
+  "en": "Leave it to us!"
  },
  {
   "id": "ST21B_34",
   "speaker": "お雪ちゃん",
   "box": "event_upper",
   "jp": "「きっとだかんネ。[k50]そんじゃ！」",
-  "en": ""
+  "en": "You promise, okay? [k50]Bye now!"
  },
  {
   "id": "ST21B_35",
   "speaker": "アリーナ",
   "box": "event_lower",
   "jp": "「バイバーイ、[k30]お雪ちゃん！」",
-  "en": ""
+  "en": "Bye-byeee, [k30]Oyuki-chan!"
  },
  {
   "id": "ST21B_36",
   "speaker": "お雪ちゃん",
   "box": "event_upper",
   "jp": "「ばいばぁい！」",
-  "en": ""
+  "en": "Bye-byeee!"
  }
 ]

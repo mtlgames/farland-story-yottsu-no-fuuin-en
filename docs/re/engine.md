@@ -66,5 +66,13 @@ Drawn at run time. Movies re-encoded with burnt-in text would put the game's own
 - `800655DC` takes the next frame from the stream; its header (at `[sp+14]`) has the frame number at +8: the clock.
 - Pictures are 24 bits per pixel, decoded in columns 16 pixels wide. `800655C0` uploads each one with `LoadImage`
   (`8007B1CC`): hook there and draw the letters into the column before it goes.
-- The 44 shop greetings (events 132-176) are voice on the plain map. They get a line in the dialogue box: a new EVE file and
-  the commands `24 n`, `25`, `26` in the event, as the debug tool's `eve` scene does.
+- The text is in `script/movies.json`: movie, start and end in seconds, speaker, at most two lines (`batches.width_problems`).
+- The title card inside SINE01 (whole at about 39 s; when it fades in is still to be measured) is the same picture as the title
+  screen: paint the English one (`gfx.title()`) over those frames.
+
+## Lines the game only speaks: the plan (not built yet)
+`script/voice.json` (D16): 169 spoken pieces of the event files that the Japanese game shows nowhere: most of Gil and Imaira, last
+words, and the 44 shop greetings (events 132-176, D13). `after` says how many texts of the file come before the voice.
+- In events the file already has a dialogue window: put a text chunk in front of the voice chunk when the EVE file is packed, and
+  the event's script needs the commands that show a text (`24 n`, `25`, `26`) at that place, as the debug tool's `eve` scene does.
+- The shop greetings are voice on the plain map; they need the window opened and closed as well.

@@ -4,34 +4,34 @@
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「ここにも何もないのか・・・」",
-  "en": ""
+  "en": "Nothing here, either..."
  },
  {
   "id": "ST18C_02",
   "speaker": "ドカティ",
   "box": "event_upper",
   "jp": "「なんじゃあの島は！」",
-  "en": ""
+  "en": "What in blazes is that island!?"
  },
  {
   "id": "ST18C_03",
   "speaker": "ウィル",
   "box": "event_upper",
   "jp": "「あれが地図に印のついていた場所かもしれませんね」",
-  "en": ""
+  "en": "That may well be the place marked on the map."
  },
  {
   "id": "ST18C_04",
   "speaker": "ディーノ",
   "box": "event_upper",
   "jp": "「いかにも来てみろって感じだな」",
-  "en": ""
+  "en": "It's practically begging us to come over."
  },
  {
   "id": "ST18C_05",
   "speaker": "ドカティ",
   "box": "event_upper",
   "jp": "「よーし、[k40]なら行ってみるまでじゃ」",
-  "en": ""
+  "en": "Right, [k40]then over we go, I say!"
  }
 ]

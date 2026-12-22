@@ -4,62 +4,62 @@
   "speaker": "ドカティ",
   "box": "event_upper",
   "jp": "「ふぅ、[k30]腕がなまったわい。[k70]これしきで手こずるとはな」",
-  "en": ""
+  "en": "Phew, [k30]my arm's gone rusty. [k70]Fancy this lot giving me trouble, bah!"
  },
  {
   "id": "ST14E_02",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「どうして今ごろこいつらが？」",
-  "en": ""
+  "en": "Why would they show up now?"
  },
  {
   "id": "ST14E_03",
   "speaker": "ドカティ",
   "box": "event_upper",
   "jp": "「生き残りだったのかのぉ」",
-  "en": ""
+  "en": "Stragglers from the war, eh?"
  },
  {
   "id": "ST14E_04",
   "speaker": "エレノア",
   "box": "event_upper",
   "jp": "「それにしては、[k30]まとまってたみたいだけど」",
-  "en": ""
+  "en": "For stragglers, [k30]they seemed awfully organized."
  },
  {
   "id": "ST14E_05",
   "speaker": "エレノア",
   "box": "event_upper",
   "jp": "「あれは！！」",
-  "en": ""
+  "en": "Look at that!!"
  },
  {
   "id": "ST14E_06",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「『フェルサリアの剣』の間の方だ！」",
-  "en": ""
+  "en": "That's toward the chamber of the Sword of Felsaria!"
  },
  {
   "id": "ST14E_07",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「くそっ！[k50]こっちはおとりだったのか」",
-  "en": ""
+  "en": "Damn! [k50]So this was the decoy!"
  },
  {
   "id": "ST14E_08",
   "speaker": "ドカティ",
   "box": "event_upper",
   "jp": "「とにかく追いましょう。[k40]うまくすれば追いつける」",
-  "en": ""
+  "en": "After them, at any rate! [k40]With luck we'll catch them yet."
  },
  {
   "id": "ST14E_09",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「わかってる。[k40]聖剣がなくなれば、[k60]また無用の悲劇が生まれる」",
-  "en": ""
+  "en": "I know. [k40]If the Holy Sword is lost, [k60]there'll be another needless tragedy."
  }
 ]

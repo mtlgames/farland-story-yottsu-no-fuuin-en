@@ -4,167 +4,167 @@
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「ん・・・ディヴァ？」",
-  "en": ""
+  "en": "Mm... Deva?"
  },
  {
   "id": "ST20A_02",
   "speaker": "ディヴァ",
   "box": "event_lower",
   "jp": "『こんなところで眠ってはいけない。[k60]起きるんだ！』",
-  "en": ""
+  "en": "\"You mustn't fall asleep in a place like this. [k60]Wake up!\""
  },
  {
   "id": "ST20A_03",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「あ、あぁ・・・。[k90][c]でも、[k30]なんだかわからないんだよ。[k60]倒したヤツが魔王じゃないなんて」",
-  "en": ""
+  "en": "Y-yeah...[k90][c]But [k30]I just don't understand it. [k60]The one we beat wasn't the Demon King..."
  },
  {
   "id": "ST20A_04",
   "speaker": "ディヴァ",
   "box": "event_lower",
   "jp": "『弱気になるな』",
-  "en": ""
+  "en": "\"Don't lose heart.\""
  },
  {
   "id": "ST20A_05",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「ボクたちは本当に勝てるのか・・・[k70]真の魔王に・・・」",
-  "en": ""
+  "en": "Can we really win... [k70]against the true Demon King..."
  },
  {
   "id": "ST20A_06",
   "speaker": "ディヴァ",
   "box": "event_lower",
   "jp": "『おまえの口癖は、[k50]やってできないことはない、[k50]だったろ』",
-  "en": ""
+  "en": "\"What was it you always said? [k50]'If you try, nothing's impossible,' [k50]wasn't it?\""
  },
  {
   "id": "ST20A_07",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「あぁ、[k40]そうだね」",
-  "en": ""
+  "en": "Yeah, [k40]you're right."
  },
  {
   "id": "ST20A_08",
   "speaker": "ディヴァ",
   "box": "event_lower",
   "jp": "『おまえならできるさ。[k60]がんばれよ』",
-  "en": ""
+  "en": "\"You can do it. [k60]Give it all you've got.\""
  },
  {
   "id": "ST20A_09",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「ありがとう・・・」",
-  "en": ""
+  "en": "Thank you..."
  },
  {
   "id": "ST20A_10",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「ん、ここは？[k40]・・・ブルブルッ。[k90]さ、寒い・・・」",
-  "en": ""
+  "en": "Mm, where am I? [k40]...Brrr! [k90]It's f-freezing..."
  },
  {
   "id": "ST20A_11",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「どうしてこんな季節に雪が・・・」",
-  "en": ""
+  "en": "Why is there snow at this time of year..."
  },
  {
   "id": "ST20A_12",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「フェリオ？[k50]みんな！」",
-  "en": ""
+  "en": "Ferio? [k50]Everyone!"
  },
  {
   "id": "ST20A_13",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「みんな起きろ！」",
-  "en": ""
+  "en": "Everybody, wake up!"
  },
  {
   "id": "ST20A_14",
   "speaker": "パミラ",
   "box": "event_upper",
   "jp": "「うーん・・・[k40]なんですのぉ、[k50]もう朝なわけぇ・・・。[k90]ひゃっ、さ、寒いぃの」",
-  "en": ""
+  "en": "Mmm... [k40]What iiis it, if you please... [k50]Morning alreadyyy...? [k90]Eek! It's f-f-freeeezing!"
  },
  {
   "id": "ST20A_15",
   "speaker": "ゴダール",
   "box": "event_upper",
   "jp": "「うぉおぉ。[k70]なんだか冷えますな」",
-  "en": ""
+  "en": "Ohhh! [k70]It's a touch chilly, I daresay."
  },
  {
   "id": "ST20A_16",
   "speaker": "アリシア",
   "box": "event_upper",
   "jp": "「どうして雪が？」",
-  "en": ""
+  "en": "Why is it snowing?"
  },
  {
   "id": "ST20A_17",
   "speaker": "ドカティ",
   "box": "event_upper",
   "jp": "「とんでもないところに飛ばされたもんじゃ」",
-  "en": ""
+  "en": "A fine place we've been blown to, bah!"
  },
  {
   "id": "ST20A_18",
   "speaker": "アリーナ",
   "box": "event_upper",
   "jp": "「寒い、寒い、寒いぃ！」",
-  "en": ""
+  "en": "Cold, cold, cooold!"
  },
  {
   "id": "ST20A_19",
   "speaker": "ランティア",
   "box": "event_upper",
   "jp": "「アリーナの島はいつも暖かいもんな」",
-  "en": ""
+  "en": "Your island's always warm, isn't it, Alina?"
  },
  {
   "id": "ST20A_20",
   "speaker": "アリーナ",
   "box": "event_upper",
   "jp": "「そうよ！」",
-  "en": ""
+  "en": "You bet it is!"
  },
  {
   "id": "ST20A_21",
   "speaker": "ライア",
   "box": "event_upper",
   "jp": "「じゃ、[k30]ここはどこなんでしょう？」",
-  "en": ""
+  "en": "Then [k30]where could we be?"
  },
  {
   "id": "ST20A_22",
   "speaker": "ディーノ",
   "box": "event_upper",
   "jp": "「わからない・・・。[k50]でも、[k30]この季節に雪が降るような場所はないはずだ」",
-  "en": ""
+  "en": "Beats me... [k50]But [k30]there shouldn't be anyplace that gets snow this time of year."
  },
  {
   "id": "ST20A_23",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「とにかくこの先の村で暖まろう。[k70]体の芯まで冷えてるよ」",
-  "en": ""
+  "en": "Let's go warm up in that village ahead. [k70]I'm chilled to the bone."
  },
  {
   "id": "ST20A_24",
   "speaker": "アリーナ",
   "box": "event_upper",
   "jp": "「さんせー！」",
-  "en": ""
+  "en": "I'm all for thaaat!"
  }
 ]

@@ -4,27 +4,27 @@
   "speaker": "サッキュバス",
   "box": "event_upper",
   "jp": "「来てくれたのねェ★」",
-  "en": ""
+  "en": "You caaame for me★"
  },
  {
   "id": "ST07E_02",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「・・・・",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "ST07E_03",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "さぁ、[k30]そこをどいてもらおうか」",
-  "en": ""
+  "en": "Now, [k30]you're going to stand aside."
  },
  {
   "id": "ST07E_04",
   "speaker": "サッキュバス",
   "box": "event_upper",
   "jp": "「その前にィ、[k30]ステキな夢を見せてあげるわよン。[k120][c]アタシのお人形になるっていう、[k55][w25]ユ・メ・を・[w6]ネン★」",
-  "en": ""
+  "en": "Before thaaat, [k30]let me show you a lovely dream.[k120][c]The one where you become my little doll. [k55][w25]S-w-e-e-t d-r-e-a-m-s,[w6] mmm★"
  }
 ]

@@ -4,62 +4,62 @@
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「残念だったな。[k60]おまえの野望もこれで終わりだ」",
-  "en": ""
+  "en": "Too bad for you. [k60]This is where your ambitions end!"
  },
  {
   "id": "ST22B_02",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「ドラゴン！？」",
-  "en": ""
+  "en": "A dragon!?"
  },
  {
   "id": "ST22B_03",
   "speaker": "ウィル",
   "box": "event_lower",
   "jp": "「ドラゴンとは・・・[k100]封印がかなり弱っているようですな！」",
-  "en": ""
+  "en": "A dragon, of all things... [k100]The seals must have grown terribly weak!"
  },
  {
   "id": "ST22B_04",
   "speaker": "アリーナ",
   "box": "event_upper",
   "jp": "「どうして！？[k50]わたしたちの封印は全て無事だったわよ」",
-  "en": ""
+  "en": "But how!? [k50]Every one of our seals was fine!"
  },
  {
   "id": "ST22B_05",
   "speaker": "ルシーダ",
   "box": "event_lower",
   "jp": "「うちもよ・・・。[k50]動かせるはずないのに」",
-  "en": ""
+  "en": "Ours too... [k50]Nobody should be able to move them."
  },
  {
   "id": "ST22B_06",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「まて、[k15]ギル！！」",
-  "en": ""
+  "en": "Stop, [k15]Gil!!"
  },
  {
   "id": "ST22B_07",
   "speaker": "ディーノ",
   "box": "event_lower",
   "jp": "「アーク！[k50]駄目だ！[k30]ドラゴンが来る！！」",
-  "en": ""
+  "en": "Arc! [k50]Forget it! [k30]The dragon's coming!!"
  },
  {
   "id": "ST22B_08",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「ちっ！",
-  "en": ""
+  "en": "Damn!"
  },
  {
   "id": "ST22B_09",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "先にこいつを倒すぞ！」",
-  "en": ""
+  "en": "We beat this thing first!"
  }
 ]

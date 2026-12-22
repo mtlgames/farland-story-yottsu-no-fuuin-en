@@ -4,41 +4,41 @@
   "speaker": "ディーノ",
   "box": "event_lower",
   "jp": "「・・・黒騎士はおまえが作ったのか」",
-  "en": ""
+  "en": "...So you're the one who made the Black Knight."
  },
  {
   "id": "ST24C_02",
   "speaker": "ディーノ",
   "box": "event_lower",
   "jp": "「おまえがディヴァ兄さんを！」",
-  "en": ""
+  "en": "So it was you! You did that to my brother Deva!"
  },
  {
   "id": "ST24C_03",
   "speaker": "ライア",
   "box": "event_lower",
   "jp": "「次はあなたが消える番よ！！」",
-  "en": ""
+  "en": "Now it's your turn to vanish!!"
  },
  {
   "id": "ST24C_04",
   "speaker": "ウィル",
   "box": "event_lower",
   "jp": "「そうか！[k90]ザヴェルは封印の力を保存していたんだな！」",
-  "en": ""
+  "en": "I see! [k90]Zavel had been storing up the power of the seals!"
  },
  {
   "id": "ST24C_05",
   "speaker": "エレノア",
   "box": "event_lower",
   "jp": "「それで封印の鍵がなくても魔族を呼び出せたのね」",
-  "en": ""
+  "en": "And that's how you could summon demons without the keys to the seals."
  },
  {
   "id": "ST24C_06",
   "speaker": "フェリオ",
   "box": "event_lower",
   "jp": "「やれるもんですか！」",
-  "en": ""
+  "en": "I'd like to see you try!"
  }
 ]

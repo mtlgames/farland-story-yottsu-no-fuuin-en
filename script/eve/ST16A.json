@@ -4,83 +4,83 @@
   "speaker": "ディーノ",
   "box": "event_upper",
   "jp": "「殿下ぁ～！」",
-  "en": ""
+  "en": "Your Highnesssss!"
  },
  {
   "id": "ST16A_02",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「ディーノ！？[k50]どうしてここに？」",
-  "en": ""
+  "en": "Dino!? [k50]What are you doing here?"
  },
  {
   "id": "ST16A_03",
   "speaker": "フェリオ",
   "box": "event_upper",
   "jp": "「アリシアまでどうしたの？」",
-  "en": ""
+  "en": "Alicia, you too? What brings you here?"
  },
  {
   "id": "ST16A_04",
   "speaker": "アリシア",
   "box": "event_upper",
   "jp": "「戴冠式に間に合うようにフェルサリア・パレスに来たんですけど、[k115][c]こんなことになっていたものですから」",
-  "en": ""
+  "en": "We came to Felsaria Palace in time for the coronation,[k115][c]but then we found all this had happened..."
  },
  {
   "id": "ST16A_05",
   "speaker": "ディーノ",
   "box": "event_upper",
   "jp": "「あわてて追いかけて来たってわけさ」",
-  "en": ""
+  "en": "So we came running after you."
  },
  {
   "id": "ST16A_06",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「でも、いいのか。[k50]またあの命がけの戦いが待ってるんだぞ」",
-  "en": ""
+  "en": "Are you sure, though? [k50]It's another fight for our lives, you know."
  },
  {
   "id": "ST16A_07",
   "speaker": "ディーノ",
   "box": "event_upper",
   "jp": "「水臭いな。[k90]アークが戦うなら、オレはおまえと一緒に戦うよ」",
-  "en": ""
+  "en": "Hey, what are friends for? [k90]If you're fighting, Arc, I'm fighting with you."
  },
  {
   "id": "ST16A_08",
   "speaker": "アリシア",
   "box": "event_upper",
   "jp": "「わたしも」",
-  "en": ""
+  "en": "So am I."
  },
  {
   "id": "ST16A_09",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「ありがとう・・・[k50]本当にありがとう・・・」",
-  "en": ""
+  "en": "Thank you... [k50]Really, thank you both..."
  },
  {
   "id": "ST16A_10",
   "speaker": "エレノア",
   "box": "event_upper",
   "jp": "「ふーん、[k50]お兄さまには友達がたくさんいるのね」",
-  "en": ""
+  "en": "Hmm, [k50]you have a lot of friends, Brother."
  },
  {
   "id": "ST16A_11",
   "speaker": "ディーノ",
   "box": "event_upper",
   "jp": "「エレノア・・・[k60]さまも作ればいいじゃないか・・・[k70]ですか」",
-  "en": ""
+  "en": "Eleanor...[k60]-sama, you could just make some yourself... [k70]ma'am?"
  },
  {
   "id": "ST16A_12",
   "speaker": "エレノア",
   "box": "event_upper",
   "jp": "「そのうちね」",
-  "en": ""
+  "en": "One of these days."
  }
 ]

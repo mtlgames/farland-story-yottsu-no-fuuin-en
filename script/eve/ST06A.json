@@ -4,55 +4,55 @@
   "speaker": "ルシーダ",
   "box": "event_upper",
   "jp": "「ここがセイレーンたち翼を持つ一族の住む島よ」",
-  "en": ""
+  "en": "This is the island of the Sirens, the winged people."
  },
  {
   "id": "ST06A_02",
   "speaker": "イワン",
   "box": "event_upper",
   "jp": "「ワクワクしますね！」",
-  "en": ""
+  "en": "Ooh, I'm gettin' all excited, guv'nor!"
  },
  {
   "id": "ST06A_03",
   "speaker": "ルシーダ",
   "box": "event_upper",
   "jp": "「なぁに？[k30]結局このお調子者、[k20]連れて来ちゃったの？」",
-  "en": ""
+  "en": "What's this? [k30]So you brought [k20]this clown along after all?"
  },
  {
   "id": "ST06A_04",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「あ、いやぁ、[k50]そういう約束だったから・・・」",
-  "en": ""
+  "en": "Ah, well, [k50]we did promise him, so..."
  },
  {
   "id": "ST06A_05",
   "speaker": "ゴダール",
   "box": "event_upper",
   "jp": "「いいではありませんか。[k50]仲間はたくさんいた方が心強い」",
-  "en": ""
+  "en": "Where is the harm? [k50]The more companions, the stronger we stand!"
  },
  {
   "id": "ST06A_06",
   "speaker": "ドカティ",
   "box": "event_upper",
   "jp": "「ふーむ、[k50]ここも変わったな・・・」",
-  "en": ""
+  "en": "Hrmm, [k50]this place has changed too, eh..."
  },
  {
   "id": "ST06A_07",
   "speaker": "ルシーダ",
   "box": "event_upper",
   "jp": "「セイレーンの長に会わなくちゃ。[k50]村はどこなのかしら？」",
-  "en": ""
+  "en": "We must see the chief of the Sirens. [k50]Now, where is the village?"
  },
  {
   "id": "ST06A_08",
   "speaker": "ゴダール",
   "box": "event_upper",
   "jp": "「あそこにいる人は誰ですかな？」",
-  "en": ""
+  "en": "And who might that be over there?"
  }
 ]

@@ -4,13 +4,13 @@
   "speaker": "黒騎士 (ディヴァ)",
   "box": "event_upper",
   "jp": "「ふふふ。[k50]どうだ。[k50]わたしの力は何者にも勝る・・・」",
-  "en": ""
+  "en": "Heh heh heh. [k50]You see? [k50]My power surpasses all others..."
  },
  {
   "id": "ST09H_02",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「あぁ・・・[k50]フェリオ・・[k50]ごめん」",
-  "en": ""
+  "en": "Ugh... [k50]Ferio... [k50]I'm sorry."
  }
 ]

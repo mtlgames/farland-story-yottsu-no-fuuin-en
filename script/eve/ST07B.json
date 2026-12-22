@@ -4,34 +4,34 @@
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「なんだこいつらは！？」",
-  "en": ""
+  "en": "Who are these guys!?"
  },
  {
   "id": "ST07B_02",
   "speaker": "アリシア",
   "box": "event_lower",
   "jp": "「傷つけてはいけません。[k50]街の人です！」",
-  "en": ""
+  "en": "You mustn't hurt them. [k50]They're townspeople!"
  },
  {
   "id": "ST07B_03",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「でもこのままじゃ先に進めない」",
-  "en": ""
+  "en": "But we can't get any further like this."
  },
  {
   "id": "ST07B_04",
   "speaker": "イワン",
   "box": "event_lower",
   "jp": "「しかし、[k30]なんだって街の人が？」",
-  "en": ""
+  "en": "But, guv'nor, [k30]what's got into the townsfolk?"
  },
  {
   "id": "ST07B_05",
   "speaker": "パミラ",
   "box": "event_upper",
   "jp": "「誰かに操られてるみたいですの・・・」",
-  "en": ""
+  "en": "Someone is controlling them, I do believe..."
  }
 ]

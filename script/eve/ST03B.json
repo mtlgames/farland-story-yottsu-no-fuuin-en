@@ -4,90 +4,90 @@
   "speaker": "ディーノ",
   "box": "event_upper",
   "jp": "「くっ・・・痛た」",
-  "en": ""
+  "en": "Urgh... Ow, ow."
  },
  {
   "id": "ST03B_02",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "[w5]「ディーノじゃないか！」",
-  "en": ""
+  "en": "[w5]Dino, is that you!?"
  },
  {
   "id": "ST03B_03",
   "speaker": "ディーノ",
   "box": "event_upper",
   "jp": "「アーク！？どうしてこんなところに」",
-  "en": ""
+  "en": "Arc!? What are you doing in a place like this?"
  },
  {
   "id": "ST03B_04",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「おまえこそどうしたんだ？」",
-  "en": ""
+  "en": "I could ask you the same! What happened?"
  },
  {
   "id": "ST03B_05",
   "speaker": "ディーノ",
   "box": "event_upper",
   "jp": "[w5]「ディヴァ兄さんの行方を探してるうちに戦いに巻き込まれちまってな・・・」",
-  "en": ""
+  "en": "[w5]I was out looking for my brother Deva and got mixed up in the fighting..."
  },
  {
   "id": "ST03B_06",
   "speaker": "ランティア",
   "box": "event_lower",
   "jp": "「ディヴァがいなくなったのか？」",
-  "en": ""
+  "en": "Deva's gone missing?"
  },
  {
   "id": "ST03B_07",
   "speaker": "ディーノ",
   "box": "event_upper",
   "jp": "「えぇ。アークに負けた、次の日から・・・」",
-  "en": ""
+  "en": "Yes, sir. Since the day after he lost to Arc..."
  },
  {
   "id": "ST03B_08",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「ディヴァが・・・」",
-  "en": ""
+  "en": "Deva..."
  },
  {
   "id": "ST03B_09",
   "speaker": "ディーノ",
   "box": "event_upper",
   "jp": "「そのあと兄さんを占ったら、[k40]不吉な影が見えたもんで心配になってな」",
-  "en": ""
+  "en": "After that I read his fortune, [k40]and there was this ominous shadow. Got me worried."
  },
  {
   "id": "ST03B_10",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「そうか・・・」",
-  "en": ""
+  "en": "I see..."
  },
  {
   "id": "ST03B_11",
   "speaker": "ディーノ",
   "box": "event_upper",
   "jp": "「ところでアーク。仲間に入れてくれないか？[k30]一緒の方がオレも心強い」",
-  "en": ""
+  "en": "Say, Arc. Mind if I join you? [k30]I'd feel a lot better with company."
  },
  {
   "id": "ST03B_12",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「もちろんさ。[k40]ディヴァを探すのならボクも協力したいし」",
-  "en": ""
+  "en": "Of course not. [k40]If you're looking for Deva, I want to help too."
  },
  {
   "id": "ST03B_13",
   "speaker": "ディーノ",
   "box": "event_upper",
   "jp": "「ありがとう。[k30]それじゃ大した力もないがお願いするよ」",
-  "en": ""
+  "en": "Thanks. [k30]I'm not all that strong, but I'll do what I can."
  }
 ]

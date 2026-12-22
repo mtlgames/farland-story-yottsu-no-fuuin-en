@@ -4,111 +4,111 @@
   "speaker": "ルシーダ",
   "box": "event_lower",
   "jp": "「入口がない？」",
-  "en": ""
+  "en": "There's no entrance?"
  },
  {
   "id": "ST11B_02",
   "speaker": "ドカティ",
   "box": "event_lower",
   "jp": "「これも仕掛けの一つなんじゃ。[k70]これと同じ入り口が向こうにもあるんでな、[k100][c]ほれ、その中央のくぼみにボタンがあるじゃろ？[k140][c]それを向こうのボタンと一緒に踏めば開く」",
-  "en": ""
+  "en": "That's one of the tricks to it. [k70]There's another entrance just like this over yonder.[k100][c]See the button in that hollow in the middle, eh?[k140][c]Step on it and the other one together, and it opens."
  },
  {
   "id": "ST11B_03",
   "speaker": "パミラ",
   "box": "event_lower",
   "jp": "「すごい仕掛けですのね」",
-  "en": ""
+  "en": "What a splendid contraption, I must say."
  },
  {
   "id": "ST11B_04",
   "speaker": "ミリア",
   "box": "event_lower",
   "jp": "「わたしは体が軽いから、[k50]スイッチは押せないね。[k90]るんるん」",
-  "en": ""
+  "en": "I'm light as a feather, [k50]so I can't press the switch. [k90]La-la-laaa!"
  },
  {
   "id": "ST11B_05",
   "speaker": "リーサ",
   "box": "event_lower",
   "jp": "「・・・そんなに変わらないでしょ？」",
-  "en": ""
+  "en": "...You're not that much lighter than me, are you?"
  },
  {
   "id": "ST11B_06",
   "speaker": "ランティア",
   "box": "event_lower",
   "jp": "「な、中の仕掛けも、[k30]おおかたそんな感じだったな？」",
-  "en": ""
+  "en": "S-so, the tricks inside [k30]were mostly like that too, weren't they?"
  },
  {
   "id": "ST11B_07",
   "speaker": "ドカティ",
   "box": "event_lower",
   "jp": "「あぁ。[k50]ただし、[k20]入ってすぐに扉があるがその鍵は踏んではいかんぞ。",
-  "en": ""
+  "en": "They were. [k50]Only, [k20]there's a door just inside. Don't you go stepping on the switch for it."
  },
  {
   "id": "ST11B_08",
   "speaker": "ドカティ",
   "box": "event_lower",
   "jp": "・・・死ぬことになる」",
-  "en": ""
+  "en": "...It'll be the death of you."
  },
  {
   "id": "ST11B_09",
   "speaker": "ルシーダ",
   "box": "event_lower",
   "jp": "「わかったわ」",
-  "en": ""
+  "en": "Very well, dear."
  },
  {
   "id": "ST11B_10",
   "speaker": "ドカティ",
   "box": "event_lower",
   "jp": "「おっと、[k20]いかん・・・忘れとった。[k50]聖剣の箱には鍵が必要じゃった・・・」",
-  "en": ""
+  "en": "Oops, [k20]blast it... I clean forgot. [k50]The Holy Sword's chest needs a key..."
  },
  {
   "id": "ST11B_11",
   "speaker": "アリーナ",
   "box": "event_lower",
   "jp": "「あきれた人ね。",
-  "en": ""
+  "en": "You're hopeless!"
  },
  {
   "id": "ST11B_12",
   "speaker": "アリーナ",
   "box": "event_lower",
   "jp": "どこにあるの？」",
-  "en": ""
+  "en": "So where is it?"
  },
  {
   "id": "ST11B_13",
   "speaker": "ドカティ",
   "box": "event_lower",
   "jp": "「ここから北の池の中央じゃ。[k90]木の下に埋めてある。[k90][c]空を飛べる者しか入れないがな」",
-  "en": ""
+  "en": "In the middle of the pond north of here. [k90]It's buried under a tree.[k90][c]Mind you, only folk who can fly can get in there."
  },
  {
   "id": "ST11B_14",
   "speaker": "ミリア",
   "box": "event_lower",
   "jp": "「そう。[k50]じゃ、[k20]わたしたちが行くしかないようね。",
-  "en": ""
+  "en": "I see. [k50]Then [k20]I guess it's up to us to go!"
  },
  {
   "id": "ST11B_15",
   "speaker": "ミリア",
   "box": "event_lower",
   "jp": "スイッチは任せたよ、[k30]リーサさん」",
-  "en": ""
+  "en": "The switch is all yours, [k30]Lisa-san!"
  },
  {
   "id": "ST11B_16",
   "speaker": "リーサ",
   "box": "event_lower",
   "jp": "「もぉ、[k40]わたしだって、[k20]そんなに重くない！」",
-  "en": ""
+  "en": "Oh, honestly! [k40]I'm [k20]not that heavy either!"
  }
 ]

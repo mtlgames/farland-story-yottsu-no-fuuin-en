@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate is next. `build/farland_en.bin` has the English engine, menus and system messages; story, names, items and graphics are still Japanese.
+- **Phase:** 7. Insert, fit, check is next. The whole script is in English and `build/farland_en.bin` holds it, with the title, command menus, range marks and staff roll redrawn. Not on screen yet: the lines the game only speaks and the movie subtitles.
 - **Done:**
   - Phase 0 (2026-12-22): repo wired, tools fetched, original disc boots to the title menu, guard hook active.
   - Phase 1 (2026-12-22): recon written up in `docs/re/` (start at its README). `tests/test_recon.py` proves the facts marked (test) on the original disc; it extracts the disc to `work/disc/tree` when that is missing.
@@ -11,18 +11,22 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Phase 3 (2026-12-22): `tools/build.py` rebuilds the disc byte for byte and moves files that outgrow their place (rules: `docs/re/files.md`, "Rebuilding the disc"). A disc with every file but the movies and streamed music moved ran 68 sample scenes; 66 shots equal the original's, the other two are a movie frame and a random attack. `tools/lzss.py` packs every LZSS block on the disc byte-identical. Not tried: moving an STR or XA file.
   - Phase 4 (2026-12-22): all 2046 strings are in `script/` as JSON (`tools/script.py`), with speaker, box, references, number offsets and copy lengths. `test_script` rebuilds all 180 files with text byte for byte from the Japanese and shows that no kana is left elsewhere on the disc (movies and music aside). About 20 strings phase 1 had missed are in; the developer battle menu is proven unreachable.
   - Phase 5 (2026-12-22): the English text engine (`asm/engine.asm`, `tools/engine.py`; how it works: `docs/re/engine.md`): proportional fonts, strings of any length, tokens in place of cut names. `tools/build.py --markers` makes a disc where every untranslated string shows its id; its tours reached every box, and `docs/boxes.tsv` holds each box's size with a picture (`work/qa/shots/`, made by `tools/box_shots.py`, not in git). 18 new debug scenes force the rare messages (memory card errors, refusals, class change). The 160 menu and system strings are in English already.
-- **Next:** phase 6:
-  - Settle the names in `glossary.md` from `docs/re/names.md` first, then the script in batches: 1305 event lines, items and their descriptions, attack names. Enter with `tools/script.py enter FILE.tsv`; `tools/boxes_check.py` is the width gate.
-  - Graphics text beside it (`docs/re/graphics.md`): the command menus, the 直接 / 間接 range marks (G4), title, chapter and staff roll pictures.
+  - Phase 6 (2026-12-23): all 2448 lines are in English: 1305 event lines, names, items, attacks, messages, and two new files made by listening: `script/voice.json` (169 lines the Japanese game speaks without showing them, D16) and `script/movies.json` (233 timed subtitles). Every batch and every chapter was read by an independent reviewer (`tools/review.py`); what they found is fixed. `tools/translated.py` checks it all; its story verdicts are in `work/qa/story/`, not in git (a fresh clone has to run `tools/review.py story` first).
+  - The graphics text is redrawn by `tools/gfx.py` when the disc is built (`docs/re/graphics.md`).
+- **Next:** phase 7:
+  - Show `script/voice.json` in the game: a dialogue window with each spoken line (plan: `docs/re/engine.md`, "Lines the game only speaks"). The plot can't be followed without it: Gil's whole part is spoken only.
+  - Draw the subtitles of `script/movies.json` over the movies at run time, and the English title card in SINE01 (plan: `docs/re/engine.md`, D12).
+  - Time: long lines may type on after the voice, and the `[k40][c]` page breaks added to long spoken lines are guesses. Check them in the game.
+  - `docs/polish.md`: what is still unticked.
+  - Then the one-command check with `romdiff`-style limits on what the build may change.
 - **Known hard parts for later phases:**
   - Dialogue: 113 pixels, 5 lines a page, about 115 letters; lines are voiced and timed.
   - Attack names follow "X casts a spell!" directly: each starts with `\n[_][_]` (the lint checks it).
   - Battle sentences are built from pieces; where one piece serves two sentences, field `en_at` gives a place its own English.
   - The game relies on Japanese text filling its rows in two known places, the quantity list and the refused trade (both fixed). Compare every menu with the original side by side, not the English alone.
-  - 44 shop greetings (events 132-176) are voice only: they get a line in the dialogue box (D13), not built yet.
-  - 18.5 minutes of voiced movies need subtitles drawn at run time (D12; plan in `docs/re/engine.md`, not built yet); the opening movie has Japanese drawn in the picture.
   - Battle messages exist twice with different wording: in the battle scene and on the map (battle animation off).
-  - The staff roll (16 pages) and the movies' speech are not in `script/`: they are graphics and video work (`docs/re/graphics.md`, G5-G8).
-- **Open bugs:** none.
+- **Open bugs:** none in the build. Left out: a prayer in SINE09 (about 75-81 s) whose words can't be made out has no subtitle.
 - **Waiting on the user** (not blocking; defaults apply until answered):
-  - Name spellings: `docs/re/names.md` has proposals. No official English names were found, and the PC-FX fan patch's spellings couldn't be read.
+  - Names are settled as in `glossary.md` (D14); no official English spellings were found.
+  - The title logo: the game's logo was already English (FARLAND STORY). The kana under it and 四つの封印 were replaced by "The Four Seals" (D15). If the Japanese subtitle should stay, take `TITLE.SP3` out of `gfx.files()`.
+  - Staff and voice actors' names in the staff roll (`gfx/staff.txt`) are the most likely readings of the kanji; no source for them was found. Corrections are welcome.

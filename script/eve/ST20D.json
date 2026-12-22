@@ -4,174 +4,174 @@
   "speaker": "お雪ちゃん",
   "box": "event_upper",
   "jp": "「あれ・・・[k50]アタシ・・・」",
-  "en": ""
+  "en": "Oh... [k50]I..."
  },
  {
   "id": "ST20D_02",
   "speaker": "ルシーダ",
   "box": "event_lower",
   "jp": "「気がついた？」",
-  "en": ""
+  "en": "Are you awake, dear?"
  },
  {
   "id": "ST20D_03",
   "speaker": "お雪ちゃん",
   "box": "event_upper",
   "jp": "「エルフ・・・？[k50]どうしてアタシここにいるヨ？」",
-  "en": ""
+  "en": "Elf...? [k50]Why I am here, huh?"
  },
  {
   "id": "ST20D_04",
   "speaker": "リーサ",
   "box": "event_lower",
   "jp": "「無理に起こされたみたいね」",
-  "en": ""
+  "en": "It looks like someone forced you awake."
  },
  {
   "id": "ST20D_05",
   "speaker": "お雪ちゃん",
   "box": "event_upper",
   "jp": "「うん・・・[k50]すごぉくこわいゆめをみたヨ・・・[k120][c]くろいめをしたきもちわるいおばけに・・・」",
-  "en": ""
+  "en": "Uh-huh... [k50]I have dream, sooo scary...[k120][c]Yucky ghost with black, black eyes..."
  },
  {
   "id": "ST20D_06",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「ギルだ！」",
-  "en": ""
+  "en": "That's Gil!"
  },
  {
   "id": "ST20D_07",
   "speaker": "ルシーダ",
   "box": "event_lower",
   "jp": "「ギル？」",
-  "en": ""
+  "en": "Gil?"
  },
  {
   "id": "ST20D_08",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「今追っているヤツだ」",
-  "en": ""
+  "en": "He's the one we're after."
  },
  {
   "id": "ST20D_09",
   "speaker": "ルシーダ",
   "box": "event_lower",
   "jp": "「それじゃ、[k40]そいつを倒すまで恐い思いをする精霊が増えるかも知れないのね」",
-  "en": ""
+  "en": "Then until he's beaten, [k40]more and more spirits may be frightened like this."
  },
  {
   "id": "ST20D_10",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「そういうことだ」",
-  "en": ""
+  "en": "I'm afraid so."
  },
  {
   "id": "ST20D_11",
   "speaker": "ルシーダ",
   "box": "event_lower",
   "jp": "「行きましょう、[k30]殿下。[k50]引き下がるわけには行かないわ」",
-  "en": ""
+  "en": "Let's go, [k30]Your Highness. [k50]We can't very well back down now."
  },
  {
   "id": "ST20D_12",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「もちろんだ」",
-  "en": ""
+  "en": "Of course not."
  },
  {
   "id": "ST20D_13",
   "speaker": "お雪ちゃん",
   "box": "event_upper",
   "jp": "「あの・・・」",
-  "en": ""
+  "en": "Um..."
  },
  {
   "id": "ST20D_14",
   "speaker": "アリーナ",
   "box": "event_lower",
   "jp": "「なぁーに？」",
-  "en": ""
+  "en": "Yeees?"
  },
  {
   "id": "ST20D_15",
   "speaker": "お雪ちゃん",
   "box": "event_upper",
   "jp": "「このさきに、[k40]すごくこわいおばけがたくさんいるヨ。[k110][c]アタシ、[k30]ちょっとだけおぼえてるけど、[k50][c]みたこともないおばけたちが、[k30]たくさんならんでるヨ・・・」",
-  "en": ""
+  "en": "Up ahead, [k40]is lots of very scary ghosts, yes.[k110][c]I only [k30]remember little bit, but...[k50][c]Ghosts I never see before, [k30]all standing in rows, yes..."
  },
  {
   "id": "ST20D_16",
   "speaker": "ドカティ",
   "box": "event_lower",
   "jp": "「そここそヤツらが結集している場所に違いありませんな」",
-  "en": ""
+  "en": "That must be the very place where the blackguards are gathering, I tell you."
  },
  {
   "id": "ST20D_17",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「あぁ、[k30]そうだな。[k50]そこでケリをつけよう！」",
-  "en": ""
+  "en": "Yes, [k30]it must be. [k50]Let's settle things there!"
  },
  {
   "id": "ST20D_18",
   "speaker": "お雪ちゃん",
   "box": "event_upper",
   "jp": "「アタシがそこまでアンナイするヨ」",
-  "en": ""
+  "en": "I show you way there, okay!"
  },
  {
   "id": "ST20D_19",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「でも、[k30]とても危険なんだよ」",
-  "en": ""
+  "en": "But [k30]it's really dangerous."
  },
  {
   "id": "ST20D_20",
   "speaker": "お雪ちゃん",
   "box": "event_upper",
   "jp": "「アタシのアンナイなしで、[k30]このユキヤマをこえるなんてムリネ。[k90][c]このあたりは『ドラゴン・ロード』っていうくらい[k120][c]まがりくねったミチがつづいているヨ。[k90][c]ユキがふったらゼッタイにいきてぬけだせないから」",
-  "en": ""
+  "en": "Without me to show way, [k30]you never cross this snowy mountain, no no![k90][c]Is called \"Dragon Road\" here,[k120][c]because path goes twisty, twisty, on and on.[k90][c]Once snow falls, you never get out alive, never!"
  },
  {
   "id": "ST20D_21",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「そうなのか・・・。",
-  "en": ""
+  "en": "I see..."
  },
  {
   "id": "ST20D_22",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "それじゃ、[k30]案内をお願いするよ」",
-  "en": ""
+  "en": "In that case, [k30]please be our guide."
  },
  {
   "id": "ST20D_23",
   "speaker": "お雪ちゃん",
   "box": "event_upper",
   "jp": "「わかったネ。[k50]ついてきて！」",
-  "en": ""
+  "en": "Okay, yes! [k50]You come with me!"
  },
  {
   "id": "ST20D_24",
   "speaker": "アリシア",
   "box": "event_lower",
   "jp": "「元気のいい子ですねぇ」",
-  "en": ""
+  "en": "What a lively little girl she is."
  },
  {
   "id": "ST20D_25",
   "speaker": "フェリオ",
   "box": "event_lower",
   "jp": "「ほんと」",
-  "en": ""
+  "en": "Isn't she?"
  }
 ]

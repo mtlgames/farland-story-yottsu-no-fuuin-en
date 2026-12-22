@@ -7,7 +7,7 @@
   "box": "stage_card",
   "copy": 20,
   "jp": "     魔王の魔界     ",
-  "en": ""
+  "en": "[@1]The Demon King's Demon World"
  },
  {
   "id": "80020024",
@@ -17,7 +17,7 @@
   "box": "stage_card",
   "copy": 20,
   "jp": "   うたかたの魔界   ",
-  "en": ""
+  "en": "[@14]The Fleeting Demon World"
  },
  {
   "id": "8002003c",
@@ -27,7 +27,7 @@
   "box": "stage_card",
   "copy": 20,
   "jp": "    悲しみの迷城    ",
-  "en": ""
+  "en": "[@15]The Labyrinth of Sorrow"
  },
  {
   "id": "80020054",
@@ -37,7 +37,7 @@
   "box": "stage_card",
   "copy": 20,
   "jp": "      最後の砦      ",
-  "en": ""
+  "en": "[@26]The Last Stronghold"
  },
  {
   "id": "8002006c",
@@ -47,7 +47,7 @@
   "box": "stage_card",
   "copy": 20,
   "jp": "  ドラゴン・ロード  ",
-  "en": ""
+  "en": "[@48]Dragon Road"
  },
  {
   "id": "80020084",
@@ -57,7 +57,7 @@
   "box": "stage_card",
   "copy": 20,
   "jp": "     騒乱の雪原     ",
-  "en": ""
+  "en": "[@30]Snowfield of Strife"
  },
  {
   "id": "8002009c",
@@ -67,7 +67,7 @@
   "box": "stage_card",
   "copy": 20,
   "jp": "      幻影の城      ",
-  "en": ""
+  "en": "[@35]Castle of Illusions"
  },
  {
   "id": "800200b4",
@@ -77,7 +77,7 @@
   "box": "stage_card",
   "copy": 20,
   "jp": "      嘆きの村      ",
-  "en": ""
+  "en": "[@36]Village of Lament"
  },
  {
   "id": "800200cc",
@@ -87,7 +87,7 @@
   "box": "stage_card",
   "copy": 20,
   "jp": "      前線基地      ",
-  "en": ""
+  "en": "[@26]The Front-Line Base"
  },
  {
   "id": "800200e4",
@@ -97,7 +97,7 @@
   "box": "stage_card",
   "copy": 20,
   "jp": "  よみがえる魔たち  ",
-  "en": ""
+  "en": "[@41]Demons Reborn"
  },
  {
   "id": "800200fc",
@@ -107,7 +107,7 @@
   "box": "stage_card",
   "copy": 20,
   "jp": "   新たなる旅立ち   ",
-  "en": ""
+  "en": "[@36]A New Departure"
  },
  {
   "id": "80020114",
@@ -117,7 +117,7 @@
   "box": "stage_card",
   "copy": 20,
   "jp": "        魔界        ",
-  "en": ""
+  "en": "[@36]The Demon World"
  },
  {
   "id": "8002012c",
@@ -127,7 +127,7 @@
   "box": "stage_card",
   "copy": 20,
   "jp": "        魔城        ",
-  "en": ""
+  "en": "[@33]The Demon Castle"
  },
  {
   "id": "80020144",
@@ -137,7 +137,7 @@
   "box": "stage_card",
   "copy": 20,
   "jp": "     力求めし者     ",
-  "en": ""
+  "en": "[@23]He Who Sought Power"
  },
  {
   "id": "8002015c",
@@ -147,7 +147,7 @@
   "box": "stage_card",
   "copy": 20,
   "jp": "   聖なるものたち   ",
-  "en": ""
+  "en": "[@43]The Holy Ones"
  },
  {
   "id": "80020174",
@@ -157,7 +157,7 @@
   "box": "stage_card",
   "copy": 20,
   "jp": "     黒き闇の牙     ",
-  "en": ""
+  "en": "[@31]Fangs of Darkness"
  },
  {
   "id": "8002018c",
@@ -167,7 +167,7 @@
   "box": "stage_card",
   "copy": 20,
   "jp": "      迷いの城      ",
-  "en": ""
+  "en": "[@28]Castle of Confusion"
  },
  {
   "id": "800201a4",
@@ -177,7 +177,7 @@
   "box": "stage_card",
   "copy": 20,
   "jp": " 古より目覚めしもの ",
-  "en": ""
+  "en": "[@15]Awakened from Antiquity"
  },
  {
   "id": "800201bc",
@@ -187,7 +187,7 @@
   "box": "stage_card",
   "copy": 20,
   "jp": "      眠りの街      ",
-  "en": ""
+  "en": "[@32]The Sleeping Town"
  },
  {
   "id": "800201d4",
@@ -197,7 +197,7 @@
   "box": "stage_card",
   "copy": 20,
   "jp": "      封印の島      ",
-  "en": ""
+  "en": "[@41]Isle of the Seal"
  },
  {
   "id": "800201ec",
@@ -207,7 +207,7 @@
   "box": "stage_card",
   "copy": 20,
   "jp": "ラメ・ニクト城の攻防",
-  "en": ""
+  "en": "[@12]Siege of Rame Nikt Castle"
  },
  {
   "id": "80020204",
@@ -217,7 +217,7 @@
   "box": "stage_card",
   "copy": 20,
   "jp": "      精霊の森      ",
-  "en": ""
+  "en": "[@36]Forest of Spirits"
  },
  {
   "id": "8002021c",
@@ -227,7 +227,7 @@
   "box": "stage_card",
   "copy": 20,
   "jp": "   裏切りの果てに   ",
-  "en": ""
+  "en": "[@24]Where Betrayal Leads"
  },
  {
   "id": "80020234",
@@ -237,7 +237,7 @@
   "box": "stage_card",
   "copy": 20,
   "jp": "    ドワーフの村    ",
-  "en": ""
+  "en": "[@29]The Dwarven Village"
  },
  {
   "id": "8002024c",
@@ -247,7 +247,7 @@
   "box": "stage_card",
   "copy": 20,
   "jp": "    魔導の目覚め    ",
-  "en": ""
+  "en": "[@21]The Dark Arts Awaken"
  },
  {
   "id": "800207ec",
@@ -266,7 +266,7 @@
   ],
   "box": "save_slot",
   "jp": "魔王の魔界",
-  "en": ""
+  "en": "The Demon King's Demon World"
  },
  {
   "id": "80020ca0",
@@ -275,7 +275,7 @@
   ],
   "box": "save_slot",
   "jp": "うたかたの魔界",
-  "en": ""
+  "en": "The Fleeting Demon World"
  },
  {
   "id": "80020cb0",
@@ -284,7 +284,7 @@
   ],
   "box": "save_slot",
   "jp": "悲しみの迷城",
-  "en": ""
+  "en": "The Labyrinth of Sorrow"
  },
  {
   "id": "80020cc0",
@@ -293,7 +293,7 @@
   ],
   "box": "save_slot",
   "jp": "最後の砦",
-  "en": ""
+  "en": "The Last Stronghold"
  },
  {
   "id": "80020ccc",
@@ -302,7 +302,7 @@
   ],
   "box": "save_slot",
   "jp": "ドラゴン・ロード",
-  "en": ""
+  "en": "Dragon Road"
  },
  {
   "id": "80020ce0",
@@ -311,7 +311,7 @@
   ],
   "box": "save_slot",
   "jp": "騒乱の雪原",
-  "en": ""
+  "en": "Snowfield of Strife"
  },
  {
   "id": "80020cec",
@@ -320,7 +320,7 @@
   ],
   "box": "save_slot",
   "jp": "幻影の城",
-  "en": ""
+  "en": "Castle of Illusions"
  },
  {
   "id": "80020cf8",
@@ -329,7 +329,7 @@
   ],
   "box": "save_slot",
   "jp": "嘆きの村",
-  "en": ""
+  "en": "Village of Lament"
  },
  {
   "id": "80020d04",
@@ -338,7 +338,7 @@
   ],
   "box": "save_slot",
   "jp": "前線基地",
-  "en": ""
+  "en": "The Front-Line Base"
  },
  {
   "id": "80020d10",
@@ -347,7 +347,7 @@
   ],
   "box": "save_slot",
   "jp": "よみがえる魔たち",
-  "en": ""
+  "en": "Demons Reborn"
  },
  {
   "id": "80020d24",
@@ -356,7 +356,7 @@
   ],
   "box": "save_slot",
   "jp": "新たなる旅立ち",
-  "en": ""
+  "en": "A New Departure"
  },
  {
   "id": "80020d34",
@@ -365,7 +365,7 @@
   ],
   "box": "save_slot",
   "jp": "魔界",
-  "en": ""
+  "en": "The Demon World"
  },
  {
   "id": "80020d3c",
@@ -374,7 +374,7 @@
   ],
   "box": "save_slot",
   "jp": "魔城",
-  "en": ""
+  "en": "The Demon Castle"
  },
  {
   "id": "80020d44",
@@ -383,7 +383,7 @@
   ],
   "box": "save_slot",
   "jp": "力求めし者",
-  "en": ""
+  "en": "He Who Sought Power"
  },
  {
   "id": "80020d50",
@@ -392,7 +392,7 @@
   ],
   "box": "save_slot",
   "jp": "聖なるものたち",
-  "en": ""
+  "en": "The Holy Ones"
  },
  {
   "id": "80020d60",
@@ -401,7 +401,7 @@
   ],
   "box": "save_slot",
   "jp": "黒き闇の牙",
-  "en": ""
+  "en": "Fangs of Darkness"
  },
  {
   "id": "80020d6c",
@@ -410,7 +410,7 @@
   ],
   "box": "save_slot",
   "jp": "迷いの城",
-  "en": ""
+  "en": "Castle of Confusion"
  },
  {
   "id": "80020d78",
@@ -419,7 +419,7 @@
   ],
   "box": "save_slot",
   "jp": "古より目覚めしもの",
-  "en": ""
+  "en": "Awakened from Antiquity"
  },
  {
   "id": "80020d8c",
@@ -428,7 +428,7 @@
   ],
   "box": "save_slot",
   "jp": "眠りの街",
-  "en": ""
+  "en": "The Sleeping Town"
  },
  {
   "id": "80020d98",
@@ -437,7 +437,7 @@
   ],
   "box": "save_slot",
   "jp": "封印の島",
-  "en": ""
+  "en": "Isle of the Seal"
  },
  {
   "id": "80020da4",
@@ -446,7 +446,7 @@
   ],
   "box": "save_slot",
   "jp": "ラメ・ニクト城の攻防",
-  "en": ""
+  "en": "Siege of Rame Nikt Castle"
  },
  {
   "id": "80020dbc",
@@ -455,7 +455,7 @@
   ],
   "box": "save_slot",
   "jp": "精霊の森",
-  "en": ""
+  "en": "Forest of Spirits"
  },
  {
   "id": "80020dc8",
@@ -464,7 +464,7 @@
   ],
   "box": "save_slot",
   "jp": "裏切りの果てに",
-  "en": ""
+  "en": "Where Betrayal Leads"
  },
  {
   "id": "80020dd8",
@@ -473,7 +473,7 @@
   ],
   "box": "save_slot",
   "jp": "ドワーフの村",
-  "en": ""
+  "en": "The Dwarven Village"
  },
  {
   "id": "80020de8",
@@ -482,6 +482,6 @@
   ],
   "box": "save_slot",
   "jp": "魔導の目覚め",
-  "en": ""
+  "en": "The Dark Arts Awaken"
  }
 ]

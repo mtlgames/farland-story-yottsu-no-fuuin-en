@@ -4,34 +4,34 @@
   "speaker": "ランティア",
   "box": "event_lower",
   "jp": "「チッ。[k50]やっぱりこっちも魔物で固められたか」",
-  "en": ""
+  "en": "Tch. [k50]Monsters all over this side too, just as I thought."
  },
  {
   "id": "ST02A_02",
   "speaker": "アリシア",
   "box": "event_lower",
   "jp": "「こっちもって、[k50]予測してらしたんですか？」",
-  "en": ""
+  "en": "This side too? [k50]You mean you expected this?"
  },
  {
   "id": "ST02A_03",
   "speaker": "ランティア",
   "box": "event_lower",
   "jp": "「ここには[k30]ヤツらがもっとも恐れている戦士がいるからな」",
-  "en": ""
+  "en": "Well, this is home [k30]to the warrior they fear the most."
  },
  {
   "id": "ST02A_04",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「それが頼りになる人ですね？」",
-  "en": ""
+  "en": "And that's the person we can count on?"
  },
  {
   "id": "ST02A_05",
   "speaker": "ランティア",
   "box": "event_lower",
   "jp": "「そう、[k20]誰よりも勇敢な戦士だ」",
-  "en": ""
+  "en": "Right. [k20]There's no braver warrior anywhere."
  }
 ]

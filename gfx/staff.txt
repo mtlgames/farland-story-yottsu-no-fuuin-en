@@ -1,0 +1,157 @@
+# The staff roll in English (tools/gfx.py staff_roll). A line --- starts the next page.
+# row (16 pixels, 1-14), x in pixels (8-248) or c for centred, text
+1 c Programming
+3 16 Tomio Kawakami
+3 136 Field
+5 16 Atsuya Takahashi
+5 136 Animation
+7 16 Hiroyuki Fujiwara
+7 136 Battle System
+9 16 Kenji Shinohara
+9 136 Menu System
+11 16 Hironori Horikawa
+11 136 Event System
+---
+2 c Graphics
+4 24 Yoshie Ishibashi
+4 136 Ryoko Okumura
+5 24 Akihiko Nakajima
+5 136 Nobuyuki Nagano
+6 24 Kazuya Maekawa
+6 136 Yasutoshi Maeda
+7 24 Toru Nitanda
+9 c CG Effects
+11 c Tsuyoshi Yamada
+---
+1 c Sound
+3 c Atsuyoshi Isemura
+5 c Planning Assistance
+7 24 Toyozumi Sakai
+7 136 Toshihide Kanazawa
+8 24 Kimimitsu Hanai
+8 136 Toru Nitanda
+10 c Digital Editing
+12 24 Atsuya Takahashi
+12 136 Akira Toba
+13 24 Yoshitaka Michihata
+---
+1 c Cast
+3 16 Arc
+3 120 Jun'ichi Kanemaru
+5 16 Ferio
+5 120 Maria Kawamura
+7 16 Alicia
+7 120 Satomi Korogi
+9 16 Lantia
+9 120 Shuichi Ikeda
+11 16 Dokati
+11 120 Takeshi Aono
+---
+1 c Cast
+3 16 Godard
+3 120 Akio Otsuka
+5 16 Deva
+5 120 Kaneto Shiozawa
+7 16 Gil
+7 120 Shigeru Chiba
+9 16 Will
+9 120 Sho Hayami
+11 16 Lucida
+11 120 Rei Sakuma
+---
+1 c Cast
+3 16 Kai
+3 120 Toshihiko Seki
+5 16 Dino
+5 120 Takehito Koyasu
+7 16 Lisa / Mel
+7 120 Kumiko Nishihara
+9 16 Miria
+9 120 Emi Shinohara
+11 16 Eleanor
+11 120 Yumi Toma
+---
+1 c Cast
+3 16 Pamela
+3 120 Mika Kanai
+5 16 Alina
+5 120 Hekiru Shiina
+7 16 Raia / Queen
+7 120 Yayoi Jinguji
+9 16 Imaira /
+9 120 Kumiko Watanabe
+10 16 Succubus
+12 16 Ivan
+12 120 Yuji Ueda
+---
+1 c Cast
+3 16 Oyuki-chan
+3 120 Makoto Tsumura
+5 16 Heisen /
+5 120 Hideaki Ono
+6 16 Kaiser
+8 16 Citizen A
+8 120 Takehiro Murozono
+10 16 Citizen B
+10 120 Shu Saito
+---
+6 c Mohad / Narration
+8 c Ichiro Nagai
+---
+2 c Animation
+4 16 Planning
+4 136 TGL
+6 16 Director
+6 136 Kazuyuki Hirokawa
+8 16 Scenario
+8 136 TGL
+10 c Character Design
+12 c Kazue Yamamoto (TGL)
+---
+2 16 Art Director
+2 128 Chitose Asakura
+4 16 Photography
+4 128 Masahide Okino
+6 16 Editing
+6 128 Morita Editing
+8 16 Production
+8 128 Hideo Deguchi
+---
+2 c Music
+4 c Atsuyoshi Isemura (TGL)
+7 16 Sound Direction
+7 128 Kazuhiro Wakabayashi
+9 c Sound Effects
+11 c Michihiro Ito (Sound Ring)
+---
+1 c Mixing
+3 c Tokyo TV Center Studio
+5 c Recording Production
+7 c Omnibus Promotion
+9 c Animation Production
+11 c Studio Deen
+---
+1 c PlayStation Version
+2 c Development Staff
+4 c Programming
+6 c Hideharu Suyama
+8 c Tomio Kawakami
+10 c Graphics
+12 c Toru Nitanda
+---
+2 c Special Thanks
+4 c Masao Masutani (NEC HE)
+6 c NEC HE
+7 24 Nobuhiro Takagaki
+7 144 Atsushi Iizaka
+8 24 Goro Fukagawa
+8 144 Mikako Fujiwara
+10 24 Nobuyuki Kondo
+10 144 Hideo Kuwabara
+12 c ALL TGL STAFF
+---
+3 c Produced and Copyrighted by
+4 c NEC Home Electronics Co., Ltd.
+5 c TGL Co., Ltd.
+7 c Developed and Sold by
+8 c TGL Co., Ltd.

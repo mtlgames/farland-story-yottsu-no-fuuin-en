@@ -4,97 +4,97 @@
   "speaker": "ディーノ",
   "box": "event_upper",
   "jp": "「兄さん！」",
-  "en": ""
+  "en": "Brother!"
  },
  {
   "id": "ST24B_02",
   "speaker": "エレノア",
   "box": "event_upper",
   "jp": "「ちがうわ！[k50]これはただの抜け殻よ。[k110][c]騎士になりたい人間は、この抜け殻と戦うの。[k120][c]勝てば、[k30]魔の力を手に入れられるわ・・・」",
-  "en": ""
+  "en": "No! [k50]This is only an empty shell.[k110][c]Humans who wish to be his knights must fight these shells.[k120][c]If they win, [k30]demonic power is theirs..."
  },
  {
   "id": "ST24B_03",
   "speaker": "ディーノ",
   "box": "event_upper",
   "jp": "「くそぉ・・・[k70]こんなもののために兄さんは！」",
-  "en": ""
+  "en": "Damn it... [k70]My brother did it all for a thing like this!?"
  },
  {
   "id": "ST24B_04",
   "speaker": "エレノア",
   "box": "event_upper",
   "jp": "「ディーノ、[k20]気をつけて！[k40]抜け殻と言っても力は一緒よ！」",
-  "en": ""
+  "en": "Dino, [k20]be careful! [k40]It may be a shell, but it's every bit as strong!"
  },
  {
   "id": "ST24B_05",
   "speaker": "ドカティ",
   "box": "event_upper",
   "jp": "「ギルか！」",
-  "en": ""
+  "en": "Gil, is it!"
  },
  {
   "id": "ST24B_06",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「え？」",
-  "en": ""
+  "en": "Huh?"
  },
  {
   "id": "ST24B_07",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「なに！[k50]体が動かない！」",
-  "en": ""
+  "en": "What!? [k50]I can't move!"
  },
  {
   "id": "ST24B_08",
   "speaker": "フェリオ",
   "box": "event_upper",
   "jp": "「アークに何をしたの！」",
-  "en": ""
+  "en": "What have you done to Arc!?"
  },
  {
   "id": "ST24B_09",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「くそ・・・、[k150]口まで・・・[k50]うごか・・・」",
-  "en": ""
+  "en": "Damn... [k150]Even my mouth... [k50]won't..."
  },
  {
   "id": "ST24B_10",
   "speaker": "エレノア",
   "box": "event_upper",
   "jp": "「お兄さま、[k50]剣をかりるわよ！」",
-  "en": ""
+  "en": "Brother, [k50]I'm borrowing your sword!"
  },
  {
   "id": "ST24B_11",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「・・・」",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "ST24B_12",
   "speaker": "ドカティ",
   "box": "event_upper",
   "jp": "「そうか！[k60]エレノア殿も王家の血を引く者でしたな」",
-  "en": ""
+  "en": "Of course! [k60]Eleanor-dono is of the royal blood too, by my beard!"
  },
  {
   "id": "ST24B_13",
   "speaker": "エレノア",
   "box": "event_upper",
   "jp": "「行くわよ、[k30]みんな！」",
-  "en": ""
+  "en": "Let's go, [k30]everyone!"
  },
  {
   "id": "ST24B_14",
   "speaker": "ディーノ",
   "box": "event_upper",
   "jp": "「はい！」",
-  "en": ""
+  "en": "Yes, ma'am!"
  }
 ]

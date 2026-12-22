@@ -4,90 +4,90 @@
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「なんだ、[k20]この壁は・・・」",
-  "en": ""
+  "en": "What [k20]is this wall...?"
  },
  {
   "id": "ST05B_02",
   "speaker": "ランティア",
   "box": "event_lower",
   "jp": "「なんだ、この壁は・・・」",
-  "en": ""
+  "en": "Now, what's this wall...?"
  },
  {
   "id": "ST05B_03",
   "speaker": "ゴダール",
   "box": "event_lower",
   "jp": "「なんだ、この壁は・・・」",
-  "en": ""
+  "en": "What in the world is this wall...?"
  },
  {
   "id": "ST05B_04",
   "speaker": "ドカティ",
   "box": "event_lower",
   "jp": "「なんだ、この壁は・・・」",
-  "en": ""
+  "en": "By my beard, what's this wall...?"
  },
  {
   "id": "ST05B_05",
   "speaker": "ディーノ",
   "box": "event_lower",
   "jp": "「なんだ、この壁は・・・」",
-  "en": ""
+  "en": "Huh? What's with this wall...?"
  },
  {
   "id": "ST05B_06",
   "speaker": "アリシア",
   "box": "event_lower",
   "jp": "「なぁに？この壁は・・・」",
-  "en": ""
+  "en": "Oh? What could this wall be...?"
  },
  {
   "id": "ST05B_07",
   "speaker": "リーサ",
   "box": "event_lower",
   "jp": "「なぁに？この壁は・・・」",
-  "en": ""
+  "en": "What's this? A wall...?"
  },
  {
   "id": "ST05B_08",
   "speaker": "ルシーダ",
   "box": "event_lower",
   "jp": "「なぁに？この壁は・・・」",
-  "en": ""
+  "en": "My, my. What is this wall...?"
  },
  {
   "id": "ST05B_09",
   "speaker": "ゴダール",
   "box": "event_lower",
   "jp": "[w6]「叩き割れないものですかな？」",
-  "en": ""
+  "en": "[w6]Could we not simply smash it, I wonder?"
  },
  {
   "id": "ST05B_10",
   "speaker": "ディーノ",
   "box": "event_lower",
   "jp": "「魔法による絶対防御をかけてあるみたいだ。[k90][c]殴ったりしても壊すのは無理だな」",
-  "en": ""
+  "en": "Looks like it's got an absolute defense spell on it.[k90][c]You won't break it by bashing away at it."
  },
  {
   "id": "ST05B_11",
   "speaker": "ゴダール",
   "box": "event_lower",
   "jp": "「じゃ、魔法でなら壊せますか？」",
-  "en": ""
+  "en": "Then could magic break it, by any chance?"
  },
  {
   "id": "ST05B_12",
   "speaker": "ディーノ",
   "box": "event_lower",
   "jp": "「悪いけど、[k60]今のオレのレベルじゃ無理だ」",
-  "en": ""
+  "en": "Sorry, [k60]but not at my current level."
  },
  {
   "id": "ST05B_13",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「しょうがない。[k40]他の道を探そう」",
-  "en": ""
+  "en": "Can't be helped. [k40]Let's look for another way."
  }
 ]

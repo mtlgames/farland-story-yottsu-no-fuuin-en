@@ -4,139 +4,139 @@
   "speaker": "アリシア",
   "box": "event_lower",
   "jp": "「アークさん、[k40]いそいで！」",
-  "en": ""
+  "en": "Arc-san, [k40]hurry!"
  },
  {
   "id": "ST01D_02",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「うん！！」",
-  "en": ""
+  "en": "Right!!"
  },
  {
   "id": "ST01D_03",
   "speaker": "ランティア",
   "box": "event_lower",
   "jp": "「アーク、　[k30]あっちだ！」",
-  "en": ""
+  "en": "Arc, [k30]over there!"
  },
  {
   "id": "ST01D_04",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「フェリオ！！」",
-  "en": ""
+  "en": "Ferio!!"
  },
  {
   "id": "ST01D_05",
   "speaker": "黒騎士 (ディヴァ)",
   "box": "event_upper",
   "jp": "「遅かったな。[k45]すまんがこのうるわしい司教をしばし預かるぞ」",
-  "en": ""
+  "en": "Too slow. [k45]Forgive me, but I shall be keeping this lovely bishop for a while."
  },
  {
   "id": "ST01D_06",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「なんだと！！」",
-  "en": ""
+  "en": "What!?"
  },
  {
   "id": "ST01D_07",
   "speaker": "黒騎士 (ディヴァ)",
   "box": "event_upper",
   "jp": "「ふふ、[k110]アークよ、今度こそ貴様に邪魔はさせん・・・」",
-  "en": ""
+  "en": "Heh... [k110]Arc, this time you will not stand in my way..."
  },
  {
   "id": "ST01D_08",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「ボクを知っているのか？」",
-  "en": ""
+  "en": "You know me?"
  },
  {
   "id": "ST01D_09",
   "speaker": "黒騎士 (ディヴァ)",
   "box": "event_upper",
   "jp": "「・・・この娘を返して欲しければ、[k60]わたしを追って来い。[k100][c]生きていれば会えるかもしれん。[k30]生きていればだがな」",
-  "en": ""
+  "en": "...If you want the girl back, [k60]come after me.[k100][c]If you live, you may see her again. [k30]If you live, that is."
  },
  {
   "id": "ST01D_10",
   "speaker": "アリシア",
   "box": "event_lower",
   "jp": "「フェリオさま！！」",
-  "en": ""
+  "en": "Ferio-sama!!"
  },
  {
   "id": "ST01D_11",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「こいつ！！」",
-  "en": ""
+  "en": "Why, you!!"
  },
  {
   "id": "ST01D_12",
   "speaker": "ランティア",
   "box": "event_lower",
   "jp": "「アーク、[k10]待て！」",
-  "en": ""
+  "en": "Arc, [k10]wait!"
  },
  {
   "id": "ST01D_13",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「でも、フェリオが！」",
-  "en": ""
+  "en": "But they've got Ferio!"
  },
  {
   "id": "ST01D_14",
   "speaker": "ランティア",
   "box": "event_lower",
   "jp": "「落ち着くんだ！[k50]　あいつは魔の領域に属する者だ。[k40]今のおまえでは勝てない」",
-  "en": ""
+  "en": "Calm down! [k50]He belongs to the realm of darkness. [k40]You can't beat him as you are now."
  },
  {
   "id": "ST01D_15",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「で、でも！」",
-  "en": ""
+  "en": "B-but!"
  },
  {
   "id": "ST01D_16",
   "speaker": "ランティア",
   "box": "event_lower",
   "jp": "「いいから冷静に　なって考えろ。[k40]　　魔族が堂々と現れている。[k70][c]これは何かが起きている証拠だ。[k60]だが今のおれたちでは何もできない」",
-  "en": ""
+  "en": "Just cool down and think. [k40]Demons are showing themselves openly.[k70][c]That's proof something big is happening. [k60]But as we are now, there's nothing we can do."
  },
  {
   "id": "ST01D_17",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「だったらどうすれば・・・」",
-  "en": ""
+  "en": "Then what should we do...?"
  },
  {
   "id": "ST01D_18",
   "speaker": "ランティア",
   "box": "event_lower",
   "jp": "「ドワーフの村に行くぞ」",
-  "en": ""
+  "en": "We're going to the dwarven village."
  },
  {
   "id": "ST01D_19",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「どうしてそんなところに？」",
-  "en": ""
+  "en": "Why there, of all places?"
  },
  {
   "id": "ST01D_20",
   "speaker": "ランティア",
   "box": "event_lower",
   "jp": "「こんな時にすごく頼りになるやつがいる」",
-  "en": ""
+  "en": "There's someone there you can really count on at times like this."
  }
 ]

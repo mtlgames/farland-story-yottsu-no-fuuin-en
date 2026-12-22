@@ -4,41 +4,41 @@
   "speaker": "ドカティ",
   "box": "event_upper",
   "jp": "「見事・・・[k70]りっぱに成長してくれたな・・・[k50]礼を言うぞランティア」",
-  "en": ""
+  "en": "Splendid... [k70]You've grown into a fine young man... [k50]I thank you, Lantia."
  },
  {
   "id": "ST02G_02",
   "speaker": "ランティア",
   "box": "event_upper",
   "jp": "「オレの力じゃない。[k60]アークの才能、[k30]いや、[k20]努力だよ」",
-  "en": ""
+  "en": "It wasn't my doing. [k60]It's Arc's talent. [k30]No, [k20]his hard work."
  },
  {
   "id": "ST02G_03",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「ハァ、ハァ、ハァ・・・。[k60]これでボクを連れて行ってくれますね？」",
-  "en": ""
+  "en": "Huff, huff, huff... [k60]Now you'll take me with you, won't you?"
  },
  {
   "id": "ST02G_04",
   "speaker": "ドカティ",
   "box": "event_upper",
   "jp": "「もちろん。[k60]しかし、[k20]くれぐれも無理はせんようにな」",
-  "en": ""
+  "en": "Of course. [k60]But mind, lad, [k20]don't you go overdoing it."
  },
  {
   "id": "ST02G_05",
   "speaker": "ランティア",
   "box": "event_upper",
   "jp": "[w5]「少し過保護なんじゃないか？」",
-  "en": ""
+  "en": "[w5]Aren't you being a bit overprotective?"
  },
  {
   "id": "ST02G_06",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「？」",
-  "en": ""
+  "en": "?"
  }
 ]

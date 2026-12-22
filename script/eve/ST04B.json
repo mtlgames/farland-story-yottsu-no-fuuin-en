@@ -4,160 +4,160 @@
   "speaker": "リーサ",
   "box": "event_lower",
   "jp": "「誰！？[k40]魔族！[w20]・・・[w4]じゃないみたいね」",
-  "en": ""
+  "en": "Who's there!? [k40]Demons!?[w20]... [w4]Apparently not."
  },
  {
   "id": "ST04B_02",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「やっと、エルフに会えたなぁ・・・」",
-  "en": ""
+  "en": "We've finally met an elf..."
  },
  {
   "id": "ST04B_03",
   "speaker": "リーサ",
   "box": "event_lower",
   "jp": "「あなた方は？」",
-  "en": ""
+  "en": "And you are?"
  },
  {
   "id": "ST04B_04",
   "speaker": "ランティア",
   "box": "event_lower",
   "jp": "[w5]「魔族に知り合いの娘をさらわれましてね、追いかけてるんですよ」",
-  "en": ""
+  "en": "[w5]Demons carried off a girl we know, so we're going after them."
  },
  {
   "id": "ST04B_05",
   "speaker": "リーサ",
   "box": "event_lower",
   "jp": "「まぁそれは・・・」",
-  "en": ""
+  "en": "Oh, how awful..."
  },
  {
   "id": "ST04B_06",
   "speaker": "ディーノ",
   "box": "event_lower",
   "jp": "「でも、[k40]どうしたんだこの森は？精霊たちが攻撃してくるなんて」",
-  "en": ""
+  "en": "But [k40]what's up with this forest? Even the spirits are attacking us."
  },
  {
   "id": "ST04B_07",
   "speaker": "リーサ",
   "box": "event_lower",
   "jp": "「ついこの間まで、[k30]こんなことはなかったんだけど・・・[k90][c]長が捕まってからこうなったの」",
-  "en": ""
+  "en": "Until just a little while ago, [k30]it was never like this...[k90][c]It started when our chief was captured."
  },
  {
   "id": "ST04B_08",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「長が捕まった！？」",
-  "en": ""
+  "en": "Your chief was captured!?"
  },
  {
   "id": "ST04B_09",
   "speaker": "リーサ",
   "box": "event_lower",
   "jp": "「そう・・・。[k30]そのあと悪い精霊が森に現れ善良な精霊たちも操られて・・・」",
-  "en": ""
+  "en": "Yes... [k30]Then evil spirits came to the forest, and now they control even the good ones..."
  },
  {
   "id": "ST04B_10",
   "speaker": "ディーノ",
   "box": "event_lower",
   "jp": "「それでか・・・」",
-  "en": ""
+  "en": "So that's it..."
  },
  {
   "id": "ST04B_11",
   "speaker": "ドカティ",
   "box": "event_lower",
   "jp": "「長がどこに捕らえられておるのか、[k35]わかりますかな？」",
-  "en": ""
+  "en": "And where is your chief being held? [k35]Might you know, miss?"
  },
  {
   "id": "ST04B_12",
   "speaker": "リーサ",
   "box": "event_lower",
   "jp": "「この先の島です。[k60][c]でも、悪い精霊たちが力を貸して島の魔族に護りの魔法をかけています」",
-  "en": ""
+  "en": "On the island up ahead.[k60][c]But the evil spirits are helping the demons there, shielding them with protective magic."
  },
  {
   "id": "ST04B_13",
   "speaker": "ゴダール",
   "box": "event_lower",
   "jp": "「ならば、[k40][w5]悪い精霊というのを倒せばいいわけですな？」",
-  "en": ""
+  "en": "Then, if I may, [k40][w5]we need only defeat these evil spirits?"
  },
  {
   "id": "ST04B_14",
   "speaker": "リーサ",
   "box": "event_lower",
   "jp": "「そう。でも、悪い精霊は他の精霊と姿は全く変わらないの」",
-  "en": ""
+  "en": "Yes. But the evil spirits look exactly like all the others."
  },
  {
   "id": "ST04B_15",
   "speaker": "ランティア",
   "box": "event_lower",
   "jp": "「なんだって？[k30]それじゃ精霊たち全員を倒して行くしかないのか？」",
-  "en": ""
+  "en": "What? [k30]Then do we have to take down every last spirit on our way?"
  },
  {
   "id": "ST04B_16",
   "speaker": "リーサ",
   "box": "event_lower",
   "jp": "「いえ、[k30]悪い精霊たちは自分たちが傷つきたくないから、逃げ出すはずです」",
-  "en": ""
+  "en": "No. [k30]The evil spirits don't want to get hurt, so they should run away."
  },
  {
   "id": "ST04B_17",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「なるほど。[k30]そういう精霊を見つけて倒せばいいんだね？」",
-  "en": ""
+  "en": "I see. [k30]So we find the spirits that run, and defeat them?"
  },
  {
   "id": "ST04B_18",
   "speaker": "リーサ",
   "box": "event_lower",
   "jp": "「はい」",
-  "en": ""
+  "en": "That's right."
  },
  {
   "id": "ST04B_19",
   "speaker": "アリシア",
   "box": "event_lower",
   "jp": "「でも、[k40]精霊を倒すなんて・・・」",
-  "en": ""
+  "en": "But [k40]defeating spirits seems so..."
  },
  {
   "id": "ST04B_20",
   "speaker": "リーサ",
   "box": "event_lower",
   "jp": "「大丈夫。[k30]彼女たちにしてみれば、[k30]精霊界に還るだけのことですから」",
-  "en": ""
+  "en": "Don't worry. [k30]To them, [k30]it only means going home to the spirit world."
  },
  {
   "id": "ST04B_21",
   "speaker": "アリシア",
   "box": "event_lower",
   "jp": "「そうですか。それなら安心だわ」",
-  "en": ""
+  "en": "Is that so? Then I'm relieved."
  },
  {
   "id": "ST04B_22",
   "speaker": "リーサ",
   "box": "event_lower",
   "jp": "「じゃ、[k60]協力して下さるんですか？」",
-  "en": ""
+  "en": "So [k60]you'll help us?"
  },
  {
   "id": "ST04B_23",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「もちろんさ。[k30]そのためにここに来たんだから」",
-  "en": ""
+  "en": "Of course. [k30]That's what we came here for."
  }
 ]

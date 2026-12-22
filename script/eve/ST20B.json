@@ -4,174 +4,174 @@
   "speaker": "ルシーダ",
   "box": "event_upper",
   "jp": "「リーサ、[k50]早く逃げて！」",
-  "en": ""
+  "en": "Lisa, [k50]hurry, run!"
  },
  {
   "id": "ST20B_02",
   "speaker": "リーサ",
   "box": "event_upper",
   "jp": "「ルシーダさまも！」",
-  "en": ""
+  "en": "You too, Lucida-sama!"
  },
  {
   "id": "ST20B_03",
   "speaker": "ルシーダ",
   "box": "event_upper",
   "jp": "「きゃぁゴーレムよ！[k60]こっちにも敵がいるわ！」",
-  "en": ""
+  "en": "Eek, a Golem! [k60]There are enemies this way too!"
  },
  {
   "id": "ST20B_04",
   "speaker": "ドカティ",
   "box": "event_lower",
   "jp": "「こりゃ！[k60]誰がゴーレムじゃ！」",
-  "en": ""
+  "en": "Hey! [k60]Who're you calling a Golem, eh!"
  },
  {
   "id": "ST20B_05",
   "speaker": "リーサ",
   "box": "event_upper",
   "jp": "「えぇ！？[k50]ドカティさん！」",
-  "en": ""
+  "en": "What!? [k50]Dokati-san!"
  },
  {
   "id": "ST20B_06",
   "speaker": "ルシーダ",
   "box": "event_upper",
   "jp": "「え？[k50]ドカティ？",
-  "en": ""
+  "en": "What? [k50]Dokati?"
  },
  {
   "id": "ST20B_07",
   "speaker": "ルシーダ",
   "box": "event_upper",
   "jp": "きゃぁ、きゃぁ！[k55]アーク、[k50]じゃなかった。[k50]殿下もいるじゃないの！」",
-  "en": ""
+  "en": "Eek, eek! [k55]It's Arc, [k50]no, I mean, [k50]His Highness is here too!"
  },
  {
   "id": "ST20B_08",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「なんでルシーダたちがこんなところに？」",
-  "en": ""
+  "en": "Lucida, what are you two doing here?"
  },
  {
   "id": "ST20B_09",
   "speaker": "リーサ",
   "box": "event_upper",
   "jp": "「それはこっちのセリフですよ。[k70][c]こんな最北端の土地に、なんの用があるんですか？」",
-  "en": ""
+  "en": "That's what we should be asking you![k70][c]What business could you have this far north?"
  },
  {
   "id": "ST20B_10",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「来たくて来たんじゃないんだ。[k50]どうやら魔法でここまで飛ばされたらしい」",
-  "en": ""
+  "en": "We didn't come because we wanted to. [k50]It seems magic blew us here."
  },
  {
   "id": "ST20B_11",
   "speaker": "リーサ",
   "box": "event_upper",
   "jp": "「じゃ、[k20]魔族復活は間違いないのですね」",
-  "en": ""
+  "en": "Then [k20]the demons really are back, aren't they."
  },
  {
   "id": "ST20B_12",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「あぁ、[k30]残念ながら・・・」",
-  "en": ""
+  "en": "Yes, [k30]I'm afraid so..."
  },
  {
   "id": "ST20B_13",
   "speaker": "ルシーダ",
   "box": "event_upper",
   "jp": "「それって、[k40]この雪に関係あるかもね」",
-  "en": ""
+  "en": "You know, [k40]that might have something to do with this snow."
  },
  {
   "id": "ST20B_14",
   "speaker": "ウィル",
   "box": "event_lower",
   "jp": "「どういうことですか？」",
-  "en": ""
+  "en": "What do you mean by that?"
  },
  {
   "id": "ST20B_15",
   "speaker": "ルシーダ",
   "box": "event_upper",
   "jp": "「雪が降るには早すぎるのよ。[k60][c]きっと精霊が魔族たちのせいで起きちゃったんだと思うの」",
-  "en": ""
+  "en": "It's too early for snow, dear.[k60][c]Those demons must have woken the spirits, I think."
  },
  {
   "id": "ST20B_16",
   "speaker": "リーサ",
   "box": "event_upper",
   "jp": "「それをわたしたちは調査に来たんです。[k90]そうしたら、[k30]魔族が大量に現れて・・・」",
-  "en": ""
+  "en": "That's what we came to look into. [k90]And then [k30]demons turned up in droves..."
  },
  {
   "id": "ST20B_17",
   "speaker": "ランティア",
   "box": "event_lower",
   "jp": "「なるほど。[k50]ここは残りの魔族が、[k30]全て集まった場所と言うわけだ」",
-  "en": ""
+  "en": "I see. [k50]So this is where [k30]all the remaining demons have gathered."
  },
  {
   "id": "ST20B_18",
   "speaker": "ドカティ",
   "box": "event_lower",
   "jp": "「ギルのヤツ、[k30]それでこんなところに飛ばしたんじゃな。[k100][c]ワシらを全滅させるために」",
-  "en": ""
+  "en": "That Gil! [k30]So that's why he blew us here, eh?[k100][c]To have us wiped out!"
  },
  {
   "id": "ST20B_19",
   "speaker": "ルシーダ",
   "box": "event_upper",
   "jp": "「そう。[k50]そんなヤツがいるのね。[k60]それなら一緒に戦わないわけには行かないわ」",
-  "en": ""
+  "en": "I see. [k50]So there's someone like that about. [k60]Then we simply must fight beside you."
  },
  {
   "id": "ST20B_20",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「え？」",
-  "en": ""
+  "en": "Huh?"
  },
  {
   "id": "ST20B_21",
   "speaker": "ルシーダ",
   "box": "event_upper",
   "jp": "「わたしたちは精霊と一心同体よ。[k70]その精霊たちをこんなめに合わせるなんて、[k90][c]許すわけには行かないわ」",
-  "en": ""
+  "en": "We elves are one with the spirits. [k70]To treat those spirits so cruelly...[k90][c]That I cannot allow."
  },
  {
   "id": "ST20B_22",
   "speaker": "リーサ",
   "box": "event_upper",
   "jp": "「と言うわけで、[k40]また仲間に入れて下さい」",
-  "en": ""
+  "en": "And so, [k40]please let us join you again."
  },
  {
   "id": "ST20B_23",
   "speaker": "ルシーダ",
   "box": "event_upper",
   "jp": "「殿下、[k30]ダメなんて言わないでよ」",
-  "en": ""
+  "en": "Your Highness, [k30]don't you dare say no, now."
  },
  {
   "id": "ST20B_24",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「本当に・・・[k60]ボクは最高の仲間を持ったよ。[k90]よし、[k30]一緒に戦おう」",
-  "en": ""
+  "en": "Really... [k60]I have the best friends anyone could ask for. [k90]All right, [k30]let's fight together!"
  },
  {
   "id": "ST20B_25",
   "speaker": "ルシーダ",
   "box": "event_upper",
   "jp": "「はいっ！」",
-  "en": ""
+  "en": "Yes, let's!"
  }
 ]

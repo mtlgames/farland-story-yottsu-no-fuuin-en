@@ -4,307 +4,307 @@
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「よしっ！」",
-  "en": ""
+  "en": "All right!"
  },
  {
   "id": "ST11I_02",
   "speaker": "カイ",
   "box": "event_lower",
   "jp": "「へ？どうして」",
-  "en": ""
+  "en": "Huh? How come?"
  },
  {
   "id": "ST11I_03",
   "speaker": "ランティア",
   "box": "event_lower",
   "jp": "「それを扱えるのは、[k40]選ばれし者だけなんだ・・・」",
-  "en": ""
+  "en": "Only the chosen one [k40]can wield it..."
  },
  {
   "id": "ST11I_04",
   "speaker": "カイ",
   "box": "event_lower",
   "jp": "「選ばれし者？」",
-  "en": ""
+  "en": "The chosen one?"
  },
  {
   "id": "ST11I_05",
   "speaker": "ドカティ",
   "box": "event_lower",
   "jp": "「そうだ・・・。[k30]アーク殿、剣を抜いて下され」",
-  "en": ""
+  "en": "That's right... [k30]Arc-dono, draw the sword, if you would."
  },
  {
   "id": "ST11I_06",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「ボクが！？」",
-  "en": ""
+  "en": "Me!?"
  },
  {
   "id": "ST11I_07",
   "speaker": "ランティア",
   "box": "event_lower",
   "jp": "「そうです・・・」",
-  "en": ""
+  "en": "Yes, you, sir..."
  },
  {
   "id": "ST11I_08",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「どうしたんだい急に改まっちゃって？」",
-  "en": ""
+  "en": "What's going on? Why so formal all of a sudden?"
  },
  {
   "id": "ST11I_09",
   "speaker": "ドカティ",
   "box": "event_lower",
   "jp": "「さ、[k30]早く！」",
-  "en": ""
+  "en": "Now, [k30]quickly!"
  },
  {
   "id": "ST11I_10",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「あ、[k20]あぁ・・・。",
-  "en": ""
+  "en": "Uh, [k20]okay..."
  },
  {
   "id": "ST11I_11",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "なんなんです、[k30]一体？」",
-  "en": ""
+  "en": "But what is this [k30]all about?"
  },
  {
   "id": "ST11I_12",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「わわっ！",
-  "en": ""
+  "en": "Whoa!"
  },
  {
   "id": "ST11I_13",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "驚いたぁ・・・。[k50]いきなり光るんだもんな」",
-  "en": ""
+  "en": "That startled me... [k50]It just lit up out of nowhere!"
  },
  {
   "id": "ST11I_14",
   "speaker": "ドカティ",
   "box": "event_lower",
   "jp": "「おぉ・・・なんと神々しい！」",
-  "en": ""
+  "en": "Ohh... What a holy radiance!"
  },
  {
   "id": "ST11I_15",
   "speaker": "ランティア",
   "box": "event_lower",
   "jp": "「うん、[k20]うん。　[k50]よかった・・・[k50]本当によかった！」",
-  "en": ""
+  "en": "Yes, [k20]yes. [k50]Thank goodness... [k50]Thank goodness, truly!"
  },
  {
   "id": "ST11I_16",
   "speaker": "アリーナ",
   "box": "event_lower",
   "jp": "「なになになに？[k50]一体何がどうしたの！？」",
-  "en": ""
+  "en": "What, what, what? [k50]What in the world just happened!?"
  },
  {
   "id": "ST11I_17",
   "speaker": "ルシーダ",
   "box": "event_lower",
   "jp": "「わたしもさっぱりわからないわ・・・」",
-  "en": ""
+  "en": "I haven't the faintest idea myself, dear..."
  },
  {
   "id": "ST11I_18",
   "speaker": "ドカティ",
   "box": "event_lower",
   "jp": "「アーク・・・いや、殿下とお呼びすべきですな」",
-  "en": ""
+  "en": "Arc... No, I should call you Your Highness."
  },
  {
   "id": "ST11I_19",
   "speaker": "ランティア",
   "box": "event_lower",
   "jp": "「この瞬間を家臣一同どれだけ待ったことか」",
-  "en": ""
+  "en": "You cannot know how long we, your retainers, have waited for this moment."
  },
  {
   "id": "ST11I_20",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「家臣！？",
-  "en": ""
+  "en": "Retainers!?"
  },
  {
   "id": "ST11I_21",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "ランティア先生にドカティさんが！？」",
-  "en": ""
+  "en": "You, Lantia-sensei? And Dokati-san!?"
  },
  {
   "id": "ST11I_22",
   "speaker": "ウィル",
   "box": "event_lower",
   "jp": "「うわさで聞いたことがあります・・・[k40]わたしが城に上がる前、[k55][c]今の女王から命がけで王子を守った騎士たちがいたことを。",
-  "en": ""
+  "en": "I have heard rumors... [k40]Before I entered service at the castle,[k55][c]there were knights who risked their lives to protect the prince from the present Queen."
  },
  {
   "id": "ST11I_23",
   "speaker": "ウィル",
   "box": "event_lower",
   "jp": "・・・もしかして、お二人が？」",
-  "en": ""
+  "en": "...Could that have been you two?"
  },
  {
   "id": "ST11I_24",
   "speaker": "ランティア",
   "box": "event_lower",
   "jp": "「昔のことです・・・[k30]アーク殿下をお守りし、[k20]亡き陛下のお言葉通り、[k120][c]アーク殿下を国王にすることだけを夢見て、[k50]今日までお供して参ったのです」",
-  "en": ""
+  "en": "It was long ago... [k30]We protected Prince Arc, [k20]just as His late Majesty bade us.[k120][c]Dreaming only of making Prince Arc king, [k50]we have stayed at his side to this day."
  },
  {
   "id": "ST11I_25",
   "speaker": "ドカティ",
   "box": "event_lower",
   "jp": "「この目で国王の復活を見ることができるとは！",
-  "en": ""
+  "en": "To think I'd see the king restored with my own two eyes!"
  },
  {
   "id": "ST11I_26",
   "speaker": "ドカティ",
   "box": "event_lower",
   "jp": "陛下を見捨てた裏切り騎士と、[k50]・・・耐え難き汚名に屈せず",
-  "en": ""
+  "en": "Traitor knights who forsook His Majesty, they called us! [k50]...But we never bowed to that bitter shame,"
  },
  {
   "id": "ST11I_27",
   "speaker": "ドカティ",
   "box": "event_lower",
   "jp": "ここまで生きて来たかいがあったわい！」",
-  "en": ""
+  "en": "and it was worth living this long, I tell you!"
  },
  {
   "id": "ST11I_28",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「ボクが王子。[k50]・・・。",
-  "en": ""
+  "en": "I'm a prince... [k50]..."
  },
  {
   "id": "ST11I_29",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "殿下だって？」",
-  "en": ""
+  "en": "\"Your Highness\"? Me?"
  },
  {
   "id": "ST11I_30",
   "speaker": "ランティア",
   "box": "event_lower",
   "jp": "「そうですとも」",
-  "en": ""
+  "en": "Yes, indeed you are."
  },
  {
   "id": "ST11I_31",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「・・・いえ・・・まだですよ。[k50]まだ、終わってません。[k40][c]魔王の力は日増しに強くなるばかりだし、[k85][c]フェリオは捕まったまま。[k50]何一つ解決されていませんよ」",
-  "en": ""
+  "en": "...No... Not yet. [k50]It isn't over yet.[k40][c]The Demon King's power is growing by the day,[k85][c]and Ferio is still a prisoner. [k50]Nothing has been solved."
  },
  {
   "id": "ST11I_32",
   "speaker": "ルシーダ",
   "box": "event_lower",
   "jp": "「確かにそうね。[k40][c]でもね、[k30]わたしたちの頼れるものは、その『フェルサリアの剣』だけなのよ」",
-  "en": ""
+  "en": "That's certainly true.[k40][c]But you see, [k30]that Sword of Felsaria is all we have to rely on."
  },
  {
   "id": "ST11I_33",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「もうちょっと待ってくれませんか。[k40]全てが終わるまで。[k60][c]ボクが王家の血を引く者として平和を取り戻すことができるまで」",
-  "en": ""
+  "en": "Could you wait just a little longer? [k40]Until everything is over.[k60][c]Until I can bring back peace, as one who carries the royal blood."
  },
  {
   "id": "ST11I_34",
   "speaker": "ドカティ",
   "box": "event_lower",
   "jp": "「殿下・・・」",
-  "en": ""
+  "en": "Your Highness..."
  },
  {
   "id": "ST11I_35",
   "speaker": "ランティア",
   "box": "event_lower",
   "jp": "「さすがは我らの御主君。[k90][c]アーク王子いいでしょう、[k30]それまでわたしとあなたは変わらず師匠と弟子。[k110][c]それでいいですね？」",
-  "en": ""
+  "en": "Spoken like our true liege.[k90][c]Very well, Prince Arc. [k30]Until then, you and I are still teacher and pupil.[k110][c]Will that do?"
  },
  {
   "id": "ST11I_36",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「もちろん」",
-  "en": ""
+  "en": "Of course."
  },
  {
   "id": "ST11I_37",
   "speaker": "アリーナ",
   "box": "event_lower",
   "jp": "「そうよねぇ。",
-  "en": ""
+  "en": "Yeah, really!"
  },
  {
   "id": "ST11I_38",
   "speaker": "アリーナ",
   "box": "event_lower",
   "jp": "いきなりアークを王様だなんて呼べないもーん」",
-  "en": ""
+  "en": "I can't just start calling Arc \"Your Majesty\" out of the blue!"
  },
  {
   "id": "ST11I_39",
   "speaker": "パミラ",
   "box": "event_lower",
   "jp": "「アリーナさまったら！[k50]失礼ですのっ」",
-  "en": ""
+  "en": "Alina-sama! [k50]How very rude, I must say!"
  },
  {
   "id": "ST11I_40",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「ははは、[k30]いいんだよ。[k50]無理しなくても」",
-  "en": ""
+  "en": "Ha ha ha, [k30]it's all right. [k50]You don't have to force yourself."
  },
  {
   "id": "ST11I_41",
   "speaker": "ウィル",
   "box": "event_lower",
   "jp": "「おや、[k30]もう日没ですか・・・」",
-  "en": ""
+  "en": "Oh, [k30]is it sunset already...?"
  },
  {
   "id": "ST11I_42",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「そうですね。[k50]残された時間も少ない・・・」",
-  "en": ""
+  "en": "So it is. [k50]We don't have much time left..."
  },
  {
   "id": "ST11I_43",
   "speaker": "ランティア",
   "box": "event_lower",
   "jp": "「王都はもう目の前だ」",
-  "en": ""
+  "en": "The capital is right before us."
  },
  {
   "id": "ST11I_44",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「はい。[k40]いよいよですね・・・」",
-  "en": ""
+  "en": "Yes. [k40]This is it, at last..."
  }
 ]

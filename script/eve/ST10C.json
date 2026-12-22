@@ -4,13 +4,13 @@
   "speaker": "ハイゼン",
   "box": "event_upper",
   "jp": "「さぁ・・・パーティーと参りましょう。[k50]貴女がたにとっては最後のパーティーをね・・・[k50]くくく・・・」",
-  "en": ""
+  "en": "Come... let the party commence. [k50]For you, dear ladies, it shall be the last... [k50]Heh heh heh..."
  },
  {
   "id": "ST10C_02",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「や、やめろ・・・[k50]くっ・・・[k50]だめだ・・・」",
-  "en": ""
+  "en": "S-stop it... [k50]Ngh... [k50]It's no good..."
  }
 ]

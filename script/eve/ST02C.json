@@ -4,20 +4,20 @@
   "speaker": "アリシア",
   "box": "event_lower",
   "jp": "[w6]「橋がないわ・・・」",
-  "en": ""
+  "en": "[w6]The bridge is gone..."
  },
  {
   "id": "ST02C_02",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「これじゃ、[k20]向こう岸まで行けないな」",
-  "en": ""
+  "en": "Then [k20]we can't get to the other side."
  },
  {
   "id": "ST02C_03",
   "speaker": "ランティア",
   "box": "event_lower",
   "jp": "「ヤツら、[k50]橋を落としたな・・・回り道するしかないか？」",
-  "en": ""
+  "en": "So they [k50]took down the bridge... Do we have to go the long way around?"
  }
 ]

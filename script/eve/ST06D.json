@@ -4,111 +4,111 @@
   "speaker": "パミラ",
   "box": "event_upper",
   "jp": "「ふー・・・。[k50]ありがとうございましたの」",
-  "en": ""
+  "en": "Phew... [k50]I am most obliged to you, indeed I am."
  },
  {
   "id": "ST06D_02",
   "speaker": "イワン",
   "box": "event_upper",
   "jp": "「い、いえいえ、とんでもありません！[k90][c]美しい方、あなたの、お、お名前は？？」",
-  "en": ""
+  "en": "N-no, no, don't mention it![k90][c]O beautiful lady, m-might I ask y-your name??"
  },
  {
   "id": "ST06D_03",
   "speaker": "パミラ",
   "box": "event_upper",
   "jp": "「パミラと申しますの。[k50]本当にありがとうございましたわ。[k110][c]なんとお礼を言えばいいのか」",
-  "en": ""
+  "en": "I am Pamela, if you please. [k50]I am truly most grateful.[k110][c]Indeed, I hardly know how to thank you."
  },
  {
   "id": "ST06D_04",
   "speaker": "パミラ",
   "box": "event_upper",
   "jp": "「・・・こんな時にアリーナさまったらちっとも役に立たないんですの・・・」",
-  "en": ""
+  "en": "...And at a time like this, Alina-sama is no use whatsoever, I'm sorry to say..."
  },
  {
   "id": "ST06D_05",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「そのアリーナさんに会いたくて、ボクらはここに来たんですけど」",
-  "en": ""
+  "en": "Actually, Alina-san is just who we came here to see."
  },
  {
   "id": "ST06D_06",
   "speaker": "パミラ",
   "box": "event_upper",
   "jp": "「あら？そういえば、ここへはどうやって来られたんですの？」",
-  "en": ""
+  "en": "Oh? Come to think of it, however did you find your way here, if I may ask?"
  },
  {
   "id": "ST06D_07",
   "speaker": "ミリア",
   "box": "event_upper",
   "jp": "「わたしが教えたのよ」",
-  "en": ""
+  "en": "I told them."
  },
  {
   "id": "ST06D_08",
   "speaker": "パミラ",
   "box": "event_upper",
   "jp": "「ミリアさま！もう、どちらに行かれてたんですの！？",
-  "en": ""
+  "en": "Miria-sama! Honestly, wherever have you been, I ask you!?"
  },
  {
   "id": "ST06D_09",
   "speaker": "パミラ",
   "box": "event_upper",
   "jp": "ミリアさまがいないから、アリーナさまったら、[k75][c]一日中、島の見張りをしてるんですのよ。",
-  "en": ""
+  "en": "With you gone, Miria-sama, Alina-sama has been[k75][c]standing watch over the island all day long, I'll have you know."
  },
  {
   "id": "ST06D_10",
   "speaker": "パミラ",
   "box": "event_upper",
   "jp": "おかげでこっちの島が占領されてしまって！」",
-  "en": ""
+  "en": "And thanks to that, this island over here got itself occupied, if you please!"
  },
  {
   "id": "ST06D_11",
   "speaker": "ミリア",
   "box": "event_upper",
   "jp": "「ごめん、ごめん。[k80]でね、[k30]このコたちがアリーナに会いたいって言うんだけど、[k110][c]　案内してくれる？[k50]わたしはチョロっといそがしいから・・・」",
-  "en": ""
+  "en": "Sorry, sorry! [k80]So, [k30]these kids want to see Alina.[k110][c]Could you show them? [k50]I'm just a teensy bit busy..."
  },
  {
   "id": "ST06D_12",
   "speaker": "パミラ",
   "box": "event_upper",
   "jp": "「ダメですの。[k30]ミリアさまも一緒に来て下さいの。[k110][c]あの方はミリアさまの言うことしか聞かないんですから」",
-  "en": ""
+  "en": "I will not! [k30]You are coming too, Miria-sama, I must insist.[k110][c]She listens to no one but you, indeed she doesn't."
  },
  {
   "id": "ST06D_13",
   "speaker": "ミリア",
   "box": "event_upper",
   "jp": "「でもぉ・・・[k60]めずらしいものがぁ・・・」",
-  "en": ""
+  "en": "But... [k60]All those rare goodieees..."
  },
  {
   "id": "ST06D_14",
   "speaker": "パミラ",
   "box": "event_upper",
   "jp": "「来るんですの！！！！」",
-  "en": ""
+  "en": "You ARE coming, if you please!!"
  },
  {
   "id": "ST06D_15",
   "speaker": "ミリア",
   "box": "event_upper",
   "jp": "「うっ。[k30]はーい・・・・",
-  "en": ""
+  "en": "Ugh. [k30]Fiiine..."
  },
  {
   "id": "ST06D_16",
   "speaker": "ミリア",
   "box": "event_upper",
   "jp": "トホホ・・・」",
-  "en": ""
+  "en": "Boo-hoo..."
  }
 ]

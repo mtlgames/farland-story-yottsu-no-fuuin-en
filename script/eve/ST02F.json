@@ -4,146 +4,146 @@
   "speaker": "ドカティ",
   "box": "event_upper",
   "jp": "「ふぅ[w30]・・・[w4]助かったぞランティア」",
-  "en": ""
+  "en": "Whew[w30]... [w4]You saved my hide, Lantia."
  },
  {
   "id": "ST02F_02",
   "speaker": "ランティア",
   "box": "event_upper",
   "jp": "「どうせまた道に迷ったんだろ？」",
-  "en": ""
+  "en": "Let me guess: you got lost again?"
  },
  {
   "id": "ST02F_03",
   "speaker": "ドカティ",
   "box": "event_upper",
   "jp": "「[w6]その通りじゃ・・・おや、[k50]そちらの少年は」",
-  "en": ""
+  "en": "[w6]Right you are... Oh? [k50]And who's this lad?"
  },
  {
   "id": "ST02F_04",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「はじめまして・・・ボクは・・・」",
-  "en": ""
+  "en": "Nice to meet you... My name is..."
  },
  {
   "id": "ST02F_05",
   "speaker": "ドカティ",
   "box": "event_upper",
   "jp": "「アークか・・・？」",
-  "en": ""
+  "en": "Is it... Arc?"
  },
  {
   "id": "ST02F_06",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「どうしてボクの名前を？」",
-  "en": ""
+  "en": "How do you know my name?"
  },
  {
   "id": "ST02F_07",
   "speaker": "ドカティ",
   "box": "event_upper",
   "jp": "「そうか[w40]・・・[w4]大きくなった・・・」",
-  "en": ""
+  "en": "So it is you[w40]... [w4]How you've grown..."
  },
  {
   "id": "ST02F_08",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「？」",
-  "en": ""
+  "en": "?"
  },
  {
   "id": "ST02F_09",
   "speaker": "ランティア",
   "box": "event_upper",
   "jp": "「魔物が現れたということは、[k40]時期が来たということだろう？」",
-  "en": ""
+  "en": "Monsters have appeared. [k40]That means the time has come, doesn't it?"
  },
  {
   "id": "ST02F_10",
   "speaker": "ドカティ",
   "box": "event_upper",
   "jp": "「かもしれんな。[k60]急いだ方がいいのは確かだ。しかし」",
-  "en": ""
+  "en": "It may be so. [k60]We'd best make haste, that much is certain. But..."
  },
  {
   "id": "ST02F_11",
   "speaker": "ランティア",
   "box": "event_upper",
   "jp": "「なんだ？」",
-  "en": ""
+  "en": "But what?"
  },
  {
   "id": "ST02F_12",
   "speaker": "ドカティ",
   "box": "event_upper",
   "jp": "「アークまで連れて行く気か？」",
-  "en": ""
+  "en": "You mean to take even Arc along?"
  },
  {
   "id": "ST02F_13",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「ボクが行くと何かまずいんですか！",
-  "en": ""
+  "en": "Is there some problem with me going!?"
  },
  {
   "id": "ST02F_14",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "そりゃ、剣の腕は未熟ですけど！」",
-  "en": ""
+  "en": "I know I'm not much of a swordsman yet, but still!"
  },
  {
   "id": "ST02F_15",
   "speaker": "ドカティ",
   "box": "event_upper",
   "jp": "「いやいや、[k50]そういう意味ではなくて・・・」",
-  "en": ""
+  "en": "No, no, lad. [k50]That's not what I meant..."
  },
  {
   "id": "ST02F_16",
   "speaker": "ランティア",
   "box": "event_upper",
   "jp": "「ならばドカティ、おまえが試してみればいいだろう。[k70][c]　あのアークがどれくらい強くなったかを」",
-  "en": ""
+  "en": "Then why not test him yourself, Dokati?[k70][c]See how strong little Arc has become."
  },
  {
   "id": "ST02F_17",
   "speaker": "ドカティ",
   "box": "event_upper",
   "jp": "「いいじゃろう。[k50]負けたらワシは認めんぞ。",
-  "en": ""
+  "en": "Very well. [k50]But if he loses, I'll not allow it, I tell you."
  },
  {
   "id": "ST02F_18",
   "speaker": "ドカティ",
   "box": "event_upper",
   "jp": "[w5]アーク殿の身に何かあっては、[k20]ワシが・・・」",
-  "en": ""
+  "en": "[w5]If anything were to happen to Arc-dono, [k20]why, I'd..."
  },
  {
   "id": "ST02F_19",
   "speaker": "ランティア",
   "box": "event_upper",
   "jp": "「あいつはあれでも昔、近衛騎士の団長だ。[k90][c]アーク、[k30]胸を借りるつもりで思いっきりやって来い」",
-  "en": ""
+  "en": "Believe it or not, he used to be Captain of the Royal Guard.[k90][c]Arc, [k30]take it as a lesson from a master, and give it all you've got."
  },
  {
   "id": "ST02F_20",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「はい！」",
-  "en": ""
+  "en": "Yes, sir!"
  },
  {
   "id": "ST02F_21",
   "speaker": "ドカティ",
   "box": "event_upper",
   "jp": "[w5]「あれでもは余計じゃい」",
-  "en": ""
+  "en": "[w5]You can leave out that \"believe it or not\", you hear!"
  }
 ]

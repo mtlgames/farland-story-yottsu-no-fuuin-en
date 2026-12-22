@@ -4,55 +4,55 @@
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「くそ、[k30]扉が開かない！！」",
-  "en": ""
+  "en": "Damn it, [k30]the door won't open!!"
  },
  {
   "id": "ST09F_02",
   "speaker": "少女 (エレノア)",
   "box": "event_lower",
   "jp": "「それならこのくぼみにカギが・・・」",
-  "en": ""
+  "en": "Oh, for that, there's a key here in this hollow..."
  },
  {
   "id": "ST09F_03",
   "speaker": "ランティア",
   "box": "event_upper",
   "jp": "「どうしてそんなことを？」",
-  "en": ""
+  "en": "How would you know that?"
  },
  {
   "id": "ST09F_04",
   "speaker": "少女 (エレノア)",
   "box": "event_lower",
   "jp": "「見張りがやってるのを見てましたから」",
-  "en": ""
+  "en": "I saw the guards using it."
  },
  {
   "id": "ST09F_05",
   "speaker": "ウィル",
   "box": "event_upper",
   "jp": "「しかし、[k30]まるでわたしたちを誘い込むために造られたような場所ですね」",
-  "en": ""
+  "en": "All the same, [k30]it is as if this place had been built to lure us in."
  },
  {
   "id": "ST09F_06",
   "speaker": "少女 (エレノア)",
   "box": "event_lower",
   "jp": "「・・・」",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "ST09F_07",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「この先にフェリオがいるなら、[k30]ワナでもいい！」",
-  "en": ""
+  "en": "If Ferio is up ahead, [k30]I don't care if it's a trap!"
  },
  {
   "id": "ST09F_08",
   "speaker": "少女 (エレノア)",
   "box": "event_lower",
   "jp": "「ふーん・・・」",
-  "en": ""
+  "en": "Hmmm..."
  }
 ]

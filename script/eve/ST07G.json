@@ -4,104 +4,104 @@
   "speaker": "イワン",
   "box": "event_lower",
   "jp": "「ひゃぁ、[k30]手強いヤツでしたね！」",
-  "en": ""
+  "en": "Whew, [k30]she was a tough one, guv'nor!"
  },
  {
   "id": "ST07G_02",
   "speaker": "ドカティ",
   "box": "event_lower",
   "jp": "「そうじゃな・・・[k45]ん？[k30]この牢屋はなんだ？」",
-  "en": ""
+  "en": "That she was... [k45]Hm? [k30]What's this jail cell here?"
  },
  {
   "id": "ST07G_03",
   "speaker": "ゴダール",
   "box": "event_lower",
   "jp": "「誰か捕まってますぞ！[k50]さ、[k30]お助けします」",
-  "en": ""
+  "en": "Someone is locked up inside! [k50]There now, [k30]allow me to help you."
  },
  {
   "id": "ST07G_04",
   "speaker": "ウィル",
   "box": "event_upper",
   "jp": "「うっ・・・[k60]ありがとうございます。[k60][c]ここまできてサッキュバスに不覚をとってしまいました。」",
-  "en": ""
+  "en": "Ugh... [k60]Thank you very much.[k60][c]To come this far, only to be caught off guard by a Succubus..."
  },
  {
   "id": "ST07G_05",
   "speaker": "ランティア",
   "box": "event_lower",
   "jp": "「失礼だがあなたは？」",
-  "en": ""
+  "en": "Pardon me, but who are you?"
  },
  {
   "id": "ST07G_06",
   "speaker": "ウィル",
   "box": "event_upper",
   "jp": "「わたしはウィル。[k40]王都で魔術の研究をしていた者です」",
-  "en": ""
+  "en": "My name is Will. [k40]I was a researcher of the magical arts in the capital."
  },
  {
   "id": "ST07G_07",
   "speaker": "ドカティ",
   "box": "event_lower",
   "jp": "「魔術の研究？」",
-  "en": ""
+  "en": "The magical arts, eh?"
  },
  {
   "id": "ST07G_08",
   "speaker": "ウィル",
   "box": "event_upper",
   "jp": "「はい・・・。[k40]封印と召喚の研究です。",
-  "en": ""
+  "en": "Yes... [k40]I studied sealing and summoning."
  },
  {
   "id": "ST07G_09",
   "speaker": "ウィル",
   "box": "event_upper",
   "jp": "それに夢中になるあまり、[k30]女王の邪心を見抜けず、[k90][c]４つの封印の秘密にまで辿り着いてしまったのです・・・」",
-  "en": ""
+  "en": "I was so absorbed in it that [k30]I failed to see the Queen's wicked heart,[k90][c]and I ended up uncovering the very secret of the four seals..."
  },
  {
   "id": "ST07G_10",
   "speaker": "ルシーダ",
   "box": "event_lower",
   "jp": "「種族の族長しか知らないことを知ったわけね。[k90][c]それで、[k30]わたししか知らないはずの場所に魔族が来たのよ」",
-  "en": ""
+  "en": "So you learned what only the chiefs of the tribes know.[k90][c]And that is why [k30]demons came to a place known only to me."
  },
  {
   "id": "ST07G_11",
   "speaker": "ウィル",
   "box": "event_upper",
   "jp": "「そうです。[k40]そして、[k20]それに気づいたとたんにこのありさま・・・[k60][c]世界がおかしくなったのは、[k30]わたしのせいなんです・・・」",
-  "en": ""
+  "en": "Yes. [k40]And [k20]the moment I realized it, I ended up like this...[k60][c]If the world has gone wrong, [k30]I am the one to blame..."
  },
  {
   "id": "ST07G_12",
   "speaker": "ドカティ",
   "box": "event_lower",
   "jp": "「そんなことはない！[k60][c]ウィル殿が調べなくても、[k30]あの女王は、誰か別の者にやらせていた！」",
-  "en": ""
+  "en": "Bah, that's not so![k60][c]Had you not studied it, Will-dono, [k30]that Queen would've had somebody else do it!"
  },
  {
   "id": "ST07G_13",
   "speaker": "ウィル",
   "box": "event_upper",
   "jp": "「ご存じなのですか？[k50]女王を？」",
-  "en": ""
+  "en": "Do you know her, sir? [k50]The Queen?"
  },
  {
   "id": "ST07G_14",
   "speaker": "ドカティ",
   "box": "event_lower",
   "jp": "「昔・・・[k70]ちょっと、[k30]な」",
-  "en": ""
+  "en": "Long ago... [k70]A little, [k30]you might say."
  },
  {
   "id": "ST07G_15",
   "speaker": "イワン",
   "box": "event_lower",
   "jp": "「ひゃぁ！！[k50]　魔族が追いかけて来ますよ！[k45][c]話は後にして、[k30]早く船に乗りましょう！」",
-  "en": ""
+  "en": "Eeek!! [k50]Demons are comin' after us![k45][c]Save the chat for later! [k30]Let's get on that ship, quick!"
  }
 ]

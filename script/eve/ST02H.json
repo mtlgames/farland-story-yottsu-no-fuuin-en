@@ -4,27 +4,27 @@
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「くっ・・・」",
-  "en": ""
+  "en": "Urgh..."
  },
  {
   "id": "ST02H_02",
   "speaker": "ドカティ",
   "box": "event_upper",
   "jp": "「まだまだ未熟じゃ。これでは危なくて連れて行けんな」",
-  "en": ""
+  "en": "Still green, my boy. It's far too dangerous to take you along like this."
  },
  {
   "id": "ST02H_03",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「でも・・・」",
-  "en": ""
+  "en": "But..."
  },
  {
   "id": "ST02H_04",
   "speaker": "ドカティ",
   "box": "event_upper",
   "jp": "「だめじゃ！もしもの事があったら、死んでも死に切れん！！」",
-  "en": ""
+  "en": "No! If the worst happened to you, I'd never rest in my grave!!"
  }
 ]

@@ -4,90 +4,90 @@
   "speaker": "ゴダール",
   "box": "event_upper",
   "jp": "「誰だ！！[k60]長がいないとは言え、[k20]村には一歩も入れさせんぞ！」",
-  "en": ""
+  "en": "Who goes there!? [k60]Our chief may be away, [k20]but you'll not set one foot in this village!"
  },
  {
   "id": "ST02B_02",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「うわっ！」",
-  "en": ""
+  "en": "Whoa!"
  },
  {
   "id": "ST02B_03",
   "speaker": "ランティア",
   "box": "event_lower",
   "jp": "「うわっ！」",
-  "en": ""
+  "en": "Hey, easy!"
  },
  {
   "id": "ST02B_04",
   "speaker": "アリシア",
   "box": "event_lower",
   "jp": "「きゃぁっ！」",
-  "en": ""
+  "en": "Eeek!"
  },
  {
   "id": "ST02B_05",
   "speaker": "ランティア",
   "box": "event_lower",
   "jp": "「ゴダール、オレだよ」",
-  "en": ""
+  "en": "Godard, it's me."
  },
  {
   "id": "ST02B_06",
   "speaker": "ゴダール",
   "box": "event_upper",
   "jp": "「なんと、[k40]ランティア殿でしたか。[k90]失礼いたしました」",
-  "en": ""
+  "en": "Good heavens, [k40]Lantia-dono! [k90]I do beg your pardon."
  },
  {
   "id": "ST02B_07",
   "speaker": "ランティア",
   "box": "event_lower",
   "jp": "「いや。[k30]それよりどうしたんだ？[k30]魔族なんかに村を包囲されるなんて」",
-  "en": ""
+  "en": "Never mind. [k30]What happened here? [k30]It's not like you to let mere demons surround the village."
  },
  {
   "id": "ST02B_08",
   "speaker": "ゴダール",
   "box": "event_upper",
   "jp": "「面目ない。[k50]長がいない時におそわれ、　[k30]浮き足だってしまい[k40]戦いにならなかった・・・」",
-  "en": ""
+  "en": "I am ashamed to say it. [k50]They struck while our chief was away, [k30]we lost our heads, [k40]and it was hardly a battle..."
  },
  {
   "id": "ST02B_09",
   "speaker": "ランティア",
   "box": "event_lower",
   "jp": "「ドカティがいない？[k60]どこに行ったんだ」",
-  "en": ""
+  "en": "Dokati's not here? [k60]Where did he go?"
  },
  {
   "id": "ST02B_10",
   "speaker": "ゴダール",
   "box": "event_upper",
   "jp": "「はぁ[w16]・・・。[w4]向こうの島に行くと言って、[k30]それっきり・・・」",
-  "en": ""
+  "en": "Well[w16]... [w4]He said he was off to the far island, [k30]and that was the last we saw of him..."
  },
  {
   "id": "ST02B_11",
   "speaker": "ランティア",
   "box": "event_lower",
   "jp": "「あいつめ、[k50]また道に迷ったな。[k90]仕方ない探しに行くか」",
-  "en": ""
+  "en": "That old fool, [k50]he's lost his way again. [k90]Nothing for it. Let's go find him."
  },
  {
   "id": "ST02B_12",
   "speaker": "ゴダール",
   "box": "event_upper",
   "jp": "「お供します。[k45]この辺りは誰よりも詳しいですからな」",
-  "en": ""
+  "en": "Allow me to join you. [k45]No one knows these parts better than I do, if I may say so."
  },
  {
   "id": "ST02B_13",
   "speaker": "ランティア",
   "box": "event_lower",
   "jp": "「あぁ、[k40]お願いする」",
-  "en": ""
+  "en": "Thanks, [k40]I'd appreciate it."
  }
 ]

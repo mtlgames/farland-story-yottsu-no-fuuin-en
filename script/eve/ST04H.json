@@ -4,132 +4,132 @@
   "speaker": "リーサ",
   "box": "event_lower",
   "jp": "「ルシーダさま！ご無事でしたか！」",
-  "en": ""
+  "en": "Lucida-sama! You're safe!"
  },
  {
   "id": "ST04H_02",
   "speaker": "ルシーダ",
   "box": "event_lower",
   "jp": "「リーサ！あなたもよく助かったわね。[k110][c]あら、でもここに来るってことはダークエルフは・・・」",
-  "en": ""
+  "en": "Lisa! I'm so glad you made it, too.[k110][c]Oh, but if you're here, then the Dark Elf is..."
  },
  {
   "id": "ST04H_03",
   "speaker": "ドカティ",
   "box": "event_lower",
   "jp": "「倒しましたぞ、[k50]ルシーダどの！」",
-  "en": ""
+  "en": "We've beaten her, [k50]Lucida-dono!"
  },
  {
   "id": "ST04H_04",
   "speaker": "ルシーダ",
   "box": "event_lower",
   "jp": "「あら、まぁ、[k55]ドカティ近衛騎士団長、だったかしら？」",
-  "en": ""
+  "en": "My, my. [k55]Captain Dokati of the Royal Guard, wasn't it?"
  },
  {
   "id": "ST04H_05",
   "speaker": "ドカティ",
   "box": "event_lower",
   "jp": "「いかにも。[k40]されどそれは数年前までの話ですがな・・・」",
-  "en": ""
+  "en": "The same. [k40]But that was some years ago now, I'm afraid..."
  },
  {
   "id": "ST04H_06",
   "speaker": "ルシーダ",
   "box": "event_lower",
   "jp": "「近衛隊はやめたのね？」",
-  "en": ""
+  "en": "So you've left the Royal Guard?"
  },
  {
   "id": "ST04H_07",
   "speaker": "ドカティ",
   "box": "event_lower",
   "jp": "「いろいろありまして・・・」",
-  "en": ""
+  "en": "A great deal happened, you see..."
  },
  {
   "id": "ST04H_08",
   "speaker": "ルシーダ",
   "box": "event_lower",
   "jp": "「そうでしょうね[w20]・・・[w5]今、[k20]騎士だったら味方になるはずがないもの」",
-  "en": ""
+  "en": "I'm sure it did[w20]... [w5]If you were [k20]still a knight, you'd hardly be on our side."
  },
  {
   "id": "ST04H_09",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「どうしてですか？」",
-  "en": ""
+  "en": "Why is that?"
  },
  {
   "id": "ST04H_10",
   "speaker": "ルシーダ",
   "box": "event_lower",
   "jp": "「エルフ族の宝『翠玉の指輪』を王国の騎士が持って行ったわ。[k135][c]魔界の扉を開けるため以外に、なんの価値もない、あの指輪をね」",
-  "en": ""
+  "en": "A royal knight took the Emerald Ring, the treasure of the elves.[k135][c]A ring with no value at all, except to open the door to the Demon World."
  },
  {
   "id": "ST04H_11",
   "speaker": "リーサ",
   "box": "event_lower",
   "jp": "「魔界との扉が解かれたりしたらこの世界は・・・」",
-  "en": ""
+  "en": "If the door to the Demon World is opened, this world will..."
  },
  {
   "id": "ST04H_12",
   "speaker": "ルシーダ",
   "box": "event_lower",
   "jp": "「一夜にして崩壊するでしょうね。今の内に止めなければ」",
-  "en": ""
+  "en": "Fall to ruin overnight, I expect. We must stop them while we can."
  },
  {
   "id": "ST04H_13",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「それじゃ急いで王都に行かなくちゃ！」",
-  "en": ""
+  "en": "Then we have to hurry to the capital!"
  },
  {
   "id": "ST04H_14",
   "speaker": "ルシーダ",
   "box": "event_lower",
   "jp": "「その前に行くところがあるわ。[k40]封印の鍵は全部で４つあるの。[k90][c]その内『翠玉の指輪』は盗まれてしまったわ。[k160][c]精霊界との扉を開いたところを見ると[k90][c]『水上の鏡』も向こうの手にあるでしょうね」",
-  "en": ""
+  "en": "There's somewhere to go first. [k40]There are four keys to the seals.[k90][c]One of them, the Emerald Ring, has been stolen.[k160][c]And since they opened the door to the spirit world,[k90][c]the Mirror of the Waters must be in their hands, too."
  },
  {
   "id": "ST04H_15",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「残りは二つですか・・・」",
-  "en": ""
+  "en": "So two are left..."
  },
  {
   "id": "ST04H_16",
   "speaker": "ルシーダ",
   "box": "event_lower",
   "jp": "「そう。[k45]残りを取られない内に、[k30]こちらで手にすることが先ね」",
-  "en": ""
+  "en": "That's right, dear. [k45]Before they take those as well, [k30]we must get hold of them ourselves."
  },
  {
   "id": "ST04H_17",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「なるほど・・・。[k40]それで残りの鍵はどこにあるんですか？」",
-  "en": ""
+  "en": "I see... [k40]So where are the other keys?"
  },
  {
   "id": "ST04H_18",
   "speaker": "ルシーダ",
   "box": "event_lower",
   "jp": "「セイレーン族の領地にあるはずよ。[k30]『鳴動の器』がね。[k90][c]もう一つは・・・[k30]ドカティさんがよくご存じね」",
-  "en": ""
+  "en": "One should be in the Sirens' land. [k30]The Resounding Vessel.[k90][c]As for the other... [k30]Dokati-san knows all about that one."
  },
  {
   "id": "ST04H_19",
   "speaker": "ドカティ",
   "box": "event_lower",
   "jp": "「まずは、セイレーンの領地に行きましょう。[k90][c]我らが宝は、そう簡単には奪われませんのでな」",
-  "en": ""
+  "en": "First, let us make for the Sirens' land.[k90][c]Our own treasure will not be stolen so easily, I assure you."
  }
 ]

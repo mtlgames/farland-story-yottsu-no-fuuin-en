@@ -4,41 +4,41 @@
   "speaker": "ウィル",
   "box": "event_upper",
   "jp": "「メデューサだって！？",
-  "en": ""
+  "en": "Medusa!? It can't be!"
  },
  {
   "id": "ST08B_02",
   "speaker": "ウィル",
   "box": "event_upper",
   "jp": "魔族め、[k30]古の化け物を目覚めさせたな！」",
-  "en": ""
+  "en": "Curse those demons, [k30]they've awakened a monster of antiquity!"
  },
  {
   "id": "ST08B_03",
   "speaker": "メデューサ",
   "box": "event_lower",
   "jp": "「おほほほほ！[k80]誰から、石にしてやろうかえ？」",
-  "en": ""
+  "en": "Oh ho ho ho! [k80]Now, which of you shall We turn to stone first?"
  },
  {
   "id": "ST08B_04",
   "speaker": "ミリア",
   "box": "event_upper",
   "jp": "「ヘビがうねうねしてて気持ち悪ぅい」",
-  "en": ""
+  "en": "Eww, all those wriggly, squiggly snakes are grooosss."
  },
  {
   "id": "ST08B_05",
   "speaker": "メデューサ",
   "box": "event_lower",
   "jp": "「決めたぞえ！[k50]おまえからじゃ！」",
-  "en": ""
+  "en": "We have decided! [k50]You shall be first!"
  },
  {
   "id": "ST08B_06",
   "speaker": "ミリア",
   "box": "event_upper",
   "jp": "「きゃー、[k25]うそぉ！」",
-  "en": ""
+  "en": "Eeek, [k25]no waaay!"
  }
 ]

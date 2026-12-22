@@ -1,0 +1,2099 @@
+[
+ {
+  "id": "SINE01_01",
+  "start": 2.7,
+  "end": 7.7,
+  "speaker": "ナレーション",
+  "box": "movie",
+  "jp": "凶星 天に出で 不穏大地に溢る",
+  "en": "An ill star climbs the sky, and unrest floods the earth."
+ },
+ {
+  "id": "SINE01_02",
+  "start": 8.2,
+  "end": 12.3,
+  "speaker": "ナレーション",
+  "box": "movie",
+  "jp": "賢者立ち 戦士集い 旗起きる",
+  "en": "Sages rise, warriors gather, and the banner is raised."
+ },
+ {
+  "id": "SINE01_03",
+  "start": 12.6,
+  "end": 17.2,
+  "speaker": "ナレーション",
+  "box": "movie",
+  "jp": "魔族の咆哮天下に響けども 恐るるものなし",
+  "en": "Though the roar of demons echoes across the land, we know no fear."
+ },
+ {
+  "id": "SINE01_04",
+  "start": 17.7,
+  "end": 24.0,
+  "speaker": "ナレーション",
+  "box": "movie",
+  "jp": "我ら、その名を讃えん 永遠なるかな 永遠なるかな",
+  "en": "Let us sing the praises of that name, forever and forevermore..."
+ },
+ {
+  "id": "SINE01_05",
+  "start": 24.2,
+  "end": 28.6,
+  "speaker": "ナレーション",
+  "box": "movie",
+  "jp": "聖なる剣を携えた その勇者を・・・",
+  "en": "The name of the hero who bears the holy sword..."
+ },
+ {
+  "id": "SINE01_06",
+  "start": 51.9,
+  "end": 55.2,
+  "speaker": "女王",
+  "box": "movie",
+  "jp": "もうすぐ、偉大なる力が復活する",
+  "en": "Soon, the great power will rise again."
+ },
+ {
+  "id": "SINE01_07",
+  "start": 61.1,
+  "end": 63.2,
+  "speaker": "女王",
+  "box": "movie",
+  "jp": "どうぞ、お目覚めよ",
+  "en": "Awaken, I beseech you."
+ },
+ {
+  "id": "SINE01_08",
+  "start": 70.6,
+  "end": 72.9,
+  "speaker": "魔王",
+  "box": "movie",
+  "jp": "我を呼ぶのは誰か",
+  "en": "Who is it that calls me?"
+ },
+ {
+  "id": "SINE01_09",
+  "start": 73.1,
+  "end": 76.3,
+  "speaker": "女王",
+  "box": "movie",
+  "jp": "王の復活を求める者にございます",
+  "en": "One who seeks the return of the king."
+ },
+ {
+  "id": "SINE01_10",
+  "start": 76.8,
+  "end": 81.6,
+  "speaker": "魔王",
+  "box": "movie",
+  "jp": "四つの忌まわしき力に、我は動けぬ",
+  "en": "Four accursed powers bind me. I cannot move."
+ },
+ {
+  "id": "SINE01_11",
+  "start": 82.9,
+  "end": 85.4,
+  "speaker": "女王",
+  "box": "movie",
+  "jp": "では、その力を解けば・・・",
+  "en": "Then, if those powers were undone..."
+ },
+ {
+  "id": "SINE01_12",
+  "start": 85.9,
+  "end": 90.2,
+  "speaker": "魔王",
+  "box": "movie",
+  "jp": "我は再び目覚める。我を解放せよ",
+  "en": "I shall awaken once more. Set me free."
+ },
+ {
+  "id": "SINE01_13",
+  "start": 90.3,
+  "end": 92.2,
+  "speaker": "女王",
+  "box": "movie",
+  "jp": "はい、必ずや",
+  "en": "Yes. Without fail."
+ },
+ {
+  "id": "SINE02_01",
+  "start": 12.9,
+  "end": 14.0,
+  "speaker": "アリシア",
+  "box": "movie",
+  "jp": "遅いですね",
+  "en": "They're late."
+ },
+ {
+  "id": "SINE02_02",
+  "start": 14.3,
+  "end": 16.4,
+  "speaker": "フェリオ",
+  "box": "movie",
+  "jp": "そうね、何かあったのかしら",
+  "en": "Yes. I wonder if something happened."
+ },
+ {
+  "id": "SINE02_03",
+  "start": 16.5,
+  "end": 20.5,
+  "speaker": "アリシア",
+  "box": "movie",
+  "jp": "まさか。アークさんはともかく、ランティア様がいるんですもの",
+  "en": "Surely not. If it were only Arc-san, maybe, but Lantia-sama's there."
+ },
+ {
+  "id": "SINE02_04",
+  "start": 20.6,
+  "end": 23.8,
+  "speaker": "フェリオ",
+  "box": "movie",
+  "jp": "アリシア、アークはともかくって、どういう意味です？",
+  "en": "Alicia, what do you mean, \"if it were only Arc\"?"
+ },
+ {
+  "id": "SINE02_05",
+  "start": 24.0,
+  "end": 27.6,
+  "speaker": "アリシア",
+  "box": "movie",
+  "jp": "あ、そうですよね。アークさんだって強いですもんね",
+  "en": "Oh, of course! Arc-san is strong too, isn't he?"
+ },
+ {
+  "id": "SINE02_06",
+  "start": 28.3,
+  "end": 31.0,
+  "speaker": "アリシア",
+  "box": "movie",
+  "jp": "もう、アークさんのことになると、すぐこうなんだ",
+  "en": "Honestly! She's always like this about Arc-san."
+ },
+ {
+  "id": "SINE02_07",
+  "start": 31.1,
+  "end": 32.6,
+  "speaker": "フェリオ",
+  "box": "movie",
+  "jp": "何か言いましたか？",
+  "en": "Did you say something?"
+ },
+ {
+  "id": "SINE02_08",
+  "start": 32.7,
+  "end": 34.8,
+  "speaker": "アリシア",
+  "box": "movie",
+  "jp": "いいえ、何にも",
+  "en": "No, nothing at all!"
+ },
+ {
+  "id": "SINE02_09",
+  "start": 35.9,
+  "end": 38.0,
+  "speaker": "フェリオ",
+  "box": "movie",
+  "jp": "それにしても遅いわね",
+  "en": "Still, they really are late."
+ },
+ {
+  "id": "SINE02_10",
+  "start": 39.4,
+  "end": 41.5,
+  "speaker": "フェリオ",
+  "box": "movie",
+  "jp": "アリシア、気をつけて",
+  "en": "Alicia, be careful."
+ },
+ {
+  "id": "SINE02_11",
+  "start": 46.2,
+  "end": 49.8,
+  "speaker": "黒騎士",
+  "box": "movie",
+  "jp": "安心めされ。危害を加えるつもりはない",
+  "en": "Be at ease. I have no intention of harming you."
+ },
+ {
+  "id": "SINE02_12",
+  "start": 50.0,
+  "end": 52.2,
+  "speaker": "フェリオ",
+  "box": "movie",
+  "jp": "魔界の者が何の用です",
+  "en": "What does the Demon World want?"
+ },
+ {
+  "id": "SINE02_13",
+  "start": 52.7,
+  "end": 55.8,
+  "speaker": "黒騎士",
+  "box": "movie",
+  "jp": "あなたにご足労いただきたく参上しました",
+  "en": "I have come to ask you to accompany me."
+ },
+ {
+  "id": "SINE02_14",
+  "start": 56.0,
+  "end": 57.5,
+  "speaker": "アリシア",
+  "box": "movie",
+  "jp": "ダメです、フェリオ様",
+  "en": "You mustn't, Ferio-sama!"
+ },
+ {
+  "id": "SINE02_15",
+  "start": 57.6,
+  "end": 61.4,
+  "speaker": "フェリオ",
+  "box": "movie",
+  "jp": "いいでしょう。でも、この子は逃がしてくださいますね",
+  "en": "Very well. But you will let this girl go, won't you?"
+ },
+ {
+  "id": "SINE02_16",
+  "start": 61.8,
+  "end": 66.9,
+  "speaker": "黒騎士",
+  "box": "movie",
+  "jp": "それはできませんね。まだ人に知られたくないので。特に、アークには",
+  "en": "That I cannot do. No one must know of this yet. Least of all Arc."
+ },
+ {
+  "id": "SINE02_17",
+  "start": 67.0,
+  "end": 68.5,
+  "speaker": "フェリオ",
+  "box": "movie",
+  "jp": "アークを知っているんですか",
+  "en": "You know Arc?"
+ },
+ {
+  "id": "SINE02_18",
+  "start": 68.6,
+  "end": 72.3,
+  "speaker": "黒騎士",
+  "box": "movie",
+  "jp": "おっと。おい、丁重にお二人をお連れしろ",
+  "en": "Ah... No matter. You there! Escort the ladies, with all courtesy."
+ },
+ {
+  "id": "SINE02_19",
+  "start": 72.4,
+  "end": 73.1,
+  "speaker": "魔族",
+  "box": "movie",
+  "jp": "はっ",
+  "en": "Sir!"
+ },
+ {
+  "id": "SINE02_20",
+  "start": 73.2,
+  "end": 74.6,
+  "speaker": "フェリオ",
+  "box": "movie",
+  "jp": "隙を見て逃げなさい",
+  "en": "Run at the first chance."
+ },
+ {
+  "id": "SINE02_21",
+  "start": 74.7,
+  "end": 75.5,
+  "speaker": "アリシア",
+  "box": "movie",
+  "jp": "でも・・・",
+  "en": "But..."
+ },
+ {
+  "id": "SINE02_22",
+  "start": 76.1,
+  "end": 77.8,
+  "speaker": "フェリオ",
+  "box": "movie",
+  "jp": "アークに伝えて",
+  "en": "Get word to Arc."
+ },
+ {
+  "id": "SINE02_23",
+  "start": 82.2,
+  "end": 83.0,
+  "speaker": "フェリオ",
+  "box": "movie",
+  "jp": "今よ！",
+  "en": "Now!"
+ },
+ {
+  "id": "SINE02_24",
+  "start": 83.2,
+  "end": 84.9,
+  "speaker": "魔族",
+  "box": "movie",
+  "jp": "しまった！追え！",
+  "en": "Blast! After her!"
+ },
+ {
+  "id": "SINE03_01",
+  "start": 5.9,
+  "end": 9.8,
+  "speaker": "黒騎士",
+  "box": "movie",
+  "jp": "思ったより早かったな。だが、ここで終わりだ",
+  "en": "You were quicker than I thought. But it ends here."
+ },
+ {
+  "id": "SINE03_02",
+  "start": 9.8,
+  "end": 13.2,
+  "speaker": "アーク",
+  "box": "movie",
+  "jp": "黙れ！仮面を外して、お前の正体を暴いてやる！",
+  "en": "Shut up! I'll tear off that mask and see who you are!"
+ },
+ {
+  "id": "SINE03_03",
+  "start": 13.4,
+  "end": 15.6,
+  "speaker": "黒騎士",
+  "box": "movie",
+  "jp": "アークよ、やってみるがいい",
+  "en": "Then try it, Arc."
+ },
+ {
+  "id": "SINE03_04",
+  "start": 15.7,
+  "end": 20.4,
+  "speaker": "黒騎士",
+  "box": "movie",
+  "jp": "お前を倒すために魔の力を受け入れた、この私を倒せるか",
+  "en": "I embraced demonic power to defeat you. Can you defeat me?"
+ },
+ {
+  "id": "SINE03_05",
+  "start": 20.5,
+  "end": 21.8,
+  "speaker": "アーク",
+  "box": "movie",
+  "jp": "やっぱり、お前は・・・",
+  "en": "So you really are..."
+ },
+ {
+  "id": "SINE03_06",
+  "start": 21.9,
+  "end": 23.2,
+  "speaker": "黒騎士",
+  "box": "movie",
+  "jp": "勝負だ！",
+  "en": "Now, fight me!"
+ },
+ {
+  "id": "SINE04_01",
+  "start": 2.1,
+  "end": 4.2,
+  "speaker": "アーク",
+  "box": "movie",
+  "jp": "やった！仮面が割れるぞ！",
+  "en": "Yes! The mask is breaking!"
+ },
+ {
+  "id": "SINE04_02",
+  "start": 7.1,
+  "end": 9.2,
+  "speaker": "ディーノ",
+  "box": "movie",
+  "jp": "ま、まさか！兄さん！",
+  "en": "N-no, it can't be! Brother!"
+ },
+ {
+  "id": "SINE04_03",
+  "start": 12.6,
+  "end": 14.6,
+  "speaker": "ディーノ",
+  "box": "movie",
+  "jp": "やっぱり、兄さんだったのか！",
+  "en": "So it really was you, Brother!"
+ },
+ {
+  "id": "SINE04_04",
+  "start": 15.6,
+  "end": 18.3,
+  "speaker": "ディヴァ",
+  "box": "movie",
+  "jp": "な、なぜだ？なぜ俺が？",
+  "en": "Wh-why? How could I lose?"
+ },
+ {
+  "id": "SINE04_05",
+  "start": 18.6,
+  "end": 20.8,
+  "speaker": "ランティア",
+  "box": "movie",
+  "jp": "どうして魔族に手を染めた？",
+  "en": "Why did you turn to the demons?"
+ },
+ {
+  "id": "SINE04_06",
+  "start": 21.1,
+  "end": 24.3,
+  "speaker": "ディヴァ",
+  "box": "movie",
+  "jp": "強くなりたかったのだ。強く！",
+  "en": "I wanted to be strong. Strong!"
+ },
+ {
+  "id": "SINE04_07",
+  "start": 24.8,
+  "end": 30.1,
+  "speaker": "ディヴァ",
+  "box": "movie",
+  "jp": "だが、やはりダメだったな。アークの素質には敵わなかった",
+  "en": "But it was no good after all. I was no match for Arc's talent."
+ },
+ {
+  "id": "SINE04_08",
+  "start": 30.3,
+  "end": 34.8,
+  "speaker": "ランティア",
+  "box": "movie",
+  "jp": "それは違うぞ、ディヴァ。アークはお前に勝つために努力した",
+  "en": "You're wrong, Deva. Arc worked hard to be able to beat you."
+ },
+ {
+  "id": "SINE04_09",
+  "start": 34.9,
+  "end": 39.1,
+  "speaker": "ランティア",
+  "box": "movie",
+  "jp": "それこそ、血の滲むような訓練をだ。わかるか",
+  "en": "He trained until he sweated blood. Do you understand?"
+ },
+ {
+  "id": "SINE04_10",
+  "start": 39.7,
+  "end": 46.6,
+  "speaker": "ディヴァ",
+  "box": "movie",
+  "jp": "そうか・・・他の力に頼った時から、俺は負けていたのか",
+  "en": "I see... So I'd already lost, the moment I relied on another's power."
+ },
+ {
+  "id": "SINE04_11",
+  "start": 46.7,
+  "end": 52.6,
+  "speaker": "ディーノ",
+  "box": "movie",
+  "jp": "兄さん、どうして相談してくれなかったんだ。これじゃ、魔物に利用されただけじゃないか",
+  "en": "Brother, why didn't you talk to me? The monsters were only using you!"
+ },
+ {
+  "id": "SINE04_12",
+  "start": 52.8,
+  "end": 56.7,
+  "speaker": "ディヴァ",
+  "box": "movie",
+  "jp": "かもしれん。情けない兄ですまんな",
+  "en": "Perhaps so. I'm sorry you have such a pathetic brother."
+ },
+ {
+  "id": "SINE04_13",
+  "start": 56.8,
+  "end": 59.8,
+  "speaker": "ディーノ",
+  "box": "movie",
+  "jp": "そんなことない！兄さんは俺の誇りだ！",
+  "en": "No! I've always been proud of you, Brother!"
+ },
+ {
+  "id": "SINE04_14",
+  "start": 61.3,
+  "end": 65.3,
+  "speaker": "ディヴァ",
+  "box": "movie",
+  "jp": "ありがとう、ディーノ。俺がバカだったのかもしれん",
+  "en": "Thank you, Dino. Maybe I was just a fool."
+ },
+ {
+  "id": "SINE04_15",
+  "start": 67.5,
+  "end": 71.0,
+  "speaker": "ディヴァ",
+  "box": "movie",
+  "jp": "ランティアさん、あんたみたいな師匠が欲しかった",
+  "en": "Lantia-san, I wish I'd had a teacher like you."
+ },
+ {
+  "id": "SINE04_16",
+  "start": 73.3,
+  "end": 76.3,
+  "speaker": "ディヴァ",
+  "box": "movie",
+  "jp": "俺の命も長くないようだな",
+  "en": "It seems I don't have long to live."
+ },
+ {
+  "id": "SINE04_17",
+  "start": 76.7,
+  "end": 81.5,
+  "speaker": "ディヴァ",
+  "box": "movie",
+  "jp": "アーク、急げ。女王は魔王の復活の儀式を始めるつもりだぞ",
+  "en": "Arc, hurry! The Queen means to begin the ritual to raise the Demon King."
+ },
+ {
+  "id": "SINE04_18",
+  "start": 81.6,
+  "end": 84.2,
+  "speaker": "アーク",
+  "box": "movie",
+  "jp": "バカな、まだ鍵は揃っていないだろ",
+  "en": "That can't be! She doesn't have every key!"
+ },
+ {
+  "id": "SINE04_19",
+  "start": 84.3,
+  "end": 86.0,
+  "speaker": "ディヴァ",
+  "box": "movie",
+  "jp": "無理に始めるつもりなのさ",
+  "en": "She means to force it."
+ },
+ {
+  "id": "SINE04_20",
+  "start": 86.1,
+  "end": 89.8,
+  "speaker": "ディヴァ",
+  "box": "movie",
+  "jp": "さあ、儀式が終わる前に、早くフェリオを",
+  "en": "Go! Save Ferio, before the ritual is done!"
+ },
+ {
+  "id": "SINE04_21",
+  "start": 90.2,
+  "end": 91.9,
+  "speaker": "アーク",
+  "box": "movie",
+  "jp": "ディヴァ、ありがとう",
+  "en": "Thank you, Deva."
+ },
+ {
+  "id": "SINE04_22",
+  "start": 92.4,
+  "end": 95.5,
+  "speaker": "ディヴァ",
+  "box": "movie",
+  "jp": "さあ、最後の罪滅ぼしだ",
+  "en": "Now, one last act of atonement."
+ },
+ {
+  "id": "SINE04_23",
+  "start": 96.0,
+  "end": 97.1,
+  "speaker": "ディーノ",
+  "box": "movie",
+  "jp": "兄さん！",
+  "en": "Brother!"
+ },
+ {
+  "id": "SINE04_24",
+  "start": 99.0,
+  "end": 102.8,
+  "speaker": "ディヴァ",
+  "box": "movie",
+  "jp": "生身でもう一度、剣を交えたかったな",
+  "en": "I'd have liked to cross swords once more, as just a man."
+ },
+ {
+  "id": "SINE04_25",
+  "start": 103.6,
+  "end": 108.2,
+  "speaker": "ディーノ",
+  "box": "movie",
+  "jp": "兄さん！兄さん！兄さーん！",
+  "en": "Brother! Brother! Brotheeer!"
+ },
+ {
+  "id": "SINE05_01",
+  "start": 10.8,
+  "end": 12.5,
+  "speaker": "ダークプリンセス (エレノア)",
+  "box": "movie",
+  "jp": "来ちゃったのね",
+  "en": "So you came after all."
+ },
+ {
+  "id": "SINE05_02",
+  "start": 15.3,
+  "end": 19.7,
+  "speaker": "アーク",
+  "box": "movie",
+  "jp": "ああ。フェリオを返してもらおうか。奪われた封印の数々もな",
+  "en": "Yes. Give Ferio back. And all the seals you've stolen, too."
+ },
+ {
+  "id": "SINE05_03",
+  "start": 19.9,
+  "end": 23.2,
+  "speaker": "ダークプリンセス (エレノア)",
+  "box": "movie",
+  "jp": "そっか、あの子を助けるためにここまで来たんだ",
+  "en": "I see. You came all this way to save that girl."
+ },
+ {
+  "id": "SINE05_04",
+  "start": 23.3,
+  "end": 24.7,
+  "speaker": "アーク",
+  "box": "movie",
+  "jp": "そういうことだ",
+  "en": "That's right."
+ },
+ {
+  "id": "SINE05_05",
+  "start": 25.1,
+  "end": 26.9,
+  "speaker": "ダークプリンセス (エレノア)",
+  "box": "movie",
+  "jp": "すごいね、人間も",
+  "en": "You humans can be amazing, too."
+ },
+ {
+  "id": "SINE05_06",
+  "start": 27.5,
+  "end": 33.7,
+  "speaker": "ダークプリンセス (エレノア)",
+  "box": "movie",
+  "jp": "でもね、私もここを通すわけにはいかない。たとえ、あなたが私のお兄様であっても",
+  "en": "Even so, I can't let you pass. Not even if you are my own brother."
+ },
+ {
+  "id": "SINE05_07",
+  "start": 33.8,
+  "end": 36.5,
+  "speaker": "アーク",
+  "box": "movie",
+  "jp": "なんだって？どうして僕がお前の兄なんだ",
+  "en": "What? How could I be your brother?"
+ },
+ {
+  "id": "SINE05_08",
+  "start": 36.6,
+  "end": 42.5,
+  "speaker": "ダークプリンセス (エレノア)",
+  "box": "movie",
+  "jp": "私は女王の娘。そして、あなたのお父様の娘でもある",
+  "en": "I'm the Queen's daughter. And I'm your father's daughter, too."
+ },
+ {
+  "id": "SINE05_09",
+  "start": 46.2,
+  "end": 49.0,
+  "speaker": "アーク",
+  "box": "movie",
+  "jp": "なるほど。でも、戦いを止めるわけにはいかないようだな",
+  "en": "I see. But it looks like we still have to fight."
+ },
+ {
+  "id": "SINE05_10",
+  "start": 49.2,
+  "end": 55.6,
+  "speaker": "ダークプリンセス (エレノア)",
+  "box": "movie",
+  "jp": "そうね。なるべくなら戦いたくないんだけど。お母様の邪魔をするのは、許さない！",
+  "en": "True. I'd rather not fight you. But I won't let you get in Mother's way!"
+ },
+ {
+  "id": "SINE06_01",
+  "start": 9.2,
+  "end": 11.7,
+  "speaker": "エレノア",
+  "box": "movie",
+  "jp": "やっぱり強いや、お兄様",
+  "en": "You really are strong, Brother."
+ },
+ {
+  "id": "SINE06_02",
+  "start": 11.9,
+  "end": 13.9,
+  "speaker": "アーク",
+  "box": "movie",
+  "jp": "どうして戦わなくちゃいけないんだ",
+  "en": "Why do we have to fight?"
+ },
+ {
+  "id": "SINE06_03",
+  "start": 14.6,
+  "end": 18.1,
+  "speaker": "エレノア",
+  "box": "movie",
+  "jp": "だって、私は魔族の血を受けているんだもの",
+  "en": "Because I have demon blood in my veins."
+ },
+ {
+  "id": "SINE06_04",
+  "start": 18.2,
+  "end": 20.0,
+  "speaker": "アーク",
+  "box": "movie",
+  "jp": "アリシア、この子に治療を",
+  "en": "Alicia, please heal her."
+ },
+ {
+  "id": "SINE06_05",
+  "start": 20.0,
+  "end": 20.8,
+  "speaker": "アリシア",
+  "box": "movie",
+  "jp": "はい",
+  "en": "Right away."
+ },
+ {
+  "id": "SINE06_06",
+  "start": 21.3,
+  "end": 24.4,
+  "speaker": "エレノア",
+  "box": "movie",
+  "jp": "余計なことしないで。私はあなたたちの敵よ",
+  "en": "Mind your own business. I'm your enemy."
+ },
+ {
+  "id": "SINE06_07",
+  "start": 24.5,
+  "end": 28.4,
+  "speaker": "アリシア",
+  "box": "movie",
+  "jp": "静かにして。傷が深いから、しばらく動いちゃだめよ",
+  "en": "Hush. The wound is deep. You mustn't move for a while."
+ },
+ {
+  "id": "SINE06_08",
+  "start": 30.2,
+  "end": 31.7,
+  "speaker": "エレノア",
+  "box": "movie",
+  "jp": "どうしてこんなことを",
+  "en": "Why would you do this?"
+ },
+ {
+  "id": "SINE06_09",
+  "start": 31.8,
+  "end": 35.7,
+  "speaker": "アーク",
+  "box": "movie",
+  "jp": "兄弟同士で血を流し合う必要はないだろう",
+  "en": "There's no need for siblings to spill each other's blood."
+ },
+ {
+  "id": "SINE06_10",
+  "start": 35.8,
+  "end": 39.9,
+  "speaker": "アリーナ",
+  "box": "movie",
+  "jp": "そうよ。たとえ親が何であろうと、あなたたちは兄弟なんでしょ",
+  "en": "Yeah! Whatever your parents are, you're brother and sister!"
+ },
+ {
+  "id": "SINE06_11",
+  "start": 40.2,
+  "end": 43.4,
+  "speaker": "エレノア",
+  "box": "movie",
+  "jp": "ありがとう、みんな。でも、私は魔族よ",
+  "en": "Thank you, everyone. But I'm still a demon."
+ },
+ {
+  "id": "SINE06_12",
+  "start": 43.5,
+  "end": 46.6,
+  "speaker": "アーク",
+  "box": "movie",
+  "jp": "違うさ。僕のただ一人の妹だよ",
+  "en": "No, you're not. You're my one and only sister."
+ },
+ {
+  "id": "SINE06_13",
+  "start": 48.3,
+  "end": 49.6,
+  "speaker": "エレノア",
+  "box": "movie",
+  "jp": "お兄様・・・",
+  "en": "Brother..."
+ },
+ {
+  "id": "SINE06_14",
+  "start": 54.9,
+  "end": 58.4,
+  "speaker": "エレノア",
+  "box": "movie",
+  "jp": "お母様・・・いえ、女王はこの奥よ",
+  "en": "Mother... no, the Queen is just beyond here."
+ },
+ {
+  "id": "SINE06_15",
+  "start": 58.7,
+  "end": 62.2,
+  "speaker": "エレノア",
+  "box": "movie",
+  "jp": "鍵は壁についてるから、右に回せば扉が開くわ",
+  "en": "The key is on the wall. Turn it right, and it opens."
+ },
+ {
+  "id": "SINE06_16",
+  "start": 62.3,
+  "end": 63.4,
+  "speaker": "アーク",
+  "box": "movie",
+  "jp": "ありがとう、エレノア",
+  "en": "Thanks, Eleanor."
+ },
+ {
+  "id": "SINE06_17",
+  "start": 64.1,
+  "end": 68.0,
+  "speaker": "エレノア",
+  "box": "movie",
+  "jp": "お願い、お母様を止めて。魔王をホントに呼んだりしたら・・・",
+  "en": "Please, stop Mother. If she really calls the Demon King..."
+ },
+ {
+  "id": "SINE06_18",
+  "start": 68.7,
+  "end": 72.6,
+  "speaker": "エレノア",
+  "box": "movie",
+  "jp": "もし間に合わない時には、お母様を斬って",
+  "en": "If you're too late for that... then cut Mother down."
+ },
+ {
+  "id": "SINE06_19",
+  "start": 72.7,
+  "end": 73.9,
+  "speaker": "アーク",
+  "box": "movie",
+  "jp": "エレノア・・・",
+  "en": "Eleanor..."
+ },
+ {
+  "id": "SINE06_20",
+  "start": 74.9,
+  "end": 77.6,
+  "speaker": "アリシア",
+  "box": "movie",
+  "jp": "さあ、少し眠りなさい。ゆっくりね",
+  "en": "Now, sleep a little. Rest well."
+ },
+ {
+  "id": "SINE06_21",
+  "start": 77.7,
+  "end": 78.4,
+  "speaker": "エレノア",
+  "box": "movie",
+  "jp": "うん",
+  "en": "Okay."
+ },
+ {
+  "id": "SINE06_22",
+  "start": 78.6,
+  "end": 80.7,
+  "speaker": "アーク",
+  "box": "movie",
+  "jp": "さあ、女王のところに行くぞ",
+  "en": "Now, on to the Queen!"
+ },
+ {
+  "id": "SINE06_23",
+  "start": 80.7,
+  "end": 81.8,
+  "speaker": "ゴダール",
+  "box": "movie",
+  "jp": "わかりました",
+  "en": "As you wish!"
+ },
+ {
+  "id": "SINE07_01",
+  "start": 4.3,
+  "end": 6.8,
+  "speaker": "女王",
+  "box": "movie",
+  "jp": "まだだ、まだ負けん",
+  "en": "Not yet! I'm not beaten yet!"
+ },
+ {
+  "id": "SINE07_02",
+  "start": 6.8,
+  "end": 8.6,
+  "speaker": "ランティア",
+  "box": "movie",
+  "jp": "なんという執念だ",
+  "en": "What tenacity..."
+ },
+ {
+  "id": "SINE07_03",
+  "start": 8.7,
+  "end": 16.5,
+  "speaker": "女王",
+  "box": "movie",
+  "jp": "私を、魔物との間にできた子供と蔑んできた人間たちに、恨みを晴らすまでは死ねん",
+  "en": "I won't die until I've had revenge on the humans who scorned me as a monster's child!"
+ },
+ {
+  "id": "SINE07_04",
+  "start": 16.6,
+  "end": 20.3,
+  "speaker": "ドカティ",
+  "box": "movie",
+  "jp": "それは違う。王はあなたを思っておりましたぞ",
+  "en": "That's not so. The King cared for you, truly."
+ },
+ {
+  "id": "SINE07_05",
+  "start": 20.4,
+  "end": 24.9,
+  "speaker": "女王",
+  "box": "movie",
+  "jp": "バカな。あの人は最後まで理解してくれなかった",
+  "en": "Nonsense. He never understood me, to the very end."
+ },
+ {
+  "id": "SINE07_06",
+  "start": 25.6,
+  "end": 30.2,
+  "speaker": "ランティア",
+  "box": "movie",
+  "jp": "本当さ。いつも、あなたとどうやって接すればいいのか悩んでおられた",
+  "en": "It's true. He was always agonizing over how to reach you."
+ },
+ {
+  "id": "SINE07_07",
+  "start": 30.5,
+  "end": 32.7,
+  "speaker": "ランティア",
+  "box": "movie",
+  "jp": "不器用なお方だったからな",
+  "en": "He was never one to show his feelings."
+ },
+ {
+  "id": "SINE07_08",
+  "start": 33.9,
+  "end": 37.1,
+  "speaker": "女王",
+  "box": "movie",
+  "jp": "そんな・・・それじゃ、私は何をしてきたというの",
+  "en": "No... Then what have I been doing all this time?"
+ },
+ {
+  "id": "SINE07_09",
+  "start": 37.5,
+  "end": 42.6,
+  "speaker": "女王",
+  "box": "movie",
+  "jp": "魔族の者たちに言われるまま、人を操り、王さえも・・・",
+  "en": "Doing the demons' bidding, controlling people... and even the King..."
+ },
+ {
+  "id": "SINE07_10",
+  "start": 42.7,
+  "end": 47.0,
+  "speaker": "ドカティ",
+  "box": "movie",
+  "jp": "あなた自身、利用されていたのかもしれませんな",
+  "en": "Perhaps you too were only being used, my lady."
+ },
+ {
+  "id": "SINE07_11",
+  "start": 50.3,
+  "end": 53.2,
+  "speaker": "女王",
+  "box": "movie",
+  "jp": "私は間違っていたのか",
+  "en": "Was I wrong...?"
+ },
+ {
+  "id": "SINE07_12",
+  "start": 57.2,
+  "end": 62.6,
+  "speaker": "女王",
+  "box": "movie",
+  "jp": "アーク、行きなさい。フェリオはこの先にいます",
+  "en": "Go, Arc. Ferio is just ahead."
+ },
+ {
+  "id": "SINE07_13",
+  "start": 67.9,
+  "end": 70.6,
+  "speaker": "ランティア",
+  "box": "movie",
+  "jp": "孤独との戦いだったわけか",
+  "en": "So it was loneliness she was fighting."
+ },
+ {
+  "id": "SINE07_14",
+  "start": 71.1,
+  "end": 73.6,
+  "speaker": "アリシア",
+  "box": "movie",
+  "jp": "不幸で悲しい人生ですね",
+  "en": "What a sad, unhappy life."
+ },
+ {
+  "id": "SINE07_15",
+  "start": 73.7,
+  "end": 77.0,
+  "speaker": "アリシア",
+  "box": "movie",
+  "jp": "せめて、彼女の魂が安らかに・・・",
+  "en": "May her soul find peace, at least..."
+ },
+ {
+  "id": "SINE07_16",
+  "start": 84.0,
+  "end": 87.6,
+  "speaker": "アリシア",
+  "box": "movie",
+  "jp": "さあ、行きましょう。フェリオ様が待っています",
+  "en": "Now, let's go. Ferio-sama is waiting for us."
+ },
+ {
+  "id": "SINE07_17",
+  "start": 87.9,
+  "end": 90.2,
+  "speaker": "アーク",
+  "box": "movie",
+  "jp": "フェリオ！",
+  "en": "Ferio!"
+ },
+ {
+  "id": "SINE07_18",
+  "start": 90.4,
+  "end": 93.2,
+  "speaker": "フェリオ",
+  "box": "movie",
+  "jp": "アーク・・・",
+  "en": "Arc..."
+ },
+ {
+  "id": "SINE07_19",
+  "start": 93.3,
+  "end": 100.1,
+  "speaker": "アーク",
+  "box": "movie",
+  "jp": "しっかり！アリシア、フェリオにヒーリングを。ひどく体力が消耗している",
+  "en": "Hold on! Alicia, heal Ferio! She's terribly weak."
+ },
+ {
+  "id": "SINE07_20",
+  "start": 100.3,
+  "end": 102.3,
+  "speaker": "フェリオ",
+  "box": "movie",
+  "jp": "アーク、終わったの？",
+  "en": "Arc, is it over?"
+ },
+ {
+  "id": "SINE07_21",
+  "start": 102.4,
+  "end": 106.0,
+  "speaker": "アーク",
+  "box": "movie",
+  "jp": "わからない。ただ、女王は倒れた。それだけだ",
+  "en": "I don't know. The Queen has fallen, that's all."
+ },
+ {
+  "id": "SINE07_22",
+  "start": 106.1,
+  "end": 107.8,
+  "speaker": "フェリオ",
+  "box": "movie",
+  "jp": "そう、よかった・・・",
+  "en": "I see. Thank goodness..."
+ },
+ {
+  "id": "SINE07_23",
+  "start": 109.5,
+  "end": 112.4,
+  "speaker": "ザヴェル",
+  "box": "movie",
+  "jp": "ようやく、フェルサリアの剣がやってきたか",
+  "en": "At last, the Sword of Felsaria has come."
+ },
+ {
+  "id": "SINE07_24",
+  "start": 112.4,
+  "end": 113.3,
+  "speaker": "アーク",
+  "box": "movie",
+  "jp": "誰だ！",
+  "en": "Who's there!"
+ },
+ {
+  "id": "SINE07_25",
+  "start": 113.6,
+  "end": 118.7,
+  "speaker": "ザヴェル",
+  "box": "movie",
+  "jp": "ここまで来てくれれば、剣は自らの手によって取り返す",
+  "en": "Now that it is here, I shall take it back with my own hands."
+ },
+ {
+  "id": "SINE07_26",
+  "start": 119.1,
+  "end": 122.4,
+  "speaker": "ウィル",
+  "box": "movie",
+  "jp": "しまった！ここは魔界との接点になっているようです",
+  "en": "Oh no! This place seems linked to the Demon World!"
+ },
+ {
+  "id": "SINE07_27",
+  "start": 122.5,
+  "end": 126.7,
+  "speaker": "アリシア",
+  "box": "movie",
+  "jp": "大変！このままだと、みんな魔界に引き込まれるわ！",
+  "en": "This is terrible! We'll all be dragged into the Demon World!"
+ },
+ {
+  "id": "SINE07_28",
+  "start": 127.2,
+  "end": 128.6,
+  "speaker": "ザヴェル",
+  "box": "movie",
+  "jp": "もう遅い",
+  "en": "Too late."
+ },
+ {
+  "id": "SINE08_01",
+  "start": 1.8,
+  "end": 3.4,
+  "speaker": "ザヴェル",
+  "box": "movie",
+  "jp": "人間ごときに・・・！",
+  "en": "By mere humans...!"
+ },
+ {
+  "id": "SINE08_02",
+  "start": 3.5,
+  "end": 5.1,
+  "speaker": "ランティア",
+  "box": "movie",
+  "jp": "アーク、とどめを！",
+  "en": "Arc, finish him!"
+ },
+ {
+  "id": "SINE08_03",
+  "start": 5.2,
+  "end": 6.4,
+  "speaker": "アーク",
+  "box": "movie",
+  "jp": "はい！",
+  "en": "Yes!"
+ },
+ {
+  "id": "SINE09_01",
+  "start": 6.0,
+  "end": 7.8,
+  "speaker": "エレノア",
+  "box": "movie",
+  "jp": "お兄様、まだ生きてるわ！",
+  "en": "Brother, it's still alive!"
+ },
+ {
+  "id": "SINE09_02",
+  "start": 7.9,
+  "end": 9.2,
+  "speaker": "カイ",
+  "box": "movie",
+  "jp": "よーし、俺がとどめを！",
+  "en": "Right! I'll finish it!"
+ },
+ {
+  "id": "SINE09_03",
+  "start": 9.2,
+  "end": 10.2,
+  "speaker": "ライア",
+  "box": "movie",
+  "jp": "待って！",
+  "en": "Wait!"
+ },
+ {
+  "id": "SINE09_04",
+  "start": 11.9,
+  "end": 14.2,
+  "speaker": "ライア",
+  "box": "movie",
+  "jp": "あのペンダント、まさか・・・",
+  "en": "That pendant... It couldn't be..."
+ },
+ {
+  "id": "SINE09_05",
+  "start": 15.9,
+  "end": 17.5,
+  "speaker": "ライア",
+  "box": "movie",
+  "jp": "ウォルター？",
+  "en": "Walter?"
+ },
+ {
+  "id": "SINE09_06",
+  "start": 18.1,
+  "end": 20.4,
+  "speaker": "ウォルター",
+  "box": "movie",
+  "jp": "誰だ、私を呼ぶのは",
+  "en": "Who is it? Who calls my name?"
+ },
+ {
+  "id": "SINE09_07",
+  "start": 20.5,
+  "end": 22.8,
+  "speaker": "ライア",
+  "box": "movie",
+  "jp": "私よ、ライアよ",
+  "en": "It's me. It's Raia."
+ },
+ {
+  "id": "SINE09_08",
+  "start": 23.3,
+  "end": 26.0,
+  "speaker": "ウォルター",
+  "box": "movie",
+  "jp": "ライア・・・ライアなのか",
+  "en": "Raia... Is it really you, Raia?"
+ },
+ {
+  "id": "SINE09_09",
+  "start": 26.1,
+  "end": 29.5,
+  "speaker": "ライア",
+  "box": "movie",
+  "jp": "そんな、ひどすぎる。誰がこんなことを",
+  "en": "No, this is too cruel. Who could do such a thing?"
+ },
+ {
+  "id": "SINE09_10",
+  "start": 29.6,
+  "end": 35.7,
+  "speaker": "ウォルター",
+  "box": "movie",
+  "jp": "この奥に住む死神だ。恐ろしい・・・とても恐ろしい",
+  "en": "The god of death who lives within. He is terrible... so terrible."
+ },
+ {
+  "id": "SINE09_11",
+  "start": 36.1,
+  "end": 39.4,
+  "speaker": "ウォルター",
+  "box": "movie",
+  "jp": "奴は、すべての人を殺した",
+  "en": "He killed every last person here."
+ },
+ {
+  "id": "SINE09_12",
+  "start": 39.5,
+  "end": 41.5,
+  "speaker": "アーク",
+  "box": "movie",
+  "jp": "そいつを倒しても、元に戻らないのか？",
+  "en": "Won't beating him undo this?"
+ },
+ {
+  "id": "SINE09_13",
+  "start": 41.6,
+  "end": 45.6,
+  "speaker": "フェリオ",
+  "box": "movie",
+  "jp": "無理です。すでに肉体は滅んでいます",
+  "en": "I'm afraid not. His body has already perished."
+ },
+ {
+  "id": "SINE09_14",
+  "start": 48.3,
+  "end": 51.6,
+  "speaker": "ウォルター",
+  "box": "movie",
+  "jp": "ライア、頼みがある",
+  "en": "Raia, there's something I must ask of you."
+ },
+ {
+  "id": "SINE09_15",
+  "start": 51.7,
+  "end": 53.4,
+  "speaker": "ライア",
+  "box": "movie",
+  "jp": "何、ウォルター？",
+  "en": "What is it, Walter?"
+ },
+ {
+  "id": "SINE09_16",
+  "start": 53.5,
+  "end": 58.6,
+  "speaker": "ウォルター",
+  "box": "movie",
+  "jp": "俺を殺してくれ。ここは暗くて、寒いんだ",
+  "en": "Kill me, Raia. It's so dark in here, and so cold."
+ },
+ {
+  "id": "SINE09_17",
+  "start": 63.0,
+  "end": 67.0,
+  "speaker": "ライア",
+  "box": "movie",
+  "jp": "・・・分かったわ。フェリオさん、お願いします",
+  "en": "...I understand. Ferio-san, if you would, please."
+ },
+ {
+  "id": "SINE09_18",
+  "start": 68.7,
+  "end": 71.6,
+  "speaker": "フェリオ",
+  "box": "movie",
+  "jp": "はい。皆さん、手を合わせてください",
+  "en": "Yes. Everyone, please join me in prayer."
+ },
+ {
+  "id": "SINE09_19",
+  "start": 93.7,
+  "end": 96.3,
+  "speaker": "ライア",
+  "box": "movie",
+  "jp": "これから、この城に入るんですね",
+  "en": "You're going into this castle now?"
+ },
+ {
+  "id": "SINE09_20",
+  "start": 98.1,
+  "end": 99.6,
+  "speaker": "ライア",
+  "box": "movie",
+  "jp": "連れて行ってください",
+  "en": "Please take me along."
+ },
+ {
+  "id": "SINE09_21",
+  "start": 99.6,
+  "end": 100.3,
+  "speaker": "アーク",
+  "box": "movie",
+  "jp": "ですが・・・",
+  "en": "But..."
+ },
+ {
+  "id": "SINE09_22",
+  "start": 100.3,
+  "end": 101.8,
+  "speaker": "ライア",
+  "box": "movie",
+  "jp": "仇を討ちたいんです",
+  "en": "I want to avenge him."
+ },
+ {
+  "id": "SINE09_23",
+  "start": 102.3,
+  "end": 106.0,
+  "speaker": "フェリオ",
+  "box": "movie",
+  "jp": "ウォルターさんは、そんなことを望まないと思いますよ",
+  "en": "I don't think Walter-san would want that."
+ },
+ {
+  "id": "SINE09_24",
+  "start": 106.3,
+  "end": 110.8,
+  "speaker": "ライア",
+  "box": "movie",
+  "jp": "そうかもしれません。でも、これは私のけじめの問題です",
+  "en": "Perhaps not. But this is something I have to settle for myself."
+ },
+ {
+  "id": "SINE09_25",
+  "start": 110.8,
+  "end": 114.3,
+  "speaker": "ライア",
+  "box": "movie",
+  "jp": "今ここで戦わないと、一生後悔します",
+  "en": "If I don't fight here, I'll regret it all my life."
+ },
+ {
+  "id": "SINE09_26",
+  "start": 114.4,
+  "end": 117.4,
+  "speaker": "フェリオ",
+  "box": "movie",
+  "jp": "そうですか。止めても無駄なようですね",
+  "en": "I see. There's no stopping you, then."
+ },
+ {
+  "id": "SINE09_27",
+  "start": 117.7,
+  "end": 118.6,
+  "speaker": "ライア",
+  "box": "movie",
+  "jp": "お願いします",
+  "en": "I beg you."
+ },
+ {
+  "id": "SINE09_28",
+  "start": 118.8,
+  "end": 123.2,
+  "speaker": "アーク",
+  "box": "movie",
+  "jp": "わかりました。でも、無理はしないでください。約束ですよ",
+  "en": "All right. But please don't push yourself. Promise me."
+ },
+ {
+  "id": "SINE09_29",
+  "start": 123.3,
+  "end": 124.4,
+  "speaker": "ライア",
+  "box": "movie",
+  "jp": "はい",
+  "en": "I promise."
+ },
+ {
+  "id": "SINE10_01",
+  "start": 8.0,
+  "end": 11.9,
+  "speaker": "イマイラ",
+  "box": "movie",
+  "jp": "どうしてお前たちは死に急ぐ？",
+  "en": "Why are you all in such a hurry to die?"
+ },
+ {
+  "id": "SINE10_02",
+  "start": 12.1,
+  "end": 14.4,
+  "speaker": "イマイラ",
+  "box": "movie",
+  "jp": "誰に頼まれたわけでもあるまいが",
+  "en": "It's not as if anyone asked you to."
+ },
+ {
+  "id": "SINE10_03",
+  "start": 14.5,
+  "end": 19.0,
+  "speaker": "アーク",
+  "box": "movie",
+  "jp": "そんなことは問題じゃない！みんなを苦しめるお前が許せないだけだ！",
+  "en": "That doesn't matter! You make everyone suffer, and I just can't let that go!"
+ },
+ {
+  "id": "SINE10_04",
+  "start": 19.1,
+  "end": 25.3,
+  "speaker": "イマイラ",
+  "box": "movie",
+  "jp": "そうか。では、お前を殺し、聖剣の力を含んだ魂を飲んで・・・",
+  "en": "I see. Then I shall kill you, drink your soul with the Holy Sword's power in it..."
+ },
+ {
+  "id": "SINE10_05",
+  "start": 25.5,
+  "end": 28.8,
+  "speaker": "イマイラ",
+  "box": "movie",
+  "jp": "お前たちの世界を支配してやろう",
+  "en": "...and rule over that world of yours."
+ },
+ {
+  "id": "SINE10_06",
+  "start": 29.4,
+  "end": 31.1,
+  "speaker": "アーク",
+  "box": "movie",
+  "jp": "そんなことは、させるもんか！",
+  "en": "I'll never let you do that!"
+ },
+ {
+  "id": "SINE10_07",
+  "start": 31.4,
+  "end": 38.7,
+  "speaker": "イマイラ",
+  "box": "movie",
+  "jp": "安心しろ。人間どもが苦しむ姿を、お前は見ないで済む。何しろ、死んでいるのだからな",
+  "en": "Rest easy. You won't have to watch the humans suffer. You will be dead, after all."
+ },
+ {
+  "id": "SINE10_08",
+  "start": 39.0,
+  "end": 41.2,
+  "speaker": "アーク",
+  "box": "movie",
+  "jp": "最後までどうなるか分からないぞ",
+  "en": "Nothing's decided until the very end."
+ },
+ {
+  "id": "SINE10_09",
+  "start": 41.6,
+  "end": 43.2,
+  "speaker": "アーク",
+  "box": "movie",
+  "jp": "いざ、勝負だ！",
+  "en": "Now, fight me!"
+ },
+ {
+  "id": "SINE11_01",
+  "start": 2.1,
+  "end": 3.6,
+  "speaker": "アリーナ",
+  "box": "movie",
+  "jp": "やったわね！",
+  "en": "We did it!"
+ },
+ {
+  "id": "SINE11_02",
+  "start": 4.5,
+  "end": 8.5,
+  "speaker": "イマイラ",
+  "box": "movie",
+  "jp": "うう・・・いまいましい奴らめ",
+  "en": "Ugh... Accursed wretches..."
+ },
+ {
+  "id": "SINE11_03",
+  "start": 8.7,
+  "end": 12.1,
+  "speaker": "イマイラ",
+  "box": "movie",
+  "jp": "これで、再生にまたしばらく時間がいる",
+  "en": "Now it will be some time before I can regenerate."
+ },
+ {
+  "id": "SINE11_04",
+  "start": 12.3,
+  "end": 14.7,
+  "speaker": "ドカティ",
+  "box": "movie",
+  "jp": "復活したら、また斬ってやるまでじゃ",
+  "en": "Bah! We'll just cut you down again!"
+ },
+ {
+  "id": "SINE11_05",
+  "start": 15.4,
+  "end": 21.4,
+  "speaker": "イマイラ",
+  "box": "movie",
+  "jp": "それはどうかな。我とて魔族の王。次はわからんぞ",
+  "en": "I wonder. I am the king of the demons. Next time, it may end differently."
+ },
+ {
+  "id": "SINE11_06",
+  "start": 21.4,
+  "end": 26.4,
+  "speaker": "アーク",
+  "box": "movie",
+  "jp": "絶対に負けるもんか！僕にはこんなに仲間がいてくれるんだ",
+  "en": "We'll never lose! Not when I have all these friends beside me!"
+ },
+ {
+  "id": "SINE11_07",
+  "start": 26.6,
+  "end": 31.3,
+  "speaker": "イマイラ",
+  "box": "movie",
+  "jp": "また会おう。終わりは始まりでしかない",
+  "en": "We shall meet again. The end is only a beginning."
+ },
+ {
+  "id": "SINE11_08",
+  "start": 31.4,
+  "end": 35.1,
+  "speaker": "アーク",
+  "box": "movie",
+  "jp": "お前を二度と復活させはしない。この名にかけて",
+  "en": "I'll never let you rise again. I swear it on my name."
+ },
+ {
+  "id": "SINE11_09",
+  "start": 42.1,
+  "end": 46.1,
+  "speaker": "エレノア",
+  "box": "movie",
+  "jp": "いけない、空間が壊れかけている。すぐに逃げるのよ！",
+  "en": "Oh, no, this space is breaking apart. We have to get out, now!"
+ },
+ {
+  "id": "SINE11_10",
+  "start": 46.7,
+  "end": 49.1,
+  "speaker": "ルシーダ",
+  "box": "movie",
+  "jp": "どこに？逃げ場所なんてないわよ",
+  "en": "Get out where? There's nowhere to run."
+ },
+ {
+  "id": "SINE11_11",
+  "start": 49.2,
+  "end": 50.9,
+  "speaker": "ゴダール",
+  "box": "movie",
+  "jp": "どうにもならん",
+  "en": "There's nothing to be done!"
+ },
+ {
+  "id": "SINE11_12",
+  "start": 51.0,
+  "end": 57.0,
+  "speaker": "アーク",
+  "box": "movie",
+  "jp": "僕のそばに寄って。フェルサリアの剣が導いてくれる",
+  "en": "Come close to me. The Sword of Felsaria will guide us."
+ },
+ {
+  "id": "SINE11_13",
+  "start": 57.0,
+  "end": 58.7,
+  "speaker": "フェリオ",
+  "box": "movie",
+  "jp": "私も力を貸します",
+  "en": "I'll lend you my power too."
+ },
+ {
+  "id": "SINE11_14",
+  "start": 58.7,
+  "end": 60.7,
+  "speaker": "アリーナ",
+  "box": "movie",
+  "jp": "何でもいいから、早くしてよ",
+  "en": "I don't care how, just hurry up!"
+ },
+ {
+  "id": "SINE11_15",
+  "start": 64.1,
+  "end": 67.0,
+  "speaker": "アーク",
+  "box": "movie",
+  "jp": "行くよ。みんな、掴まってね",
+  "en": "Here we go. Hold on tight, everyone."
+ },
+ {
+  "id": "SINE11_16",
+  "start": 112.5,
+  "end": 117.1,
+  "speaker": "モハド",
+  "box": "movie",
+  "jp": "王国のために生き、勤めを全うすることを誓うか",
+  "en": "Do you swear to live for the kingdom and fulfill your duty?"
+ },
+ {
+  "id": "SINE11_17",
+  "start": 117.4,
+  "end": 118.2,
+  "speaker": "アーク",
+  "box": "movie",
+  "jp": "はい",
+  "en": "I do."
+ },
+ {
+  "id": "SINE11_18",
+  "start": 118.3,
+  "end": 120.8,
+  "speaker": "アリーナ",
+  "box": "movie",
+  "jp": "アーク、かっこいいわね",
+  "en": "Arc looks so handsome!"
+ },
+ {
+  "id": "SINE11_19",
+  "start": 121.2,
+  "end": 123.6,
+  "speaker": "ミリア",
+  "box": "movie",
+  "jp": "あなた、フェリオを敵に回す気？",
+  "en": "Ooh, do you want Ferio for an enemy?"
+ },
+ {
+  "id": "SINE11_20",
+  "start": 123.7,
+  "end": 126.2,
+  "speaker": "アリーナ",
+  "box": "movie",
+  "jp": "あたしは感想を言っただけでしょ？",
+  "en": "I was only saying what I think!"
+ },
+ {
+  "id": "SINE11_21",
+  "start": 126.4,
+  "end": 128.6,
+  "speaker": "パミラ",
+  "box": "movie",
+  "jp": "もう、静かに見れないんですか？",
+  "en": "Do be quiet and watch, if you please!"
+ },
+ {
+  "id": "SINE11_22",
+  "start": 130.6,
+  "end": 135.5,
+  "speaker": "ドカティ",
+  "box": "movie",
+  "jp": "アークも、立派になって・・・。おう、最近涙もろくていけない",
+  "en": "What a fine man Arc's become... Bah, I tear up so easily these days."
+ },
+ {
+  "id": "SINE11_23",
+  "start": 135.6,
+  "end": 138.7,
+  "speaker": "ゴダール",
+  "box": "movie",
+  "jp": "アーク殿、よかったですな",
+  "en": "I'm so happy for you, Arc-dono, indeed I am!"
+ },
+ {
+  "id": "SINE11_24",
+  "start": 141.0,
+  "end": 145.2,
+  "speaker": "ランティア",
+  "box": "movie",
+  "jp": "成長したな。旅がお前を強くしてくれたようだ",
+  "en": "You've grown. The journey has made you strong, it seems."
+ },
+ {
+  "id": "SINE11_25",
+  "start": 145.8,
+  "end": 148.1,
+  "speaker": "ランティア",
+  "box": "movie",
+  "jp": "王にふさわしいぞ、アーク",
+  "en": "You're worthy to be king, Arc."
+ },
+ {
+  "id": "SINE11_26",
+  "start": 148.4,
+  "end": 151.7,
+  "speaker": "ルシーダ",
+  "box": "movie",
+  "jp": "あのアークが王様ね。ピンとこないわ",
+  "en": "Our little Arc, a king. My, it doesn't seem real."
+ },
+ {
+  "id": "SINE11_27",
+  "start": 151.8,
+  "end": 155.4,
+  "speaker": "リーサ",
+  "box": "movie",
+  "jp": "ルシーダ様だって、エルフの王様じゃありませんか",
+  "en": "Well, Lucida-sama, they made you king of the Elves, didn't they?"
+ },
+ {
+  "id": "SINE11_28",
+  "start": 155.5,
+  "end": 157.6,
+  "speaker": "ルシーダ",
+  "box": "movie",
+  "jp": "ちょっと、何が言いたいのよ",
+  "en": "Now, just what do you mean by that?"
+ },
+ {
+  "id": "SINE11_29",
+  "start": 158.3,
+  "end": 163.0,
+  "speaker": "イワン",
+  "box": "movie",
+  "jp": "こんな席に招待していただけるなんて、このイワン、一生の誇り・・・",
+  "en": "To be invited to an occasion like this! It's the proudest day of ol' Ivan's life..."
+ },
+ {
+  "id": "SINE11_30",
+  "start": 163.0,
+  "end": 164.7,
+  "speaker": "カイ",
+  "box": "movie",
+  "jp": "イワンさん、うるさい",
+  "en": "Ivan-san, you're too loud."
+ },
+ {
+  "id": "SINE11_31",
+  "start": 165.3,
+  "end": 166.4,
+  "speaker": "ウィル",
+  "box": "movie",
+  "jp": "どうですか？",
+  "en": "How do you feel?"
+ },
+ {
+  "id": "SINE11_32",
+  "start": 166.4,
+  "end": 169.3,
+  "speaker": "ディーノ",
+  "box": "movie",
+  "jp": "幼なじみが王になる気持ちは複雑さ",
+  "en": "Mixed feelings. My childhood friend, a king."
+ },
+ {
+  "id": "SINE11_33",
+  "start": 169.5,
+  "end": 172.9,
+  "speaker": "ディーノ",
+  "box": "movie",
+  "jp": "でもあいつは、王になっても、あのままだと思うけど",
+  "en": "But king or not, I bet he'll stay just the way he is."
+ },
+ {
+  "id": "SINE11_34",
+  "start": 172.9,
+  "end": 177.2,
+  "speaker": "ウィル",
+  "box": "movie",
+  "jp": "かもしれません。ああいうお方だから、一緒に戦えたのですし",
+  "en": "Perhaps. He's the sort of person one gladly fights beside."
+ },
+ {
+  "id": "SINE11_35",
+  "start": 177.5,
+  "end": 180.6,
+  "speaker": "メル",
+  "box": "movie",
+  "jp": "もうちょっとね。なんかドキドキしちゃう",
+  "en": "Almost time nooow. Ooh, my heart's poundiiing."
+ },
+ {
+  "id": "SINE11_36",
+  "start": 180.6,
+  "end": 182.9,
+  "speaker": "モハド",
+  "box": "movie",
+  "jp": "それでは、王冠を授ける",
+  "en": "And now, I bestow the crown."
+ },
+ {
+  "id": "SINE11_37",
+  "start": 182.9,
+  "end": 183.8,
+  "speaker": "アーク",
+  "box": "movie",
+  "jp": "はい",
+  "en": "Yes."
+ },
+ {
+  "id": "SINE11_38",
+  "start": 205.7,
+  "end": 211.4,
+  "speaker": "モハド",
+  "box": "movie",
+  "jp": "ご立派ですぞ、アーク王。亡き父上も喜んでおられましょう",
+  "en": "You are magnificent, King Arc. Your late father must be rejoicing as well."
+ },
+ {
+  "id": "SINE11_39",
+  "start": 212.2,
+  "end": 215.6,
+  "speaker": "アーク",
+  "box": "movie",
+  "jp": "この瞬間、僕はフェルサリアの王になった",
+  "en": "As of this moment, I am the king of Felsaria."
+ },
+ {
+  "id": "SINE11_40",
+  "start": 216.0,
+  "end": 219.6,
+  "speaker": "アーク",
+  "box": "movie",
+  "jp": "でも、これも、多くの仲間がいたから成し得たことだ",
+  "en": "But I could only do it because I had so many friends."
+ },
+ {
+  "id": "SINE11_41",
+  "start": 220.0,
+  "end": 224.0,
+  "speaker": "アーク",
+  "box": "movie",
+  "jp": "僕はまだ未熟だ。だから、これからも助けてほしい",
+  "en": "I still have a lot to learn. So please, keep on helping me."
+ },
+ {
+  "id": "SINE11_42",
+  "start": 224.2,
+  "end": 227.6,
+  "speaker": "アーク",
+  "box": "movie",
+  "jp": "これは命令ではなく、アークとしてのお願いだ",
+  "en": "That's not an order. It's a request, from Arc."
+ },
+ {
+  "id": "SINE11_43",
+  "start": 227.8,
+  "end": 233.0,
+  "speaker": "アーク",
+  "box": "movie",
+  "jp": "苦しい戦いの中で得た大切な仲間だけは、僕は失いたくない",
+  "en": "Whatever else I lose, I never want to lose the dear friends I made in those hard battles."
+ },
+ {
+  "id": "SINE11_44",
+  "start": 241.1,
+  "end": 242.2,
+  "speaker": "ランティア",
+  "box": "movie",
+  "jp": "陛下",
+  "en": "Your Majesty."
+ },
+ {
+  "id": "SINE11_45",
+  "start": 242.3,
+  "end": 244.4,
+  "speaker": "アーク",
+  "box": "movie",
+  "jp": "な、なんだい、突然",
+  "en": "Wh-what is it, all of a sudden?"
+ },
+ {
+  "id": "SINE11_46",
+  "start": 244.4,
+  "end": 246.3,
+  "speaker": "ランティア",
+  "box": "movie",
+  "jp": "もっと大切な人がいるでしょ",
+  "en": "Isn't there someone dearer still?"
+ },
+ {
+  "id": "SINE11_47",
+  "start": 246.3,
+  "end": 247.4,
+  "speaker": "アーク",
+  "box": "movie",
+  "jp": "え？",
+  "en": "Huh?"
+ },
+ {
+  "id": "SINE11_48",
+  "start": 248.6,
+  "end": 252.7,
+  "speaker": "フェリオ",
+  "box": "movie",
+  "jp": "あ、いけません！今日は戴冠式が終わるまで、神に祈りを・・・あの、アーク！",
+  "en": "Oh, we mustn't! I must pray until the coronation ends... Um, Arc!"
+ },
+ {
+  "id": "SINE11_49",
+  "start": 253.7,
+  "end": 257.7,
+  "speaker": "アリーナ",
+  "box": "movie",
+  "jp": "堅いこと言いっこなし！そうよ、アークの晴れの舞台なんだから！",
+  "en": "Oh, don't be so stuffy! Come on, it's Arc's big day!"
+ },
+ {
+  "id": "SINE11_50",
+  "start": 257.8,
+  "end": 259.2,
+  "speaker": "フェリオ",
+  "box": "movie",
+  "jp": "いけませんったら！",
+  "en": "I said we mustn't!"
+ },
+ {
+  "id": "SINE11_51",
+  "start": 260.5,
+  "end": 261.8,
+  "speaker": "アーク",
+  "box": "movie",
+  "jp": "フェリオ！",
+  "en": "Ferio!"
+ },
+ {
+  "id": "SINE11_52",
+  "start": 262.7,
+  "end": 266.0,
+  "speaker": "ゴダール",
+  "box": "movie",
+  "jp": "これはいい！ついでに結婚式でも行いましょうか！",
+  "en": "Splendid! Shall we hold the wedding while we're at it?"
+ },
+ {
+  "id": "SINE11_53",
+  "start": 266.2,
+  "end": 268.2,
+  "speaker": "フェリオ",
+  "box": "movie",
+  "jp": "そんな！それじゃ戴冠式が！",
+  "en": "What!? But the coronation!"
+ },
+ {
+  "id": "SINE11_54",
+  "start": 268.2,
+  "end": 273.6,
+  "speaker": "ウィル",
+  "box": "movie",
+  "jp": "それはいいですね！何しろ陛下は奥手ですから、式もいつになることやら",
+  "en": "A fine idea! His Majesty is so shy, who knows when we'd ever see a wedding otherwise?"
+ },
+ {
+  "id": "SINE11_55",
+  "start": 275.4,
+  "end": 277.6,
+  "speaker": "イワン",
+  "box": "movie",
+  "jp": "よっ！お似合いですよ！",
+  "en": "Woo-hoo! Ya look great together!"
+ },
+ {
+  "id": "SINE11_56",
+  "start": 279.0,
+  "end": 283.1,
+  "speaker": "アリーナ",
+  "box": "movie",
+  "jp": "ほら、グズグズしないで！結婚式の準備を始めるわよ！",
+  "en": "Come on, no dawdling! Let's start getting the wedding ready!"
+ },
+ {
+  "id": "SINE11_57",
+  "start": 290.6,
+  "end": 292.3,
+  "speaker": "アーク",
+  "box": "movie",
+  "jp": "やられちゃったな",
+  "en": "They got us, didn't they?"
+ },
+ {
+  "id": "SINE11_58",
+  "start": 292.4,
+  "end": 294.2,
+  "speaker": "アーク",
+  "box": "movie",
+  "jp": "でもさ、フェリオ",
+  "en": "But you know, Ferio..."
+ },
+ {
+  "id": "SINE11_59",
+  "start": 294.2,
+  "end": 295.2,
+  "speaker": "フェリオ",
+  "box": "movie",
+  "jp": "何です？",
+  "en": "What is it?"
+ },
+ {
+  "id": "SINE11_60",
+  "start": 295.4,
+  "end": 298.6,
+  "speaker": "アーク",
+  "box": "movie",
+  "jp": "僕でいいかい？頼りないかもしれないけどさ",
+  "en": "Am I good enough for you? I may not be very dependable."
+ },
+ {
+  "id": "SINE11_61",
+  "start": 298.7,
+  "end": 303.8,
+  "speaker": "フェリオ",
+  "box": "movie",
+  "jp": "いいえ。あなたは立派な王です。私にはもったいないくらいの",
+  "en": "Don't say that. You're a fine king. More than I deserve."
+ },
+ {
+  "id": "SINE11_62",
+  "start": 304.3,
+  "end": 306.2,
+  "speaker": "アーク",
+  "box": "movie",
+  "jp": "それじゃ、いいのかい？",
+  "en": "Then you'll have me?"
+ },
+ {
+  "id": "SINE11_63",
+  "start": 306.2,
+  "end": 307.6,
+  "speaker": "フェリオ",
+  "box": "movie",
+  "jp": "はい",
+  "en": "Yes."
+ }
+]

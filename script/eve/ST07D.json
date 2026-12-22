@@ -4,48 +4,48 @@
   "speaker": "ミリア",
   "box": "event_lower",
   "jp": "「なんだ弱いんじゃない」",
-  "en": ""
+  "en": "Aw, she's just a weakling!"
  },
  {
   "id": "ST07D_02",
   "speaker": "リーサ",
   "box": "event_lower",
   "jp": "「いえ・・・[k50]サッキュバスがこんなに弱いはずはありません」",
-  "en": ""
+  "en": "No... [k50]A Succubus should never be this weak."
  },
  {
   "id": "ST07D_03",
   "speaker": "サッキュバス",
   "box": "event_upper",
   "jp": "「ウフフ★[k70]おりこうさんがいるようね。[k90][c]アナタたちが倒したのはアタシの影よン」",
-  "en": ""
+  "en": "Hee hee★ [k70]I see we have a clever one.[k90][c]All you beat was my shadow, mmm."
  },
  {
   "id": "ST07D_04",
   "speaker": "ルシーダ",
   "box": "event_lower",
   "jp": "「！」",
-  "en": ""
+  "en": "!"
  },
  {
   "id": "ST07D_05",
   "speaker": "ルシーダ",
   "box": "event_lower",
   "jp": "「あなたはどこにいるの？[k60]隠れてないで出てらっしゃい！」",
-  "en": ""
+  "en": "Then where are you? [k60]Stop hiding and show yourself!"
  },
  {
   "id": "ST07D_06",
   "speaker": "サッキュバス",
   "box": "event_upper",
   "jp": "「さぁーね。[k50]探してごらんなさいよン。[k90][c]辿り着けたらアタシがイイコトしてあげるから★[k90][c]待ってるわよン・・・ウフフ」",
-  "en": ""
+  "en": "Who knooows? [k50]Come and look for me.[k90][c]If you make it here, I'll do something niiice for you★[k90][c]I'll be waiting... Hee hee."
  },
  {
   "id": "ST07D_07",
   "speaker": "アリーナ",
   "box": "event_upper",
   "jp": "「やぁなオンナぁ！！」",
-  "en": ""
+  "en": "Ugh, what a nasty womaaan!!"
  }
 ]

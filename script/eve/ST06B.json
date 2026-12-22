@@ -4,272 +4,272 @@
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「あの・・・」",
-  "en": ""
+  "en": "Excuse me..."
  },
  {
   "id": "ST06B_02",
   "speaker": "アリーナ",
   "box": "event_upper",
   "jp": "「来たわね魔物！！[k40]えいえいっ！！」",
-  "en": ""
+  "en": "There you are, monsters!! [k40]Take that! And that!!"
  },
  {
   "id": "ST06B_03",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「そうじゃなくて・・・」",
-  "en": ""
+  "en": "No, that's not..."
  },
  {
   "id": "ST06B_04",
   "speaker": "アリーナ",
   "box": "event_upper",
   "jp": "「こっから先は一歩も通さないわよ！！」",
-  "en": ""
+  "en": "You're not getting one step past me!!"
  },
  {
   "id": "ST06B_05",
   "speaker": "アリシア",
   "box": "event_upper",
   "jp": "「きゃーぁ！」",
-  "en": ""
+  "en": "Eeeek!"
  },
  {
   "id": "ST06B_06",
   "speaker": "アリーナ",
   "box": "event_upper",
   "jp": "「ホホホ！！[k60]思い知って？ここを通りたければ命がけでいらっしゃい！！」",
-  "en": ""
+  "en": "Ohoho!! [k60]Had enough? If you want to get by, come ready to die!!"
  },
  {
   "id": "ST06B_07",
   "speaker": "ルシーダ",
   "box": "event_upper",
   "jp": "「あーあ、[k50][c]パニックにおちいって敵と味方の区別がついていないようね、[k70]あの子」",
-  "en": ""
+  "en": "Oh, dear. [k50][c]She's in such a panic, she can't tell friend from foe, [k70]that girl."
  },
  {
   "id": "ST06B_08",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「まったく・・・」",
-  "en": ""
+  "en": "Good grief..."
  },
  {
   "id": "ST06B_09",
   "speaker": "ルシーダ",
   "box": "event_upper",
   "jp": "「あれで、リーダーなんだから。[k60]セイレーン族は人がいないのかしらねぇ」",
-  "en": ""
+  "en": "And that is their leader. [k60]Have the Sirens really no one better, I wonder?"
  },
  {
   "id": "ST06B_10",
   "speaker": "アリシア",
   "box": "event_upper",
   "jp": "「リーダー！？今の人が！？」",
-  "en": ""
+  "en": "Leader!? That girl!?"
  },
  {
   "id": "ST06B_11",
   "speaker": "ルシーダ",
   "box": "event_upper",
   "jp": "「そう。[k30]わたしの記憶が正しければ、彼女がセイレーン族、[k70][c]いえ、翼を持つ種族の長、アリーナのはずよ」",
-  "en": ""
+  "en": "Yes. [k30]If memory serves, that is the chief of the Sirens,[k70][c]or rather, of all the winged peoples: Alina."
  },
  {
   "id": "ST06B_12",
   "speaker": "ランティア",
   "box": "event_upper",
   "jp": "「じゃ、どうして攻撃して来るんですか！？」",
-  "en": ""
+  "en": "Then why is she attacking us!?"
  },
  {
   "id": "ST06B_13",
   "speaker": "ルシーダ",
   "box": "event_upper",
   "jp": "「混乱してるんでしょうね・・・。[k60][c]ここも争いとは無縁の、[k30]平和な島だったから」",
-  "en": ""
+  "en": "She must be confused...[k60][c]This was a peaceful island too, [k30]with no strife at all."
  },
  {
   "id": "ST06B_14",
   "speaker": "ディーノ",
   "box": "event_upper",
   "jp": "「あの人と話がつかないと、[k40]どうにもならないな」",
-  "en": ""
+  "en": "If we can't get through to her, [k40]we're stuck."
  },
  {
   "id": "ST06B_15",
   "speaker": "ミリア",
   "box": "event_upper",
   "jp": "「ルー、ルルンルー。[k50]いいものたーっくさん手に入れちゃったぁ。[k110][c]さぁ、[k30]はやく帰ろう」",
-  "en": ""
+  "en": "La, la-la-laaa. [k50]I got looots of nice things![k110][c]Now, [k30]time to hurry home."
  },
  {
   "id": "ST06B_16",
   "speaker": "ディーノ",
   "box": "event_lower",
   "jp": "「え・・・」",
-  "en": ""
+  "en": "Huh..."
  },
  {
   "id": "ST06B_17",
   "speaker": "ゴダール",
   "box": "event_upper",
   "jp": "「あ・・・」",
-  "en": ""
+  "en": "Ah..."
  },
  {
   "id": "ST06B_18",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「あの、ちょっと！[k50]その、飛んでる人！」",
-  "en": ""
+  "en": "Um, excuse me! [k50]You there, the one flying!"
  },
  {
   "id": "ST06B_19",
   "speaker": "ミリア",
   "box": "event_upper",
   "jp": "「ルンル、ルンル、る～・・・[k60]",
-  "en": ""
+  "en": "La-la, la-la, laaa...[k60]"
  },
  {
   "id": "ST06B_20",
   "speaker": "ミリア",
   "box": "event_upper",
   "jp": "あら、[k30]だれか呼んだ？」",
-  "en": ""
+  "en": "Oh? [k30]Did someone call?"
  },
  {
   "id": "ST06B_21",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「呼びました、呼びました！[k60]ここです！」",
-  "en": ""
+  "en": "I did, I did! [k60]Down here!"
  },
  {
   "id": "ST06B_22",
   "speaker": "ミリア",
   "box": "event_upper",
   "jp": "「あら、[k30]かわいいコね。[k50]なにか用？」",
-  "en": ""
+  "en": "Oh, [k30]what a cute boy. [k50]Need something?"
  },
  {
   "id": "ST06B_23",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「セイレーンのリーダーとお話したいんですけど、[k50][c]どうしたらいいんですか！？」",
-  "en": ""
+  "en": "We'd like to talk to the leader of the Sirens.[k50][c]How can we do that!?"
  },
  {
   "id": "ST06B_24",
   "speaker": "ミリア",
   "box": "event_upper",
   "jp": "「アリーナと？・・・[k60]そうねぇ・・・。[k60]スグそこにいるんだから、[k70][c]あのコの大スキなキャンディーでも持って行けばいいんじゃない？」",
-  "en": ""
+  "en": "To Alina?... [k60]Let's seee... [k60]She's right over there,[k70][c]so why not just take her some of that candy she looooves?"
  },
  {
   "id": "ST06B_25",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「え、[k50]あ、[k30]",
-  "en": ""
+  "en": "Huh? [k50]Ah, [k30]"
  },
  {
   "id": "ST06B_26",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "ちょっと！！」",
-  "en": ""
+  "en": "hold on!!"
  },
  {
   "id": "ST06B_27",
   "speaker": "ミリア",
   "box": "event_upper",
   "jp": "「ルーン、ルンルン・・・」",
-  "en": ""
+  "en": "Laaa, la-la-la..."
  },
  {
   "id": "ST06B_28",
   "speaker": "ディーノ",
   "box": "event_lower",
   "jp": "「あぁ・・・唯一の頼りが飛んで行く・・・」",
-  "en": ""
+  "en": "Ohh... There goes our only hope..."
  },
  {
   "id": "ST06B_29",
   "speaker": "ランティア",
   "box": "event_lower",
   "jp": "「しかし、[k30]なんというかトンでるな。[k70]考え方が・・・」",
-  "en": ""
+  "en": "Still, [k30]her head's really up in the clouds. [k70]The way she thinks..."
  },
  {
   "id": "ST06B_30",
   "speaker": "ドカティ",
   "box": "event_lower",
   "jp": "「そりゃ、[k40]年中飛んでる種族じゃからのう・・・」",
-  "en": ""
+  "en": "What do you expect? [k40]Her folk are up there all year round, lad..."
  },
  {
   "id": "ST06B_31",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「どうしよう・・・」",
-  "en": ""
+  "en": "What do we do...?"
  },
  {
   "id": "ST06B_32",
   "speaker": "ミリア",
   "box": "event_upper",
   "jp": "「キャー、キャー、キャー！！」",
-  "en": ""
+  "en": "Eek! Eek! Eeeek!!"
  },
  {
   "id": "ST06B_33",
   "speaker": "ランティア",
   "box": "event_lower",
   "jp": "「どうした！[k35]何かあったのか！？」",
-  "en": ""
+  "en": "What is it? [k35]Did something happen!?"
  },
  {
   "id": "ST06B_34",
   "speaker": "ミリア",
   "box": "event_upper",
   "jp": "「えぇ！[k50]村が、[k30]魔族に占領されてる！」",
-  "en": ""
+  "en": "Yes! [k50]The village [k30]has been taken over by demons!"
  },
  {
   "id": "ST06B_35",
   "speaker": "ランティア",
   "box": "event_lower",
   "jp": "「なんと・・・[k50]こんなところまで・・・」",
-  "en": ""
+  "en": "What...? [k50]Even all the way out here..."
  },
  {
   "id": "ST06B_36",
   "speaker": "ミリア",
   "box": "event_upper",
   "jp": "「あなたたち、[k30]魔族じゃないわよね？」",
-  "en": ""
+  "en": "You people [k30]aren't demons, are you?"
  },
  {
   "id": "ST06B_37",
   "speaker": "イワン",
   "box": "event_lower",
   "jp": "「こんなにステキな顔立ちの魔物はいませんよ。[k70]ハハハッ！」",
-  "en": ""
+  "en": "Ain't no monster with a face as handsome as mine! [k70]Ha ha ha!"
  },
  {
   "id": "ST06B_38",
   "speaker": "アリシア",
   "box": "event_lower",
   "jp": "「・・・」",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "ST06B_39",
   "speaker": "ミリア",
   "box": "event_upper",
   "jp": "「顔はともかく、[k45]お願い！[k50]村を助けて！[k50]そしたらアリーナに紹介するから」",
-  "en": ""
+  "en": "Never mind your face, [k45]please! [k50]Save our village! [k50]Then I'll introduce you to Alina."
  }
 ]

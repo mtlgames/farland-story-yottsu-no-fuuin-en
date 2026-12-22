@@ -4,13 +4,13 @@
   "speaker": "メデューサ",
   "box": "event_lower",
   "jp": "「おーっほっほっほっ！！[k90]どうじゃ？[k40]わらわは強いじゃろ？[k80][c]おまえたちでは物足りぬわ！」",
-  "en": ""
+  "en": "Ohhh ho ho ho!! [k90]Well? [k40]Are We not mighty?[k80][c]You are no sport for Us at all!"
  },
  {
   "id": "ST08C_02",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「だめだ・・・[k50]歯が、[k20]立たない・・・」",
-  "en": ""
+  "en": "It's no good... [k50]We're [k20]no match for her..."
  }
 ]

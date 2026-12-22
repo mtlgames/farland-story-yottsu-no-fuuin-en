@@ -4,13 +4,13 @@
   "speaker": "魔軍隊長",
   "box": "event_lower",
   "jp": "「はっはっはっ！[k50]我々にかなうはずなどないというのに！」",
-  "en": ""
+  "en": "Ha ha ha! [k50]As if you ever stood a chance against us!"
  },
  {
   "id": "ST01C_02",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「フェ、フェリオ・・・」",
-  "en": ""
+  "en": "F-Ferio..."
  }
 ]

@@ -4,153 +4,153 @@
   "speaker": "イワン",
   "box": "event_lower",
   "jp": "「ダンナ、[k50]ちょっと、[k40]そこの[w10]ダ・ン・ナ」",
-  "en": ""
+  "en": "Guv'nor! [k50]Psst, [k40]you there, [w10]guv'-nooor!"
  },
  {
   "id": "ST05D_02",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「へ？ボクのこと？」",
-  "en": ""
+  "en": "Huh? You mean me?"
  },
  {
   "id": "ST05D_03",
   "speaker": "イワン",
   "box": "event_lower",
   "jp": "「そうですよ。いかした剣を持ったあなたですよ」",
-  "en": ""
+  "en": "The very one. You with the fine-lookin' sword."
  },
  {
   "id": "ST05D_04",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「はぁ？なんですか？」",
-  "en": ""
+  "en": "Uh... What is it?"
  },
  {
   "id": "ST05D_05",
   "speaker": "イワン",
   "box": "event_lower",
   "jp": "「お困りのようですね？」",
-  "en": ""
+  "en": "In a bit of a bind, are ya?"
  },
  {
   "id": "ST05D_06",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「えぇ、まぁ・・・」",
-  "en": ""
+  "en": "Well, yes, sort of..."
  },
  {
   "id": "ST05D_07",
   "speaker": "イワン",
   "box": "event_lower",
   "jp": "「城に行きたいんでしょ？」",
-  "en": ""
+  "en": "Ya wanna get to the castle, right?"
  },
  {
   "id": "ST05D_08",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「そうだけど・・・」",
-  "en": ""
+  "en": "Yes, but..."
  },
  {
   "id": "ST05D_09",
   "speaker": "イワン",
   "box": "event_lower",
   "jp": "「しかし道がない、[k30]と。[k50]でもご安心くださいませ。[k90][c]このイワンめに任せていただければ、城までの道を教えてさしあげますよ。[k90][c]ただし、[k30]オレを仲間に入れてくれるならね」",
-  "en": ""
+  "en": "But there's no road, [k30]eh? [k50]Well, never you fear![k90][c]Leave it to yours truly, Ivan, and I'll show ya the way to the castle.[k90][c]That is, [k30]if you let me join up with ya."
  },
  {
   "id": "ST05D_10",
   "speaker": "リーサ",
   "box": "event_lower",
   "jp": "「アヤしいわねぇ・・・」",
-  "en": ""
+  "en": "Sounds fishy to me..."
  },
  {
   "id": "ST05D_11",
   "speaker": "ゴダール",
   "box": "event_lower",
   "jp": "「いいではありませんか。[k30]ワラにもすがる思いですよ」",
-  "en": ""
+  "en": "Why ever not? [k30]We are clutching at straws, after all."
  },
  {
   "id": "ST05D_12",
   "speaker": "イワン",
   "box": "event_lower",
   "jp": "「へへ、[k30]そこまで期待されるとテレちまいますよ。",
-  "en": ""
+  "en": "Heh heh, [k30]count on me that much and you'll make me blush."
  },
  {
   "id": "ST05D_13",
   "speaker": "イワン",
   "box": "event_lower",
   "jp": "ささ、[k20]西の山あいの道までついてきてください」",
-  "en": ""
+  "en": "Now then, [k20]follow me to the mountain pass out west."
  },
  {
   "id": "ST05D_14",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「通れなそうにないけど・・・」",
-  "en": ""
+  "en": "It doesn't look like we can get through..."
  },
  {
   "id": "ST05D_15",
   "speaker": "イワン",
   "box": "event_lower",
   "jp": "「へへー、[w20]まぁ見ててくださいよ。[w60]ここの鎖を、引っぱるとぉ・・・」",
-  "en": ""
+  "en": "Heh heh, [w20]just you watch. [w60]Ya give this chain here a pull, aaand..."
  },
  {
   "id": "ST05D_16",
   "speaker": "ディーノ",
   "box": "event_upper",
   "jp": "「こりゃすごい・・・」",
-  "en": ""
+  "en": "Whoa, that's something..."
  },
  {
   "id": "ST05D_17",
   "speaker": "イワン",
   "box": "event_lower",
   "jp": "「でしょ、でしょ、でしょー！！[k60]ほーら、[k20]あっしが仲間になってよかったでしょ！」",
-  "en": ""
+  "en": "See? See? Seee!! [k60]Now, [k20]aren't ya glad you took me along, guv'nor?"
  },
  {
   "id": "ST05D_18",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「でも、[k30]ものすごい音がするんだなぁ」",
-  "en": ""
+  "en": "But [k30]it sure makes an awful racket."
  },
  {
   "id": "ST05D_19",
   "speaker": "イワン",
   "box": "event_lower",
   "jp": "「そりゃもう、[k40]敵に発見された時に城まで音が聞こえるようになってますから」",
-  "en": ""
+  "en": "'Course it does! [k40]It's built so the castle can hear it whenever an intruder's been spotted."
  },
  {
   "id": "ST05D_20",
   "speaker": "アリシア",
   "box": "event_upper",
   "jp": "「それって[w10]・・・[w4]城の魔物たちにも聞こえたわけですよね？」",
-  "en": ""
+  "en": "Doesn't that mean[w10]... [w4]the monsters in the castle heard it too?"
  },
  {
   "id": "ST05D_21",
   "speaker": "イワン",
   "box": "event_lower",
   "jp": "「・・・おぉ！」",
-  "en": ""
+  "en": "...Ohh!"
  },
  {
   "id": "ST05D_22",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「おぉ、[k20]じゃない！敵が来るぞ！」",
-  "en": ""
+  "en": "Don't you \"ohh\" [k20]me! The enemy's coming!"
  }
 ]

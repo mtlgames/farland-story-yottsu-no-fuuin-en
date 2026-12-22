@@ -4,55 +4,55 @@
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「なんてことだ・・・[k40]要塞化している」",
-  "en": ""
+  "en": "This is awful... [k40]The whole place is a fortress."
  },
  {
   "id": "ST17A_02",
   "speaker": "ランティア",
   "box": "event_upper",
   "jp": "「わたしたちのしたことは無駄だったのか」",
-  "en": ""
+  "en": "Was everything we did for nothing?"
  },
  {
   "id": "ST17A_03",
   "speaker": "エレノア",
   "box": "event_upper",
   "jp": "「ちがうわ。[k40]きっと、裏にまだ何かがいたのよ」",
-  "en": ""
+  "en": "No. [k40]There must have been something else behind it all."
  },
  {
   "id": "ST17A_04",
   "speaker": "ウィル",
   "box": "event_upper",
   "jp": "「ザヴェルが終わりではなかったと言うわけでしょうか？」",
-  "en": ""
+  "en": "Do you mean to say that Zavel was not the end of it?"
  },
  {
   "id": "ST17A_05",
   "speaker": "エレノア",
   "box": "event_upper",
   "jp": "「そう考えた方がいいんじゃない」",
-  "en": ""
+  "en": "We'd be wiser to assume so, wouldn't we?"
  },
  {
   "id": "ST17A_06",
   "speaker": "ディーノ",
   "box": "event_upper",
   "jp": "「それも、[k30]数日の内にこんなものを造ってしまえるような敵、[k100][c]と言うわけですか」",
-  "en": ""
+  "en": "And on top of that, [k30]an enemy who can build a thing like this in a few days?[k100][c]Is that what you're saying, ma'am?"
  },
  {
   "id": "ST17A_07",
   "speaker": "アーク",
   "box": "event_upper",
   "jp": "「とにかくこの要塞を潰そう」",
-  "en": ""
+  "en": "Anyway, let's bring this fortress down."
  },
  {
   "id": "ST17A_08",
   "speaker": "ゴダール",
   "box": "event_upper",
   "jp": "「もちろん」",
-  "en": ""
+  "en": "But of course!"
  }
 ]

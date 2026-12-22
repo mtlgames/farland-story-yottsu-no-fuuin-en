@@ -4,34 +4,34 @@
   "speaker": "イワン",
   "box": "event_lower",
   "jp": "「ははは！あっけないヤツだ！オレたちの手にかかればおまえなんか！」",
-  "en": ""
+  "en": "Ha ha ha! What a pushover! Up against us, you're nothin'!"
  },
  {
   "id": "ST05G_02",
   "speaker": "アーク",
   "box": "event_lower",
   "jp": "「いや、まだいるぞ！気をつけろ！」",
-  "en": ""
+  "en": "No, he's still here! Be careful!"
  },
  {
   "id": "ST05G_03",
   "speaker": "デミトス",
   "box": "event_upper",
   "jp": "「やるではないか。拙者の空蝉の術を破るとは！」",
-  "en": ""
+  "en": "Well done. You broke this humble one's art of the Cast-off Shell!"
  },
  {
   "id": "ST05G_04",
   "speaker": "リーサ",
   "box": "event_lower",
   "jp": "「生き返った！？」",
-  "en": ""
+  "en": "He came back to life!?"
  },
  {
   "id": "ST05G_05",
   "speaker": "ランティア",
   "box": "event_lower",
   "jp": "「違う！[k50]こっちがだまされていたんだ！」",
-  "en": ""
+  "en": "No! [k50]He had us fooled all along!"
  }
 ]
