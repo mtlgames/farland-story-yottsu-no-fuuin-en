@@ -35,6 +35,28 @@ casts, which value rises) are shown with the string viewer (`VIEWED`). In this o
 `tour.py run`, `run --jp`, `sheets`, `cover`, then `tools/qa.py --init` and the reviewer.
 `tools/centred.py` measures choices and centred lines in those pictures. `tools/qa.py` is the check for all of it.
 
+## The campaign (phase 9)
+The tour starts every scene by warp. `tools/campaign.py run` plays the game as a whole instead: `tools/debug/campaign.lua`
+starts a New Game, puts the units beside their targets and lets them act through the game's menus, stage after stage, to
+the staff roll. The party, items and story variables are the ones a player has by then. It leaves a state of every stage's
+first turn, `work/qa/campaign/stNN.sstate`: the starts for the playtesters (`docs/playtester-brief.md`), who play with
+`tools/debug/cheat.lua`. `tools/campaign.py check` is a gate of the release.
+
+What a stage waits for is in its table (`8009594C`, scripts.md): each row holds until its condition `8002BD58` comes true.
+
+| Condition | Comes true when |
+|---|---|
+| 3 | the stage opens |
+| 4, 5 / 6 / 8 / 9 | a unit ends a **move** inside a rectangle / units stand on all cells / character n does / another one does |
+| 10, 11 / 12 | characters n.. are not alive / an item is in the bag, at the end of a move |
+| 13, 16, 17 | unit n is about to be fought (17: its number is in a variable) |
+| 14, 18 | unit n is beaten; the boss is 18 |
+| 15, 29 | all units of the list are beaten (29: their numbers are in variables) |
+| 19, 33 | unit n beat Arc (the defeat scenes) |
+| 22 | only once the row before it has come true |
+
+Setting `800DD8F8` hangs the end of the player's turn: it says "the player is skipping this event".
+
 ## How the warp works
 - **Party.** `UNI_STAR.UNT` holds, beside each stage's enemies, a full party the developers used for testing (records
   with type 0). The loader `80042854` ignores it after stage 0; the branch at `80042A20` patched to `1000001E` makes it
@@ -73,7 +95,8 @@ Task handler (task + C): `80040A28` init, `80040BB0` logos and title, `80046884`
 | `80094AA4`, `800DA410` | a script runs; interpreter: script +0, pc +4 (u16 units), +6 = 0 while skipping |
 | `80094944` | item bag: 20 fixed items of 4 bytes, id +0, count +2 |
 | `800990E4 + 14*id` | items and weapons: name pointer +C, flags +1A (1 reach 1, 2 reach 2, 8 healing, 40 can charge, 1000 class change) |
-| `800D9A18`, `800DD8F8`, `800980F0` | battle animation, fast mode, text speed |
+| `800D9A18`, `800DD8F8`, `800980F0` | battle animation, an event is being skipped, text speed |
+| `800D8DBC`, `800D8DC0`, `800979EE` | cursor x and y in pixels, state of a move (A choosing, B the menu after it) |
 | `800BE0E4` | 32x32 occupancy: unit index + 1 |
 | `800BCE70` | script variables, a bit array of 40 bytes: variable v = first bit * 10 + number of bits - 1 (hex), highest bit first |
 

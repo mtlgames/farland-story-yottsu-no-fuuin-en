@@ -3,10 +3,12 @@
 Unofficial English fan translation of **Farland Story: Yottsu no Fuuin** (ファーランドストーリー 四つの封印, PlayStation,
 SLPS-00797, TGL, 1997): the source text and tools that build the patch.
 
-**Status: in progress, no patch yet.** See `docs/status.md`.
+**Status: the translation is complete.** The game can be played in English from the title screen to the staff roll. What
+was tested and how: `docs/status.md`.
 
-**Just want to play?** Download the patch from [Releases](../../releases) and follow its README. This repository holds
-no game data you can play; you need your own dump of the Japanese game.
+**Just want to play?** Download the patch from [Releases](../../releases) and follow its README ([the same
+text](docs/zip/README.md) is in this repository). You need your own dump of the Japanese game; this repository holds no
+game data you can play.
 
 **Found a bug?** [Report it](../../issues/new/choose): untranslated text, typos, overflow, crashes. Attaching a savestate
 helps most.
@@ -15,12 +17,31 @@ helps most.
 
 | Part | Status |
 |---|---|
-| Dialogue / story | Not started |
-| Menus, items, skills, system messages | Not started |
-| Title screen, logos, graphics with text | Not started |
-| Opening movie narration, credits | Not started |
+| Dialogue / story | English |
+| Lines the Japanese game speaks but never shows | English, shown in the dialogue box |
+| Menus, items, weapons, classes, battle and memory card messages | English |
+| Title screen, action menu, banners, other graphics with text | English (the logo FARLAND STORY was already) |
+| Movies | English subtitles; the poem in the opening movie stays on screen in Japanese above them |
+| Staff roll | English |
+| Voices | Japanese |
 
-Known issues: see [Issues](../../issues).
+Known issues:
+- A prayer of about six seconds in one late movie has no subtitle: its words can't be made out.
+- The names in the staff roll are the most likely readings of the kanji.
+- Tested in PCSX-Redux only, not on a real console.
+
+More: [Issues](../../issues).
+
+## The disc
+
+| | Farland Story: Yottsu no Fuuin (Japan), track 1 |
+|---|---|
+| Size | 536,648,784 bytes |
+| CRC32 | 9674EA56 |
+| MD5 | ac63ac0968f6c925ee4c1b6963a4b3e5 |
+| SHA-1 | 0da0028dfc68043ab508e4ecc1515c44979c9e45 |
+
+The four audio tracks stay as they are; their SHA-1s are in `rom.sha1`.
 
 ## What's here
 
@@ -38,13 +59,16 @@ Known issues: see [Issues](../../issues).
 
 ## Build your own patched ROM
 
-Needs Python 3.12+ and your own dump of the Japanese game.
+Needs Windows, Python 3.12+ with Pillow, capstone and unicorn (`pip install pillow capstone unicorn`),
+[mkpsxiso 2.30](https://github.com/Lameguy64/mkpsxiso/releases/tag/v2.30) unpacked in `tools/mkpsxiso/`,
+[armips 0.11.0](https://github.com/Kingcom/armips/releases/tag/v0.11.0) in `tools/armips/`, and your own dump of the
+Japanese game.
 
 ```sh
 git clone https://github.com/mtlgames/farland-story-yottsu-no-fuuin-en
 cd farland-story-yottsu-no-fuuin-en
 # copy your dump (.cue and all five track .bin files) to rom/, named as listed in rom.sha1
-#   (track 1: 536,648,784 bytes, SHA-1 0da0028dfc68043ab508e4ecc1515c44979c9e45; the build refuses any other dump)
+#   (the build refuses any other dump)
 python -X utf8 tools/build.py                          # -> build/farland_en.bin + .cue
 python -X utf8 tools/check.py                          # tests + text lint
 ```

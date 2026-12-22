@@ -15,7 +15,8 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - QA:       `python -X utf8 tools/qa.py` (tour complete, sheets reviewed, every string shown, choices centred; after a new tour `--init` first, then `qa_gate.py todo` and `vqa.py` with `docs/visual-qa-brief.md`)
 - Script:   `python -X utf8 tools/translated.py` (all English, reviewed, graphics redrawn; after a text change run `python -X utf8 tools/review.py story` first: it reviews the changed chapters)
 - Graphics: `python -X utf8 tools/gfx.py` (redrawn pictures beside the originals in `work/gfx/`; the build makes them itself). Speech: `tools/voices.py` (every voice as .wav, transcripts)
-- Release:  `python -X utf8 tools/release.py --version X.Y` (xdelta patch against track 1 + verify; written in phase 9; never publish without the user)
+- Release:  `python -X utf8 tools/release.py --version X.Y` (every gate, then the xdelta patch for track 1 and the zip in `release/`; `--force` to make a version again; never publish without the user)
+- Campaign: `python -X utf8 tools/campaign.py run` (a bot plays New Game to the staff roll and leaves a state per stage for `docs/playtester-brief.md`; `check` is a release gate; needed again after every new build)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 - Setup:    `python -X utf8 tools/doctor_check.py` (phase-0 check)
 
