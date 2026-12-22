@@ -1,0 +1,128 @@
+[
+ {
+  "id": "ST25A_01",
+  "speaker": "アーク",
+  "box": "event_lower",
+  "jp": "「そう簡単に行くものか！」",
+  "en": ""
+ },
+ {
+  "id": "ST25A_02",
+  "speaker": "エレノア",
+  "box": "event_lower",
+  "jp": "「勝手なことを言わないで！」",
+  "en": ""
+ },
+ {
+  "id": "ST25A_03",
+  "speaker": "アーク",
+  "box": "event_lower",
+  "jp": "「そうだ。[k50]おまえを倒してフェルサリアに平和を取り戻す！」",
+  "en": ""
+ },
+ {
+  "id": "ST25A_04",
+  "speaker": "ランティア",
+  "box": "event_lower",
+  "jp": "「いよいよですな、[k30]殿下」",
+  "en": ""
+ },
+ {
+  "id": "ST25A_05",
+  "speaker": "アーク",
+  "box": "event_lower",
+  "jp": "「あぁ、[k50]みんな頼むよ。[k50]ボクに力を貸してくれ」",
+  "en": ""
+ },
+ {
+  "id": "ST25A_06",
+  "speaker": "アリーナ",
+  "box": "event_lower",
+  "jp": "「もちろん！」",
+  "en": ""
+ },
+ {
+  "id": "ST25A_07",
+  "speaker": "パミラ",
+  "box": "event_lower",
+  "jp": "「当たり前ですの！」",
+  "en": ""
+ },
+ {
+  "id": "ST25A_08",
+  "speaker": "ルシーダ",
+  "box": "event_lower",
+  "jp": "「やるわよ！」",
+  "en": ""
+ },
+ {
+  "id": "ST25A_09",
+  "speaker": "リーサ",
+  "box": "event_lower",
+  "jp": "「がんばりましょう」",
+  "en": ""
+ },
+ {
+  "id": "ST25A_10",
+  "speaker": "ディーノ",
+  "box": "event_lower",
+  "jp": "「もちろんだぜ、[k30]アーク」",
+  "en": ""
+ },
+ {
+  "id": "ST25A_11",
+  "speaker": "ウィル",
+  "box": "event_lower",
+  "jp": "「非力ながら！」",
+  "en": ""
+ },
+ {
+  "id": "ST25A_12",
+  "speaker": "ライア",
+  "box": "event_lower",
+  "jp": "「絶対に勝ちましょう」",
+  "en": ""
+ },
+ {
+  "id": "ST25A_13",
+  "speaker": "ドカティ",
+  "box": "event_lower",
+  "jp": "「全力で行きますぞ！」",
+  "en": ""
+ },
+ {
+  "id": "ST25A_14",
+  "speaker": "ゴダール",
+  "box": "event_lower",
+  "jp": "「ここで決着をつけましょう」",
+  "en": ""
+ },
+ {
+  "id": "ST25A_15",
+  "speaker": "ランティア",
+  "box": "event_lower",
+  "jp": "「どこまでもついて行きますよ」",
+  "en": ""
+ },
+ {
+  "id": "ST25A_16",
+  "speaker": "アリシア",
+  "box": "event_lower",
+  "jp": "「一生懸命やります！」",
+  "en": ""
+ },
+ {
+  "id": "ST25A_17",
+  "speaker": "エレノア",
+  "box": "event_lower",
+  "jp": "「やっと、[k20]役に立てるのね」",
+  "en": ""
+ },
+ {
+  "id": "ST25A_18",
+  "speaker": "フェリオ",
+  "box": "event_lower",
+  "jp": "「アーク。[k50]わたくし、[k20]信じてます。[k90]あなたならできる！」",
+  "en": ""
+ }
+]

@@ -1,0 +1,460 @@
+[
+ {
+  "id": "atk_ARIS_0004",
+  "slots": [
+   "L_ARIS:0004",
+   "R_ARIS:0004"
+  ],
+  "box": "battle_scene",
+  "jp": "\n  ヒールを唱えた！",
+  "en": ""
+ },
+ {
+  "id": "atk_BARD_0000",
+  "slots": [
+   "L_BARD:0000",
+   "L_MIRIA:0000",
+   "R_BARD:0000",
+   "R_MIRIA:0000"
+  ],
+  "box": "battle_scene",
+  "jp": "クラッシュビート",
+  "en": ""
+ },
+ {
+  "id": "atk_BARD_0014",
+  "slots": [
+   "L_BARD:0014",
+   "L_MIRIA:0014",
+   "R_BARD:0014",
+   "R_MIRIA:0014"
+  ],
+  "box": "battle_scene",
+  "jp": "励ましの歌",
+  "en": ""
+ },
+ {
+  "id": "atk_BARD_0020",
+  "slots": [
+   "L_BARD:0020",
+   "L_MIRIA:0020",
+   "R_BARD:0020",
+   "R_MIRIA:0020"
+  ],
+  "box": "battle_scene",
+  "jp": "ビブラート",
+  "en": ""
+ },
+ {
+  "id": "atk_BISHO_0004",
+  "slots": [
+   "L_BISHO:0004",
+   "R_BISHO:0004"
+  ],
+  "box": "battle_scene",
+  "jp": "\n  神の加護を唱えた！",
+  "en": ""
+ },
+ {
+  "id": "atk_BISHO_001c",
+  "slots": [
+   "L_BISHO:001c",
+   "R_BISHO:001c"
+  ],
+  "box": "battle_scene",
+  "jp": "\n  リザレクトを唱えた！",
+  "en": ""
+ },
+ {
+  "id": "atk_BKNIG_0004",
+  "slots": [
+   "L_BKNIG:0004",
+   "R_BKNIG:0004"
+  ],
+  "box": "battle_scene",
+  "jp": "ブラックウェイブ",
+  "en": ""
+ },
+ {
+  "id": "atk_CTHUL_0000",
+  "slots": [
+   "L_CTHUL:0000",
+   "R_CTHUL:0000"
+  ],
+  "box": "battle_scene",
+  "jp": "\n  ヒートブリザードを唱えた！",
+  "en": ""
+ },
+ {
+  "id": "atk_CTHUL_0020",
+  "slots": [
+   "L_CTHUL:0020",
+   "R_CTHUL:0020"
+  ],
+  "box": "battle_scene",
+  "jp": "\n  地を打つ鉄拳！",
+  "en": ""
+ },
+ {
+  "id": "atk_CTHUL_0034",
+  "slots": [
+   "L_CTHUL:0034",
+   "R_CTHUL:0034"
+  ],
+  "box": "battle_scene",
+  "jp": "\n  デスブレイドを唱えた！",
+  "en": ""
+ },
+ {
+  "id": "atk_DEMON_0004",
+  "slots": [
+   "L_DEMON:0004",
+   "R_DEMON:0004"
+  ],
+  "box": "battle_scene",
+  "jp": "カオスアタック",
+  "en": ""
+ },
+ {
+  "id": "atk_ELEME_0004",
+  "slots": [
+   "L_ELEME:0004",
+   "L_HIELF:0020",
+   "R_ELEME:0004",
+   "R_HIELF:0020"
+  ],
+  "box": "battle_scene",
+  "jp": "\n  タイタンの召喚",
+  "en": ""
+ },
+ {
+  "id": "atk_ELEME_0018",
+  "slots": [
+   "L_ELEME:0018",
+   "L_HIELF:0034",
+   "R_ELEME:0018",
+   "R_HIELF:0034"
+  ],
+  "box": "battle_scene",
+  "jp": "\n  ジンの召喚",
+  "en": ""
+ },
+ {
+  "id": "atk_ELEME_0028",
+  "slots": [
+   "L_ELEME:0028",
+   "L_HIELF:0044",
+   "R_ELEME:0028",
+   "R_HIELF:0044"
+  ],
+  "box": "battle_scene",
+  "jp": "\n  フリッガの召喚",
+  "en": ""
+ },
+ {
+  "id": "atk_ELEME_003c",
+  "slots": [
+   "L_ELEME:003c",
+   "L_HIELF:0058",
+   "R_ELEME:003c",
+   "R_HIELF:0058"
+  ],
+  "box": "battle_scene",
+  "jp": "\n  イフリートの召喚",
+  "en": ""
+ },
+ {
+  "id": "atk_FALIY_0004",
+  "slots": [
+   "L_FALIY:0004",
+   "R_FALIY:0004"
+  ],
+  "box": "battle_scene",
+  "jp": "\n  キュアを唱えた！",
+  "en": ""
+ },
+ {
+  "id": "atk_GIRU_0000",
+  "slots": [
+   "L_GIRU:0000",
+   "R_GIRU:0000"
+  ],
+  "box": "battle_scene",
+  "jp": "\n  カースを唱えた",
+  "en": ""
+ },
+ {
+  "id": "atk_GIRU_0014",
+  "slots": [
+   "L_GIRU:0014",
+   "R_GIRU:0014"
+  ],
+  "box": "battle_scene",
+  "jp": "\n  ブラックフォグを唱えた！",
+  "en": ""
+ },
+ {
+  "id": "atk_HARPY_16a4",
+  "slots": [
+   "L_HARPY:16a4",
+   "R_HARPY:1698"
+  ],
+  "box": "battle_scene",
+  "jp": "赤い羽根",
+  "en": ""
+ },
+ {
+  "id": "atk_MAGIC_001c",
+  "slots": [
+   "L_MAGIC:001c",
+   "L_MEIJI:0030",
+   "L_WILL:0058",
+   "L_WIZAR:0030",
+   "R_MAGIC:001c",
+   "R_MEIJI:0030",
+   "R_WILL:0058",
+   "R_WIZAR:0030"
+  ],
+  "box": "battle_scene",
+  "jp": "ファイアーボール",
+  "en": ""
+ },
+ {
+  "id": "atk_MAGIC_0030",
+  "slots": [
+   "L_MAGIC:0030",
+   "L_MEIJI:0044",
+   "L_SORCE:0000",
+   "L_WILL:006c",
+   "L_WIZAR:0044",
+   "R_MAGIC:0030",
+   "R_MEIJI:0044",
+   "R_SORCE:0000",
+   "R_WILL:006c",
+   "R_WIZAR:0044"
+  ],
+  "box": "battle_scene",
+  "jp": "フリーズエッジ",
+  "en": ""
+ },
+ {
+  "id": "atk_MEIJI_0054",
+  "slots": [
+   "L_MEIJI:0054",
+   "L_SORCE:0010",
+   "L_WILL:0090",
+   "L_WIZAR:0080",
+   "R_MEIJI:0054",
+   "R_SORCE:0010",
+   "R_WILL:0090",
+   "R_WIZAR:0080"
+  ],
+  "box": "battle_scene",
+  "jp": "サンダージャベリン",
+  "en": ""
+ },
+ {
+  "id": "atk_MEIJI_0068",
+  "slots": [
+   "L_MEIJI:0068",
+   "R_MEIJI:0068"
+  ],
+  "box": "battle_scene",
+  "jp": "\n  スターゲートを唱えた！",
+  "en": ""
+ },
+ {
+  "id": "atk_MEIJI_0084",
+  "slots": [
+   "L_MEIJI:0084",
+   "L_WILL:00a4",
+   "L_WIZAR:0094",
+   "R_MEIJI:0084",
+   "R_WILL:00a4",
+   "R_WIZAR:0094"
+  ],
+  "box": "battle_scene",
+  "jp": "\n  フレアストームを唱えた！",
+  "en": ""
+ },
+ {
+  "id": "atk_MEIJI_00a0",
+  "slots": [
+   "L_MEIJI:00a0",
+   "R_MEIJI:00a0"
+  ],
+  "box": "battle_scene",
+  "jp": "\n  プラネットレイを唱えた！",
+  "en": ""
+ },
+ {
+  "id": "atk_PRIES_0004",
+  "slots": [
+   "L_PRIES:0004",
+   "R_PRIES:0004"
+  ],
+  "box": "battle_scene",
+  "jp": "\n  神への祈り！",
+  "en": ""
+ },
+ {
+  "id": "atk_PRIES_0014",
+  "slots": [
+   "L_PRIES:0014",
+   "R_PRIES:0014"
+  ],
+  "box": "battle_scene",
+  "jp": "\n  リカヴァーを唱えた！",
+  "en": ""
+ },
+ {
+  "id": "atk_QUEEN_0000",
+  "slots": [
+   "L_QUEEN:0000",
+   "R_QUEEN:0000"
+  ],
+  "box": "battle_scene",
+  "jp": "\n  カースドバレットを唱えた",
+  "en": ""
+ },
+ {
+  "id": "atk_QUEEN_001c",
+  "slots": [
+   "L_QUEEN:001c",
+   "R_QUEEN:001c"
+  ],
+  "box": "battle_scene",
+  "jp": "\n  ダークダンサーを唱えた！",
+  "en": ""
+ },
+ {
+  "id": "atk_QUEEN_1ce0",
+  "slots": [
+   "L_QUEEN:1ce0",
+   "R_QUEEN:1cd0"
+  ],
+  "box": "battle_scene",
+  "jp": "連れさる手",
+  "en": ""
+ },
+ {
+  "id": "atk_SACCU_0004",
+  "slots": [
+   "L_SACCU:0004",
+   "R_SACCU:0004"
+  ],
+  "box": "battle_scene",
+  "jp": "\n  魅惑のキッス",
+  "en": ""
+ },
+ {
+  "id": "atk_SATAN_0000",
+  "slots": [
+   "L_SATAN:0000",
+   "R_SATAN:0000"
+  ],
+  "box": "battle_scene",
+  "jp": "\n  ヘルファイアーを唱えた！",
+  "en": ""
+ },
+ {
+  "id": "atk_SATAN_001c",
+  "slots": [
+   "L_SATAN:001c",
+   "R_SATAN:001c"
+  ],
+  "box": "battle_scene",
+  "jp": "\n  ドラゴンダンスを唱えた！",
+  "en": ""
+ },
+ {
+  "id": "atk_SATAN_0038",
+  "slots": [
+   "L_SATAN:0038",
+   "R_SATAN:0038"
+  ],
+  "box": "battle_scene",
+  "jp": "\n  レーザーメスを唱えた！",
+  "en": ""
+ },
+ {
+  "id": "atk_VALKY_0020",
+  "slots": [
+   "L_VALKY:0020",
+   "R_VALKY:0020"
+  ],
+  "box": "battle_scene",
+  "jp": "\n  戦乙女の召喚",
+  "en": ""
+ },
+ {
+  "id": "atk_VALKY_0030",
+  "slots": [
+   "L_VALKY:0030",
+   "R_VALKY:0030"
+  ],
+  "box": "battle_scene",
+  "jp": "\n  雷竜の召喚",
+  "en": ""
+ },
+ {
+  "id": "atk_WILL_007c",
+  "slots": [
+   "L_WILL:007c",
+   "R_WILL:007c"
+  ],
+  "box": "battle_scene",
+  "jp": "ライトニングボルト",
+  "en": ""
+ },
+ {
+  "id": "atk_WILL_00c0",
+  "slots": [
+   "L_WILL:00c0",
+   "R_WILL:00c0"
+  ],
+  "box": "battle_scene",
+  "jp": "\n  エレックバーンを唱えた！",
+  "en": ""
+ },
+ {
+  "id": "atk_WIZAR_0054",
+  "slots": [
+   "L_WIZAR:0054",
+   "R_WIZAR:0054"
+  ],
+  "box": "battle_scene",
+  "jp": "フレイムバード",
+  "en": ""
+ },
+ {
+  "id": "atk_WIZAR_0064",
+  "slots": [
+   "L_WIZAR:0064",
+   "R_WIZAR:0064"
+  ],
+  "box": "battle_scene",
+  "jp": "\n  フレアソウルを唱えた！",
+  "en": ""
+ },
+ {
+  "id": "atk_YUKIO_0000",
+  "slots": [
+   "L_YUKIO:0000",
+   "R_YUKIO:0000"
+  ],
+  "box": "battle_scene",
+  "jp": "\n  雪の精霊を呼んだ",
+  "en": ""
+ },
+ {
+  "id": "atk_YUKIO_0014",
+  "slots": [
+   "L_YUKIO:0014",
+   "R_YUKIO:0014"
+  ],
+  "box": "battle_scene",
+  "jp": "\n  「雪だるまさーん！」",
+  "en": ""
+ }
+]

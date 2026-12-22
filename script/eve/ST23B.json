@@ -1,0 +1,37 @@
+[
+ {
+  "id": "ST23B_01",
+  "speaker": "エレノア",
+  "box": "event_lower",
+  "jp": "「ここよ！」",
+  "en": ""
+ },
+ {
+  "id": "ST23B_02",
+  "speaker": "アーク",
+  "box": "event_lower",
+  "jp": "「よーし！」",
+  "en": ""
+ },
+ {
+  "id": "ST23B_03",
+  "speaker": "アーク",
+  "box": "event_lower",
+  "jp": "「ギル！[k60]いよいよおまえの最後の時だ！」",
+  "en": ""
+ },
+ {
+  "id": "ST23B_04",
+  "speaker": "アーク",
+  "box": "event_lower",
+  "jp": "「なんだと？[k80]誰だそれは」",
+  "en": ""
+ },
+ {
+  "id": "ST23B_05",
+  "speaker": "アーク",
+  "box": "event_lower",
+  "jp": "「よーし、[k40]みんな気をつけろ」",
+  "en": ""
+ }
+]

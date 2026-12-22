@@ -1,0 +1,72 @@
+[
+ {
+  "id": "ST15G_01",
+  "speaker": "ウィル",
+  "box": "event_upper",
+  "jp": "「違ったようですね・・・」",
+  "en": ""
+ },
+ {
+  "id": "ST15G_02",
+  "speaker": "フェリオ",
+  "box": "event_upper",
+  "jp": "「でも、これでデーモンは全て倒しましたよ」",
+  "en": ""
+ },
+ {
+  "id": "ST15G_03",
+  "speaker": "アーク",
+  "box": "event_upper",
+  "jp": "「おとりだったのか・・・」",
+  "en": ""
+ },
+ {
+  "id": "ST15G_04",
+  "speaker": "ドカティ",
+  "box": "event_upper",
+  "jp": "「そう気落ちなさらずに」",
+  "en": ""
+ },
+ {
+  "id": "ST15G_05",
+  "speaker": "アーク",
+  "box": "event_upper",
+  "jp": "「でも、[k60]もう手がかりがない・・・」",
+  "en": ""
+ },
+ {
+  "id": "ST15G_06",
+  "speaker": "エレノア",
+  "box": "event_lower",
+  "jp": "「お兄さま、見てあそこ！」",
+  "en": ""
+ },
+ {
+  "id": "ST15G_07",
+  "speaker": "アーク",
+  "box": "event_lower",
+  "jp": "「え？[k50]はっ、あれは！」",
+  "en": ""
+ },
+ {
+  "id": "ST15G_08",
+  "speaker": "ゴダール",
+  "box": "event_lower",
+  "jp": "「むぅっ、[k70]あのデーモンが怪しいですな！」",
+  "en": ""
+ },
+ {
+  "id": "ST15G_09",
+  "speaker": "アーク",
+  "box": "event_lower",
+  "jp": "「みんな、[k35]追うぞ！」",
+  "en": ""
+ },
+ {
+  "id": "ST15G_10",
+  "speaker": "ドカティ",
+  "box": "event_lower",
+  "jp": "「おぉ！」",
+  "en": ""
+ }
+]

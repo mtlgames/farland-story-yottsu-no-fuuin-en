@@ -1,0 +1,65 @@
+[
+ {
+  "id": "ST06C_01",
+  "speaker": "魔軍隊長",
+  "box": "event_upper",
+  "jp": "「ほぉ。[k60]命がいらんとみえる・・・」",
+  "en": ""
+ },
+ {
+  "id": "ST06C_02",
+  "speaker": "ミリア",
+  "box": "event_upper",
+  "jp": "「ほら、ここよ！[k50]その剣でやっちゃって！」",
+  "en": ""
+ },
+ {
+  "id": "ST06C_03",
+  "speaker": "ゴダール",
+  "box": "event_upper",
+  "jp": "「わかった」",
+  "en": ""
+ },
+ {
+  "id": "ST06C_04",
+  "speaker": "魔軍隊長",
+  "box": "event_upper",
+  "jp": "「我々にたてつ・・・」",
+  "en": ""
+ },
+ {
+  "id": "ST06C_05",
+  "speaker": "ミリア",
+  "box": "event_upper",
+  "jp": "「ほらほら！[k60]あのエェラそうな顔してるのを斬るの！」",
+  "en": ""
+ },
+ {
+  "id": "ST06C_06",
+  "speaker": "魔軍隊長",
+  "box": "event_upper",
+  "jp": "「そう簡単にさせ・・・」",
+  "en": ""
+ },
+ {
+  "id": "ST06C_07",
+  "speaker": "ミリア",
+  "box": "event_upper",
+  "jp": "「がーんとやっちゃって、[k60]ガーンと！！」",
+  "en": ""
+ },
+ {
+  "id": "ST06C_08",
+  "speaker": "魔軍隊長",
+  "box": "event_upper",
+  "jp": "「えーい、[k50]最後までしゃべらせろ！！」",
+  "en": ""
+ },
+ {
+  "id": "ST06C_09",
+  "speaker": "ミリア",
+  "box": "event_upper",
+  "jp": "「キャー！怒ったわ★」",
+  "en": ""
+ }
+]

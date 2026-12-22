@@ -166,8 +166,10 @@ def differs_from_original(image):
 
 
 def english():
-    """{path on disc: bytes} of every translated file. Filled in from phase 5 on."""
-    return {}
+    """{path on disc: bytes} of every file with text, English where script/ has it."""
+    disc.extract()                      # script reads the EXE when it is imported
+    import script
+    return script.game_files(script.load())
 
 
 def grown():

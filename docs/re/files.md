@@ -78,8 +78,8 @@ moves. The disc has about 80,000 free sectors (160 MB) up to 74 minutes.
 | RAM `800E0420-800E8000` | 7BE0 (31 KB) | filled with A5 for 8000 frames of opening + stage 1 and 6000 of the ending: untouched, no static reference. libc's `InitHeap` (`8007ED4C`) gets this area but no `malloc` use was seen. Phase 2 repeated the test (`canary.lua`) in a battle with special attacks, a shop, a save and an event: untouched, verified. The debug tool uses `800E7000-800E7FFF` |
 | RAM `800EE900-800F1000` | 2700 (9.9 KB) | same tests, untouched: verified |
 | Heap start | any | raising the constant at `800257E0` gives a resident block; the heap is 1.07 MB, its peak use is unmeasured |
-| EXE `80021BF0-80022000` | ~400 | **guess**: strings of a developer battle-test menu (先攻撃側...); translate or prove unreachable first |
-| EXE `80099CC8-80099E20` | 158 | second copy of the person names; no reference in the EXE or any overlay |
+| EXE `80021B78-80021F96` | 41E | strings of the developer battle-test menu (先攻撃側...), which can't be reached (text.md): free. A jump table follows at `80021F98` |
+| EXE `80099CC8-80099E20` | 158 | second copy of the person names; no reference in the EXE (test) or any overlay |
 | EXE file | - | ends at `800B4000`, before BSS: it can't simply grow. Load extra code/text from a file into the RAM above |
 | Zero runs in the EXE (`8009AFA8`, `8009B9F8`) | - | **not free**: the CD and memory-card libraries write there |
 | EVE and other files | unlimited | relocate and patch the file table; the disc has room |

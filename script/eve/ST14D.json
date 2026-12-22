@@ -1,0 +1,149 @@
+[
+ {
+  "id": "ST14D_01",
+  "speaker": "ドカティ",
+  "box": "event_lower",
+  "jp": "「やっと王が城に戻って参りましたな」",
+  "en": ""
+ },
+ {
+  "id": "ST14D_02",
+  "speaker": "アーク",
+  "box": "event_lower",
+  "jp": "「やめて下さいよ。[k50]ボクが王だなんて、[k35]まだ信じられないんですから」",
+  "en": ""
+ },
+ {
+  "id": "ST14D_03",
+  "speaker": "フェリオ",
+  "box": "event_lower",
+  "jp": "「もう。[k50]まだそんなこと言ってるのですか？[k65]戴冠式まで一週間もないのに」",
+  "en": ""
+ },
+ {
+  "id": "ST14D_04",
+  "speaker": "アーク",
+  "box": "event_lower",
+  "jp": "「あぁ、そうだったね」",
+  "en": ""
+ },
+ {
+  "id": "ST14D_05",
+  "speaker": "ドカティ",
+  "box": "event_lower",
+  "jp": "「なんだ、[k50]もうフェリオ殿に頭が上がらんのですか？」",
+  "en": ""
+ },
+ {
+  "id": "ST14D_06",
+  "speaker": "アーク",
+  "box": "event_lower",
+  "jp": "「ドカティ！」",
+  "en": ""
+ },
+ {
+  "id": "ST14D_07",
+  "speaker": "フェリオ",
+  "box": "event_lower",
+  "jp": "「ドカティさん！」",
+  "en": ""
+ },
+ {
+  "id": "ST14D_08",
+  "speaker": "ドカティ",
+  "box": "event_lower",
+  "jp": "「ははは！[k120]戴冠式の次は結婚式ですな」",
+  "en": ""
+ },
+ {
+  "id": "ST14D_09",
+  "speaker": "フェリオ",
+  "box": "event_lower",
+  "jp": "「もう・・・」",
+  "en": ""
+ },
+ {
+  "id": "ST14D_10",
+  "speaker": "アーク",
+  "box": "event_lower",
+  "jp": "「なんだ今のは！」",
+  "en": ""
+ },
+ {
+  "id": "ST14D_11",
+  "speaker": "ドカティ",
+  "box": "event_lower",
+  "jp": "「なんと！」",
+  "en": ""
+ },
+ {
+  "id": "ST14D_12",
+  "speaker": "アーク",
+  "box": "event_lower",
+  "jp": "「すぐに騎士をやれ！[k50]ボクもすぐに行く！」",
+  "en": ""
+ },
+ {
+  "id": "ST14D_13",
+  "speaker": "エレノア",
+  "box": "event_upper",
+  "jp": "「あたしも行くわ」",
+  "en": ""
+ },
+ {
+  "id": "ST14D_14",
+  "speaker": "アーク",
+  "box": "event_upper",
+  "jp": "「でも[k30]キミはケガが治ってないだろう」",
+  "en": ""
+ },
+ {
+  "id": "ST14D_15",
+  "speaker": "エレノア",
+  "box": "event_upper",
+  "jp": "「もう平気よ」",
+  "en": ""
+ },
+ {
+  "id": "ST14D_16",
+  "speaker": "アーク",
+  "box": "event_upper",
+  "jp": "「でも・・・」",
+  "en": ""
+ },
+ {
+  "id": "ST14D_17",
+  "speaker": "エレノア",
+  "box": "event_upper",
+  "jp": "「あたしがまた魔物の味方になると思うの？」",
+  "en": ""
+ },
+ {
+  "id": "ST14D_18",
+  "speaker": "アーク",
+  "box": "event_upper",
+  "jp": "「そんなことはないよ」",
+  "en": ""
+ },
+ {
+  "id": "ST14D_19",
+  "speaker": "エレノア",
+  "box": "event_upper",
+  "jp": "「なら戦わせて。[k50]おにいさまたちの味方だってことを証明するだけよ」",
+  "en": ""
+ },
+ {
+  "id": "ST14D_20",
+  "speaker": "アーク",
+  "box": "event_upper",
+  "jp": "「わかった・・・。[k50]でも、くれぐれも気をつけて」",
+  "en": ""
+ },
+ {
+  "id": "ST14D_21",
+  "speaker": "エレノア",
+  "box": "event_upper",
+  "jp": "「はい・・・」",
+  "en": ""
+ }
+]

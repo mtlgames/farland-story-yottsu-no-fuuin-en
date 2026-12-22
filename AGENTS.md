@@ -16,7 +16,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Original disc: `rom/Farland Story - Yottsu no Fuuin (Japan).cue` + 5 `(Track N).bin` files (gitignored; SHA-1s in `rom.sha1`, checked by `tools/check_rom.py`). Track 1 is the data track (MODE2/2352, boots `SLPS_007.97`); tracks 2-5 are CD audio.
 - Emulator: this repo's own PCSX-Redux in `tools/pcsx/` (release `qa-2`, https://github.com/mtlgames/pcsx-redux/releases/download/qa-2/pcsx-redux-qa-70bd9f85-win64.zip; gitignored), BIOS `tools/bios/scph5500.bin`; its default settings work. Disc tools: `tools/mkpsxiso/` (v2.30), `tools/armips/` (v0.11.0), `tools/xdelta3/` (v3.1.0). Refetch any with the skill's `fetch_emu.py`; versions in `tools/*/SOURCE.txt`.
 - Savestates: `work/states/`. Proof shots: `work/qa/shots/`; `docs/screenshots/` holds only the 4 project-page images.
-- Text: `script/` (format decided in phase 4). Tables: `tbl/`. Glossary: `glossary.md`. RE notes index: `docs/re/README.md`. Fonts and their licences: `docs/fonts.md`.
+- Text: `script/*.json`, one entry per string; fields and dump command in the head of `tools/script.py` (a re-dump keeps the English). Glossary: `glossary.md`. RE notes index: `docs/re/README.md`. Fonts and their licences: `docs/fonts.md`.
 
 ## Rulings
 - Edit source files (.py .lua .asm .tbl .json) only with the file-edit tool; scripts here read and analyse, never `.replace()` and write back.

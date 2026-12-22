@@ -1,0 +1,534 @@
+[
+ {
+  "id": "ST11C_01",
+  "speaker": "アーク",
+  "box": "event_lower",
+  "jp": "「さぁ、スイッチを踏むぞ」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_02",
+  "speaker": "ランティア",
+  "box": "event_lower",
+  "jp": "「よし、スイッチを踏むぞ」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_03",
+  "speaker": "ゴダール",
+  "box": "event_lower",
+  "jp": "「さて、スイッチを踏みますかな」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_04",
+  "speaker": "ドカティ",
+  "box": "event_lower",
+  "jp": "「それ、スイッチを踏むぞ」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_05",
+  "speaker": "ディーノ",
+  "box": "event_lower",
+  "jp": "「よし、スイッチを踏むぞ」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_06",
+  "speaker": "イワン",
+  "box": "event_lower",
+  "jp": "「じゃ、スイッチを踏むかな」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_07",
+  "speaker": "ウィル",
+  "box": "event_lower",
+  "jp": "「さ、スイッチを踏みます」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_08",
+  "speaker": "カイ",
+  "box": "event_lower",
+  "jp": "「じゃ、スイッチを踏みますね」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_09",
+  "speaker": "アリシア",
+  "box": "event_lower",
+  "jp": "「スイッチを踏みますね」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_10",
+  "speaker": "リーサ",
+  "box": "event_lower",
+  "jp": "「やっぱりあたしが踏むのぉ？」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_11",
+  "speaker": "ルシーダ",
+  "box": "event_lower",
+  "jp": "「それじゃ、スイッチを踏みますね」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_12",
+  "speaker": "アリーナ",
+  "box": "event_lower",
+  "jp": "「スイッチを踏むわよ」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_13",
+  "speaker": "ミリア",
+  "box": "event_lower",
+  "jp": "「スイッチを踏んでみるわよ」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_14",
+  "speaker": "パミラ",
+  "box": "event_lower",
+  "jp": "「スイッチを踏んでみますの」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_15",
+  "speaker": "メル",
+  "box": "event_lower",
+  "jp": "「じゃぁ、スイッチを踏みますぅ」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_16",
+  "speaker": "アーク",
+  "box": "event_lower",
+  "jp": "「見張られていたのか・・・」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_17",
+  "speaker": "ランティア",
+  "box": "event_lower",
+  "jp": "「見張られていたのか・・・」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_18",
+  "speaker": "ゴダール",
+  "box": "event_lower",
+  "jp": "「見張られていたのか・・・」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_19",
+  "speaker": "ドカティ",
+  "box": "event_lower",
+  "jp": "「見張られていたんじゃな・・・」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_20",
+  "speaker": "ディーノ",
+  "box": "event_lower",
+  "jp": "「見張られていたのか・・・」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_21",
+  "speaker": "イワン",
+  "box": "event_lower",
+  "jp": "「見張られていたのか・・・」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_22",
+  "speaker": "ウィル",
+  "box": "event_lower",
+  "jp": "「見張られていたのですね・・・」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_23",
+  "speaker": "カイ",
+  "box": "event_lower",
+  "jp": "「見張られていたのか・・・」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_24",
+  "speaker": "アリシア",
+  "box": "event_lower",
+  "jp": "「見張られていたってわけね・・・」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_25",
+  "speaker": "リーサ",
+  "box": "event_lower",
+  "jp": "「見張られていたみたいね・・・」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_26",
+  "speaker": "ルシーダ",
+  "box": "event_lower",
+  "jp": "「見張られていたのね・・・」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_27",
+  "speaker": "アリーナ",
+  "box": "event_lower",
+  "jp": "「見張られていたんだわ・・・」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_28",
+  "speaker": "ミリア",
+  "box": "event_lower",
+  "jp": "「見張られていたってわけね・・・」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_29",
+  "speaker": "パミラ",
+  "box": "event_lower",
+  "jp": "「見張られていたんですのね・・・」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_30",
+  "speaker": "メル",
+  "box": "event_lower",
+  "jp": "「見張られていたのね・・・」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_31",
+  "speaker": "アーク",
+  "box": "event_lower",
+  "jp": "「あ、そこは・・・」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_32",
+  "speaker": "ランティア",
+  "box": "event_lower",
+  "jp": "「あ、そこは・・・」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_33",
+  "speaker": "ゴダール",
+  "box": "event_lower",
+  "jp": "「あ、そこは・・・」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_34",
+  "speaker": "ドカティ",
+  "box": "event_lower",
+  "jp": "「お、そこは・・・」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_35",
+  "speaker": "ディーノ",
+  "box": "event_lower",
+  "jp": "「あ、そこは・・・」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_36",
+  "speaker": "イワン",
+  "box": "event_lower",
+  "jp": "「あ、そこは・・・」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_37",
+  "speaker": "ウィル",
+  "box": "event_lower",
+  "jp": "「あ、[k30]そこは・・・」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_38",
+  "speaker": "カイ",
+  "box": "event_lower",
+  "jp": "「あ、そこは・・・」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_39",
+  "speaker": "アリシア",
+  "box": "event_lower",
+  "jp": "「あ、そこは・・・」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_40",
+  "speaker": "リーサ",
+  "box": "event_lower",
+  "jp": "「あ、そこは・・・」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_41",
+  "speaker": "ルシーダ",
+  "box": "event_lower",
+  "jp": "「あ、そこは・・・」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_42",
+  "speaker": "アリーナ",
+  "box": "event_lower",
+  "jp": "「あ、そこは・・・」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_43",
+  "speaker": "ミリア",
+  "box": "event_lower",
+  "jp": "「あ、そこは・・・」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_44",
+  "speaker": "パミラ",
+  "box": "event_lower",
+  "jp": "「あ、[k30]そこは・・・」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_45",
+  "speaker": "メル",
+  "box": "event_lower",
+  "jp": "「あ、そこは・・・」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_46",
+  "speaker": "アーク",
+  "box": "event_lower",
+  "jp": "「消えた・・・！」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_47",
+  "speaker": "ランティア",
+  "box": "event_lower",
+  "jp": "「消えた・・・！」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_48",
+  "speaker": "ゴダール",
+  "box": "event_lower",
+  "jp": "「消えた・・・！」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_49",
+  "speaker": "ドカティ",
+  "box": "event_lower",
+  "jp": "「消えた・・・！」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_50",
+  "speaker": "ディーノ",
+  "box": "event_lower",
+  "jp": "「消えた・・・！」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_51",
+  "speaker": "イワン",
+  "box": "event_lower",
+  "jp": "「消えた・・・！」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_52",
+  "speaker": "ウィル",
+  "box": "event_lower",
+  "jp": "「消えた・・・！」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_53",
+  "speaker": "カイ",
+  "box": "event_lower",
+  "jp": "「消えた・・・！」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_54",
+  "speaker": "アリシア",
+  "box": "event_lower",
+  "jp": "「消えた・・・！」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_55",
+  "speaker": "リーサ",
+  "box": "event_lower",
+  "jp": "「消えた・・・！」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_56",
+  "speaker": "ルシーダ",
+  "box": "event_lower",
+  "jp": "「消えた・・・！」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_57",
+  "speaker": "アリーナ",
+  "box": "event_lower",
+  "jp": "「消えた・・・！」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_58",
+  "speaker": "ミリア",
+  "box": "event_lower",
+  "jp": "「消えちゃったわ・・・！」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_59",
+  "speaker": "パミラ",
+  "box": "event_lower",
+  "jp": "「消えちゃいましたの・・・！」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_60",
+  "speaker": "メル",
+  "box": "event_lower",
+  "jp": "「消えた・・・！」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_61",
+  "speaker": "ローブの敵",
+  "box": "event_upper",
+  "jp": "「ここは、どこだ？・・・[k50]うわっ！？」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_62",
+  "speaker": "アーク",
+  "box": "event_lower",
+  "jp": "「やっかいなことになったようですね」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_63",
+  "speaker": "ランティア",
+  "box": "event_lower",
+  "jp": "「やっかいなことになったようだな」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_64",
+  "speaker": "ゴダール",
+  "box": "event_lower",
+  "jp": "「やっかいなことになったようだな」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_65",
+  "speaker": "ドカティ",
+  "box": "event_lower",
+  "jp": "「やっかいなことになったようじゃな」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_66",
+  "speaker": "ディーノ",
+  "box": "event_lower",
+  "jp": "「やっかいなことになったようだな」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_67",
+  "speaker": "イワン",
+  "box": "event_lower",
+  "jp": "「やっかいなことになったようだな」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_68",
+  "speaker": "ウィル",
+  "box": "event_lower",
+  "jp": "「やっかいなことになったようだな」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_69",
+  "speaker": "カイ",
+  "box": "event_lower",
+  "jp": "「やっかいなことになったようだな」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_70",
+  "speaker": "アリシア",
+  "box": "event_lower",
+  "jp": "「なんだか、よくないフンイキね」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_71",
+  "speaker": "リーサ",
+  "box": "event_lower",
+  "jp": "「なんだか、よくないフンイキね」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_72",
+  "speaker": "ルシーダ",
+  "box": "event_lower",
+  "jp": "「なんだか、よくないフンイキね」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_73",
+  "speaker": "アリーナ",
+  "box": "event_lower",
+  "jp": "「なんだか、よくないフンイキね」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_74",
+  "speaker": "ミリア",
+  "box": "event_lower",
+  "jp": "「なんだか、よくないフンイキね」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_75",
+  "speaker": "パミラ",
+  "box": "event_lower",
+  "jp": "「なんだか、よくないフンイキですの」",
+  "en": ""
+ },
+ {
+  "id": "ST11C_76",
+  "speaker": "メル",
+  "box": "event_lower",
+  "jp": "「なんだか、よくないフンイキね」",
+  "en": ""
+ }
+]

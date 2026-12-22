@@ -1,0 +1,314 @@
+[
+ {
+  "id": "80021b78",
+  "refs": [
+   "C80052fe8"
+  ],
+  "box": "debug",
+  "status": "debug",
+  "jp": "[c]『 先攻撃側 [p1]名前[p0] 』\n     ",
+  "en": ""
+ },
+ {
+  "id": "80021b9c",
+  "refs": [
+   "C8005302c"
+  ],
+  "box": "debug",
+  "status": "debug",
+  "jp": "[c]『 先攻撃側 [p1]クラス[p0] 』\n     ",
+  "en": ""
+ },
+ {
+  "id": "80021bc4",
+  "refs": [
+   "C80053070"
+  ],
+  "box": "debug",
+  "status": "debug",
+  "jp": "[c]『 先攻撃側 [p1]体力最大値[p0] 』\n     ",
+  "en": ""
+ },
+ {
+  "id": "80021bf0",
+  "refs": [
+   "C800530b4"
+  ],
+  "box": "debug",
+  "status": "debug",
+  "jp": "[c]『 先攻撃側 [p1]体力[p0] 』\n     ",
+  "en": ""
+ },
+ {
+  "id": "80021c14",
+  "refs": [
+   "C800530f8"
+  ],
+  "box": "debug",
+  "status": "debug",
+  "jp": "[c]『 先攻撃側 [p1]攻撃力[p0] 』\n     ",
+  "en": ""
+ },
+ {
+  "id": "80021c3c",
+  "refs": [
+   "C8005313c"
+  ],
+  "box": "debug",
+  "status": "debug",
+  "jp": "[c]『 先攻撃側 [p1]防御力[p0] 』\n     ",
+  "en": ""
+ },
+ {
+  "id": "80021c64",
+  "refs": [
+   "C80053180"
+  ],
+  "box": "debug",
+  "status": "debug",
+  "jp": "[c]『 先攻撃側 [p1]知力[p0] 』\n     ",
+  "en": ""
+ },
+ {
+  "id": "80021c88",
+  "refs": [
+   "C800531c4"
+  ],
+  "box": "debug",
+  "status": "debug",
+  "jp": "[c]『 先攻撃側 [p1]魔法抵抗力[p0] 』\n     ",
+  "en": ""
+ },
+ {
+  "id": "80021cb4",
+  "refs": [
+   "C80053208"
+  ],
+  "box": "debug",
+  "status": "debug",
+  "jp": "[c]『 先攻撃側 [p1]敏捷さ[p0] 』\n     ",
+  "en": ""
+ },
+ {
+  "id": "80021cdc",
+  "refs": [
+   "C8005324c"
+  ],
+  "box": "debug",
+  "status": "debug",
+  "jp": "[c]『 先攻撃側 [p1]性格[p0] 』\n     ",
+  "en": ""
+ },
+ {
+  "id": "80021d00",
+  "refs": [
+   "C80053290"
+  ],
+  "box": "debug",
+  "status": "debug",
+  "jp": "[c]『 先攻撃側 [p1]溜めフラグ[p0] 』\n     ",
+  "en": ""
+ },
+ {
+  "id": "80021d2c",
+  "refs": [
+   "C800532bc",
+   "C800535f4",
+   "C80053708"
+  ],
+  "box": "debug",
+  "status": "debug",
+  "jp": "ＯＮ",
+  "en": ""
+ },
+ {
+  "id": "80021d34",
+  "refs": [
+   "C8005371c"
+  ],
+  "box": "debug",
+  "status": "debug",
+  "jp": "ＯＦＦ",
+  "en": ""
+ },
+ {
+  "id": "80021d3c",
+  "refs": [
+   "C800532d4"
+  ],
+  "box": "debug",
+  "status": "debug",
+  "jp": "[c]『 先攻撃側 [p1]装備[p0] 』\n     ",
+  "en": ""
+ },
+ {
+  "id": "80021d60",
+  "refs": [
+   "C80053320"
+  ],
+  "box": "debug",
+  "status": "debug",
+  "jp": "[c]『 後攻撃側 [p1]名前[p0] 』\n     ",
+  "en": ""
+ },
+ {
+  "id": "80021d84",
+  "refs": [
+   "C80053364"
+  ],
+  "box": "debug",
+  "status": "debug",
+  "jp": "[c]『 後攻撃側 [p1]クラス[p0] 』\n     ",
+  "en": ""
+ },
+ {
+  "id": "80021dac",
+  "refs": [
+   "C800533a8"
+  ],
+  "box": "debug",
+  "status": "debug",
+  "jp": "[c]『 後攻撃側 [p1]体力最大値[p0] 』\n     ",
+  "en": ""
+ },
+ {
+  "id": "80021dd8",
+  "refs": [
+   "C800533ec"
+  ],
+  "box": "debug",
+  "status": "debug",
+  "jp": "[c]『 後攻撃側 [p1]体力[p0] 』\n     ",
+  "en": ""
+ },
+ {
+  "id": "80021dfc",
+  "refs": [
+   "C80053430"
+  ],
+  "box": "debug",
+  "status": "debug",
+  "jp": "[c]『 後攻撃側 [p1]攻撃力[p0] 』\n     ",
+  "en": ""
+ },
+ {
+  "id": "80021e24",
+  "refs": [
+   "C80053474"
+  ],
+  "box": "debug",
+  "status": "debug",
+  "jp": "[c]『 後攻撃側 [p1]防御力[p0] 』\n     ",
+  "en": ""
+ },
+ {
+  "id": "80021e4c",
+  "refs": [
+   "C800534b8"
+  ],
+  "box": "debug",
+  "status": "debug",
+  "jp": "[c]『 後攻撃側 [p1]知力[p0] 』\n     ",
+  "en": ""
+ },
+ {
+  "id": "80021e70",
+  "refs": [
+   "C800534fc"
+  ],
+  "box": "debug",
+  "status": "debug",
+  "jp": "[c]『 後攻撃側 [p1]魔法抵抗力[p0] 』\n     ",
+  "en": ""
+ },
+ {
+  "id": "80021e9c",
+  "refs": [
+   "C80053540"
+  ],
+  "box": "debug",
+  "status": "debug",
+  "jp": "[c]『 後攻撃側 [p1]敏捷さ[p0] 』\n     ",
+  "en": ""
+ },
+ {
+  "id": "80021ec4",
+  "refs": [
+   "C80053584"
+  ],
+  "box": "debug",
+  "status": "debug",
+  "jp": "[c]『 後攻撃側 [p1]性格[p0] 』\n     ",
+  "en": ""
+ },
+ {
+  "id": "80021ee8",
+  "refs": [
+   "C800535c8"
+  ],
+  "box": "debug",
+  "status": "debug",
+  "jp": "[c]『 後攻撃側 [p1]溜めフラグ[p0] 』\n     ",
+  "en": ""
+ },
+ {
+  "id": "80021f14",
+  "refs": [
+   "C8005360c"
+  ],
+  "box": "debug",
+  "status": "debug",
+  "jp": "[c]『 後攻撃側 [p1]装備[p0] 』\n     ",
+  "en": ""
+ },
+ {
+  "id": "80021f38",
+  "refs": [
+   "C80053658"
+  ],
+  "box": "debug",
+  "status": "debug",
+  "jp": "[c]『 背景 』\n     ",
+  "en": ""
+ },
+ {
+  "id": "80021f4c",
+  "refs": [
+   "C80053694"
+  ],
+  "box": "debug",
+  "status": "debug",
+  "jp": "[c]『 距離 』\n     ",
+  "en": ""
+ },
+ {
+  "id": "80021f60",
+  "refs": [
+   "C800536bc"
+  ],
+  "box": "debug",
+  "status": "debug",
+  "jp": "[p0]直接",
+  "en": ""
+ },
+ {
+  "id": "80021f6c",
+  "refs": [
+   "C800536cc"
+  ],
+  "box": "debug",
+  "status": "debug",
+  "jp": "[p1]間接",
+  "en": ""
+ },
+ {
+  "id": "80021f78",
+  "refs": [
+   "C800536e4"
+  ],
+  "box": "debug",
+  "status": "debug",
+  "jp": "[c]『 強制クリティカル 』\n     ",
+  "en": ""
+ }
+]

@@ -1,16 +1,18 @@
-"""Every Shift-JIS string in the EXE, with what points at it (docs/re/text.md).
+"""Phase-1 survey of the Shift-JIS strings in the EXE, with what points at them (docs/re/text.md).
 
     python -X utf8 tools/exe_strings.py [list]      # summary, or one line per string: address, bytes, refs, text
 
-A string is a NUL-terminated run that decodes as cp932. Refs: P = pointer word (a table), C = the lui of a
-lui/addiu pair in code. Strings with neither are fixed-width records or arrays that code indexes: keep their size.
+A string is a NUL-terminated run that decodes as cp932. It misses strings glued to a pointer or mixed with half-width
+characters: tools/script.py has the full list and is what the build uses. find_refs is shared by both.
+Refs: P = pointer word (a table), C = the low half (addiu, sb...) of a lui pair in code.
 """
 import re
+import struct
 import sys
 from pathlib import Path
 
 sys.path.append(str(Path(__file__).resolve().parent))
-from exeasm import DATA, DELTA, END, listing  # noqa: E402
+from exeasm import DATA, DELTA, MEM  # noqa: E402
 
 CODE, CODE_END = 0x800247C4, 0x8007F000
 RODATA = (0x8001F860, CODE)          # literals: every one has a reference
@@ -34,17 +36,34 @@ def scan(lo, hi):
         a = end + 1
 
 
-def refs():
-    out = {}
-    inside = lambda v: RODATA[0] <= v < RODATA[1] or RWDATA[0] <= v < RWDATA[1]
-    for a, _, ref in listing(CODE, CODE_END):
-        if ref and inside(ref):
-            out.setdefault(ref, []).append(f"C{a:08x}")
-    for a in range(CODE_END, END - 3, 4):
-        w = int.from_bytes(DATA[a - DELTA:a - DELTA + 4], "little")
-        if inside(w):
-            out.setdefault(w, []).append(f"P{a:08x}")
+def find_refs(data, base, code_end, inside):
+    """{address: ["C" or "P" + where]} for every address with inside(address) that MIPS code or a pointer word in
+    data (loaded at base, aligned) names. Code ends at code_end (an address), pointers are looked for after it.
+    A register counts until something else is loaded into it; adding an index to it (addu at, at, v0) keeps it."""
+    out, high = {}, {}
+    for i, (w,) in enumerate(struct.iter_unpack("<I", data[:len(data) & ~3])):
+        a = base + 4 * i
+        if a >= code_end:
+            if inside(w):
+                out.setdefault(w, []).append(f"P{a:08x}")
+            continue
+        op, rs, imm = w >> 26, w >> 21 & 31, w & 0xFFFF
+        if op == 15:
+            high[w >> 16 & 31] = imm << 16, a
+        elif op in (8, 9, 13, *MEM) and rs in high and a - high[rs][1] < 0x60:
+            ref = high[rs][0] + (imm if op == 13 or imm < 0x8000 else imm - 0x10000) & 0xFFFFFFFF
+            if inside(ref):
+                out.setdefault(ref, []).append(f"C{a:08x}")
+        if 8 <= op < 15 or 32 <= op < 40:        # immediate arithmetic and loads write rt, register arithmetic rd
+            high.pop(w >> 16 & 31, None)
+        elif op == 0 and w and not (w & 63 == 33 and w >> 11 & 31 in (rs, w >> 16 & 31)):
+            high.pop(w >> 11 & 31, None)
     return out
+
+
+def refs():
+    return find_refs(DATA[CODE - DELTA:], CODE, CODE_END,
+                     lambda v: RODATA[0] <= v < RODATA[1] or RWDATA[0] <= v < RWDATA[1])
 
 
 def strings():

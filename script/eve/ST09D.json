@@ -1,0 +1,51 @@
+[
+ {
+  "id": "ST09D_01",
+  "speaker": "少女 (エレノア)",
+  "box": "event_lower",
+  "jp": "「たすけてー」",
+  "en": ""
+ },
+ {
+  "id": "ST09D_02",
+  "speaker": "アリーナ",
+  "box": "event_upper",
+  "jp": "「安心して、[k30]もうだいじょうぶよ」",
+  "en": ""
+ },
+ {
+  "id": "ST09D_03",
+  "speaker": "少女 (エレノア)",
+  "box": "event_lower",
+  "jp": "「はい、[k30]ありがとうございます」",
+  "en": ""
+ },
+ {
+  "id": "ST09D_04",
+  "speaker": "ディーノ",
+  "box": "event_upper",
+  "jp": "「どうしてこんなところにいるんだい？」",
+  "en": ""
+ },
+ {
+  "id": "ST09D_05",
+  "speaker": "アーク",
+  "box": "event_upper",
+  "jp": "「そんなことよりフェリオは！？」",
+  "en": ""
+ },
+ {
+  "id": "ST09D_06",
+  "speaker": "少女 (エレノア)",
+  "box": "event_lower",
+  "jp": "「司教さまならこの先にいました」",
+  "en": ""
+ },
+ {
+  "id": "ST09D_07",
+  "speaker": "アーク",
+  "box": "event_upper",
+  "jp": "「そこだ！」",
+  "en": ""
+ }
+]

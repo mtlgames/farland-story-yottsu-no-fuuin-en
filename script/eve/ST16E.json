@@ -1,0 +1,107 @@
+[
+ {
+  "id": "ST16E_01",
+  "speaker": "ゴダール",
+  "box": "event_upper",
+  "jp": "「あヤツの知り合いじゃったのか」",
+  "en": ""
+ },
+ {
+  "id": "ST16E_02",
+  "speaker": "ウィル",
+  "box": "event_upper",
+  "jp": "「消えた・・・」",
+  "en": ""
+ },
+ {
+  "id": "ST16E_03",
+  "speaker": "アーク",
+  "box": "event_upper",
+  "jp": "「[k120]ここにも『フェルサリアの剣』はないのか」",
+  "en": ""
+ },
+ {
+  "id": "ST16E_04",
+  "speaker": "フェリオ",
+  "box": "event_upper",
+  "jp": "「とにかく北に向かうしかないでしょう」",
+  "en": ""
+ },
+ {
+  "id": "ST16E_05",
+  "speaker": "アーク",
+  "box": "event_upper",
+  "jp": "「そうだな」",
+  "en": ""
+ },
+ {
+  "id": "ST16E_06",
+  "speaker": "エレノア",
+  "box": "event_upper",
+  "jp": "「お兄さま、うしろ！」",
+  "en": ""
+ },
+ {
+  "id": "ST16E_07",
+  "speaker": "カイゼル",
+  "box": "event_lower",
+  "jp": "「死ね！！」",
+  "en": ""
+ },
+ {
+  "id": "ST16E_08",
+  "speaker": "アーク",
+  "box": "event_upper",
+  "jp": "「なっ！！」",
+  "en": ""
+ },
+ {
+  "id": "ST16E_09",
+  "speaker": "ランティア",
+  "box": "event_lower",
+  "jp": "「殿下！伏せて！」",
+  "en": ""
+ },
+ {
+  "id": "ST16E_10",
+  "speaker": "ランティア",
+  "box": "event_lower",
+  "jp": "「ふぅ・・・」",
+  "en": ""
+ },
+ {
+  "id": "ST16E_11",
+  "speaker": "アーク",
+  "box": "event_upper",
+  "jp": "「ありがとう。[k40]助かりましたよ」",
+  "en": ""
+ },
+ {
+  "id": "ST16E_12",
+  "speaker": "ドカティ",
+  "box": "event_upper",
+  "jp": "「まったく、[k30]すっかり油断していたわい」",
+  "en": ""
+ },
+ {
+  "id": "ST16E_13",
+  "speaker": "ランティア",
+  "box": "event_lower",
+  "jp": "「まだまだ修行が足りないようですね」",
+  "en": ""
+ },
+ {
+  "id": "ST16E_14",
+  "speaker": "アーク",
+  "box": "event_upper",
+  "jp": "「耳が痛いです」",
+  "en": ""
+ },
+ {
+  "id": "ST16E_15",
+  "speaker": "ランティア",
+  "box": "event_lower",
+  "jp": "「わたしもついて行きますよ。[k60][c]フェルサリア・パレスは他の騎士に任せて来ましたから」",
+  "en": ""
+ }
+]

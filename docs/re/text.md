@@ -1,12 +1,17 @@
 # Text
 
-## Encoding (verified: 1305 of 1305 event lines and 682 EXE strings decode to sensible Japanese)
+All of it is in `script/` as JSON: `tools/script.py` extracts and re-inserts it (its head explains the files and
+fields), `tools/textcodec.py` turns bytes into script text and back. (test: `test_script`)
+
+## Encoding (verified: every string survives decode and encode, test)
 Shift-JIS (cp932), NUL-terminated. Mixed freely with ASCII `21-7E` and one-byte half-width kana `A1-DF`.
-Lead bytes: `81-9F`, `E0-EB`.
+Lead bytes: `81-9F`, `E0-EB`. `F0-FF`, `80`, `A0` and `01-1F` are single bytes without a glyph (cp932 would pair
+`F0-FC`): they move the cursor and draw nothing. Two class names start with a `02`.
 
 ## Control codes (verified by reading the printer `80028704`, jump table `8001F8A4`)
 A slash starts a code and a slash ends it, except after `/c`. `//` prints one slash. Any other letter after `/` is
-skipped, so a stray slash eats text: English "and/or" must be written `and//or`.
+skipped, so a stray slash eats text. In `script/` the codes are written `[c]`, `[k30]`, `[l12,3]`, and a plain `/` is a
+slash on screen: the codec doubles it.
 
 | Code | Effect | Uses in EVE text |
 |---|---|---|
@@ -26,33 +31,61 @@ A line that doesn't fit wraps by itself; a full box waits 60 frames, clears and 
 ## Where the text is
 | Where | Strings | Characters | Reached through |
 |---|---|---|---|
-| `EVE/*.EVE` type 3 chunks | 1305 | 26,298 (793 different) | position in the container; no pointers |
-| EXE read-only data `8001FC9C-80023922` | 463 | 5,666 | 100% found: `lui`/`addiu` pairs and `u32` pointer tables (test) |
-| EXE data `80094A14-80099CC0` (names, items, some shop and option lines) | 189 | ~900 | the same, all found |
-| EXE data `80099CC8-80099E20` | 30 | ~120 | nothing: a second copy of the names (**guess:** unused) |
-| Battle overlays `BIN/L_*`, `R_*` | 108 (38 different) | 1,130 | absolute pointers in the overlay, or the overlay's own code |
+| `EVE/*.EVE` type 3 chunks, 133 of the 177 files | 1305 | 26,267 | position in the container; no pointers |
+| EXE read-only data `8001FC94-80023924` | 498 | 4,559 | `lui`/`addiu` pairs and `u32` pointer tables: every string has one (test) |
+| EXE data, six ranges in `80094994-800990F0` (names, items, item and weapon menus, settings) | 201 | 1,102 | the same (test) |
+| EXE data `80099CC8-80099E20` | 32 | ~120 | nothing (test): an unused second copy of the names, not extracted |
+| Battle overlays `BIN/L_*`, `R_*`, 23 fighters each | 122 (42 different) | 362 | absolute pointers in the overlay, or the overlay's own code (test) |
 | Graphics | - | - | [graphics.md](graphics.md) |
 
-`tools/exe_strings.py list` prints address, length, every reference and text. In rough order: item-use messages,
-stage titles padded to 20 cells, shop, chests, memory card messages, stage titles again without padding, status
-labels in half-width kana with position codes, level-up and battle messages, developer battle-test menu
-(`80021BF0`..), then class names, terrain, item descriptions (from `80022434`), who-can-use classes (`80023850`..).
+Counts are per string and include blanks and glue such as `(000//000)`; characters leave out codes and spaces.
+**Nothing else on the disc holds text** (test): no kana in any other file or compressed block (movies and music
+aside), none in the EXE outside these ranges, and no character built from numbers in code. Which range holds what:
+`GROUPS` in `tools/script.py`.
+
+31 strings belong to a developer battle-test menu (`80021B78-80022000`). It is **unreachable** (verified from the code):
+it opens only when byte `80098149` is set; that byte is 0 in the EXE and read three times, never written. They carry
+`status: debug` and need no English.
+
+**Speakers.** Each event line follows a portrait chunk. `script/faces.json` names all 140 portraits (from what the
+characters call each other). It is who is *shown*: エレノア first appears disguised as a girl, ディヴァ as the black knight.
 
 **Pointer formats**
-- `u32` absolute addresses in tables (366 of the 610 strings, ASCII ones included, in the read-only data).
-- `lui`/`addiu` pairs in code (the other 244), sometimes several copies: `tools/exe_strings.py` lists each.
+- `u32` absolute addresses in tables (550 references) and `lui`/`addiu` pairs in code (206), sometimes several per
+  string: field `refs`. Three strings are reached only through the address of their number, minus a constant (`+n`).
+- A register keeps its `lui` value until something else is loaded into it. The phase-1 list ignored that and had 60
+  false references, 4 of them to `8002000C`: patching those would have broken code.
 - The event player opens an EVE by id and walks chunks, so lines may grow freely (below 256 bytes, see next).
 
 **Fixed sizes to respect**
 - Event line buffer: 256 bytes incl. NUL (context + 5A). The longest original is 217. English lines above 255 bytes
   need a larger buffer or a split.
-- Some messages are built into fixed buffers with digits poked in place (the strings with `00` or `000`, for
-  example `の知力が00増えた`, `ｺﾞｰﾙﾄﾞ` prices `0000`). The code writes at a byte offset inside the string: find and
-  patch that offset whenever such a string changes. Offsets **not yet listed**; do it in phase 4.
+- **Numbers written into strings.** `80040220(where, value, digits)` writes digits (negative count: blanks instead of
+  leading zeros). 30 of its 68 calls write at a fixed byte offset inside 15 strings: field `numbers`, call addresses in
+  `NUMBERS` in `tools/script.py` (test: all 68 calls accounted for). If the number moves in the English, patch the
+  offset at those calls. Two list codes (`/l1,0/`) and the card title are poked by their own code. The other 38 calls
+  append the number after a string.
+- **Copies of a fixed length.** `800401C4(to, from, n)` always writes n bytes: longer text is cut (a two-byte character
+  in half), shorter text is padded with spaces. Field `copy` holds the smallest n:
+
+  | Text | n | Where |
+  |---|---|---|
+  | item names | 16 | item list, shop, chest; 20 in the "can't carry" message |
+  | person names | 10 | trade, class change; 12, 14 or 20 elsewhere |
+  | class names | 10 | class change |
+  | item descriptions, effects | 60 each | item and weapon info |
+  | item type | 7 | item list, whose rows are 28 bytes: `F9`, name 16, count 4, type 7 |
+  | stage titles (padded copy) | 20 | stage card |
+  | an item-use message with the name in front | 60 | buffer `800B3AF8`; HP goes to byte 30 or further |
+  | classes that can use an item, joined with `･` | 30 | weapon info, then が使えます up to 60 |
+  | the settings rows, `アーク達の行動`, chest messages | 6-32 | see `COPY` in `tools/script.py` |
+
+- The unbounded pair is `8005AD38(to, from)`, which appends and returns the end, and `8005AD70`. Status screen,
+  save slots and unit list use it. Their buffers' sizes are **not measured** yet: phase 5.
 - Messages put a name first and the particle phrase after it (`は眠ってしまった`), as separate strings. English word
   order still works for most ("X fell asleep"); the "使った" forms need a look.
-- The status screen's class list is joined by code at `80049590` with limits of 30 and 60 bytes.
-- L and R overlays hold the same strings: change both.
+- L and R overlays hold the same strings, and some fighters share attacks: `script/battle.json` has each text once with
+  all its `slots`.
 
 ## Memory card
 The save's title (`80020A94`, `80020AD8`: "ＦＡＲＬＡＮＤ　ＳＴＯＲＹ　ＤＡＴＡ１　ＳＴＡＧＥ００　ＬＶ００") is full-width English already and is

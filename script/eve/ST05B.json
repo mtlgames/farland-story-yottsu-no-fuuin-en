@@ -1,0 +1,93 @@
+[
+ {
+  "id": "ST05B_01",
+  "speaker": "アーク",
+  "box": "event_lower",
+  "jp": "「なんだ、[k20]この壁は・・・」",
+  "en": ""
+ },
+ {
+  "id": "ST05B_02",
+  "speaker": "ランティア",
+  "box": "event_lower",
+  "jp": "「なんだ、この壁は・・・」",
+  "en": ""
+ },
+ {
+  "id": "ST05B_03",
+  "speaker": "ゴダール",
+  "box": "event_lower",
+  "jp": "「なんだ、この壁は・・・」",
+  "en": ""
+ },
+ {
+  "id": "ST05B_04",
+  "speaker": "ドカティ",
+  "box": "event_lower",
+  "jp": "「なんだ、この壁は・・・」",
+  "en": ""
+ },
+ {
+  "id": "ST05B_05",
+  "speaker": "ディーノ",
+  "box": "event_lower",
+  "jp": "「なんだ、この壁は・・・」",
+  "en": ""
+ },
+ {
+  "id": "ST05B_06",
+  "speaker": "アリシア",
+  "box": "event_lower",
+  "jp": "「なぁに？この壁は・・・」",
+  "en": ""
+ },
+ {
+  "id": "ST05B_07",
+  "speaker": "リーサ",
+  "box": "event_lower",
+  "jp": "「なぁに？この壁は・・・」",
+  "en": ""
+ },
+ {
+  "id": "ST05B_08",
+  "speaker": "ルシーダ",
+  "box": "event_lower",
+  "jp": "「なぁに？この壁は・・・」",
+  "en": ""
+ },
+ {
+  "id": "ST05B_09",
+  "speaker": "ゴダール",
+  "box": "event_lower",
+  "jp": "[w6]「叩き割れないものですかな？」",
+  "en": ""
+ },
+ {
+  "id": "ST05B_10",
+  "speaker": "ディーノ",
+  "box": "event_lower",
+  "jp": "「魔法による絶対防御をかけてあるみたいだ。[k90][c]殴ったりしても壊すのは無理だな」",
+  "en": ""
+ },
+ {
+  "id": "ST05B_11",
+  "speaker": "ゴダール",
+  "box": "event_lower",
+  "jp": "「じゃ、魔法でなら壊せますか？」",
+  "en": ""
+ },
+ {
+  "id": "ST05B_12",
+  "speaker": "ディーノ",
+  "box": "event_lower",
+  "jp": "「悪いけど、[k60]今のオレのレベルじゃ無理だ」",
+  "en": ""
+ },
+ {
+  "id": "ST05B_13",
+  "speaker": "アーク",
+  "box": "event_lower",
+  "jp": "「しょうがない。[k40]他の道を探そう」",
+  "en": ""
+ }
+]

@@ -1,0 +1,128 @@
+[
+ {
+  "id": "ST18B_01",
+  "speaker": "ライア",
+  "box": "event_upper",
+  "jp": "「あの、すいません・・・」",
+  "en": ""
+ },
+ {
+  "id": "ST18B_02",
+  "speaker": "ウィル",
+  "box": "event_lower",
+  "jp": "「え？」",
+  "en": ""
+ },
+ {
+  "id": "ST18B_03",
+  "speaker": "ゴダール",
+  "box": "event_lower",
+  "jp": "「ほぉ、[k90]こりゃすごい美人ですなぁ」",
+  "en": ""
+ },
+ {
+  "id": "ST18B_04",
+  "speaker": "パミラ",
+  "box": "event_lower",
+  "jp": "「どうなさったんですの？」",
+  "en": ""
+ },
+ {
+  "id": "ST18B_05",
+  "speaker": "ライア",
+  "box": "event_upper",
+  "jp": "「数日前に、[k50]わたしの許嫁のウォルターがこの街に来たはずなんですが、",
+  "en": ""
+ },
+ {
+  "id": "ST18B_06",
+  "speaker": "ライア",
+  "box": "event_upper",
+  "jp": "誰もいないものですから」",
+  "en": ""
+ },
+ {
+  "id": "ST18B_07",
+  "speaker": "ディーノ",
+  "box": "event_lower",
+  "jp": "「誰もいない？」",
+  "en": ""
+ },
+ {
+  "id": "ST18B_08",
+  "speaker": "ライア",
+  "box": "event_upper",
+  "jp": "「そうなんです。街に誰もいないんです」",
+  "en": ""
+ },
+ {
+  "id": "ST18B_09",
+  "speaker": "アーク",
+  "box": "event_lower",
+  "jp": "「ボクたちも、今来たばかりなもので」",
+  "en": ""
+ },
+ {
+  "id": "ST18B_10",
+  "speaker": "ライア",
+  "box": "event_upper",
+  "jp": "「そうですか・・・。[k60]ここに来たことは確かなんですが・・・」",
+  "en": ""
+ },
+ {
+  "id": "ST18B_11",
+  "speaker": "アリーナ",
+  "box": "event_upper",
+  "jp": "「え、[k40]うそっ！」",
+  "en": ""
+ },
+ {
+  "id": "ST18B_12",
+  "speaker": "アリシア",
+  "box": "event_upper",
+  "jp": "「ゴースト！[k50]隠れていたのね！」",
+  "en": ""
+ },
+ {
+  "id": "ST18B_13",
+  "speaker": "アーク",
+  "box": "event_upper",
+  "jp": "「ライアさん。[k70]これはボクたちと一緒に来た方がいいですね」",
+  "en": ""
+ },
+ {
+  "id": "ST18B_14",
+  "speaker": "ライア",
+  "box": "event_upper",
+  "jp": "「え？ですが・・・」",
+  "en": ""
+ },
+ {
+  "id": "ST18B_15",
+  "speaker": "ゴダール",
+  "box": "event_upper",
+  "jp": "「ここにいるのは確実なんじゃろ？[k50]ならば見つかるまで一緒に行けばいい」",
+  "en": ""
+ },
+ {
+  "id": "ST18B_16",
+  "speaker": "ライア",
+  "box": "event_upper",
+  "jp": "「いいんですか？」",
+  "en": ""
+ },
+ {
+  "id": "ST18B_17",
+  "speaker": "フェリオ",
+  "box": "event_upper",
+  "jp": "「もちろん」",
+  "en": ""
+ },
+ {
+  "id": "ST18B_18",
+  "speaker": "ライア",
+  "box": "event_upper",
+  "jp": "「それじゃ、[k40]お願いします。[k50][c]わたしの魔法では、お役に立てないかもしれませんが」",
+  "en": ""
+ }
+]

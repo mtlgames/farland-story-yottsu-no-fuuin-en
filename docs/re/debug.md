@@ -81,7 +81,8 @@ agility difference, 5-30 %.
 Classes 3, 5, 10, 19, 32, 33, 44 and 45 belong to no unit in `UNI_STAR.UNT`; their `bat` scenes borrow another unit's name,
 and class 33's picture is garbage in the original too.
 
-A developer battle-test menu (strings `80021B78-80022000`, code `80052FA8`) has no known way in: guess, unreachable.
+A developer battle-test menu (strings `80021B78-80022000`, code `80052FA8`) can't be reached: it needs byte `80098149`,
+which is 0 and never written (text.md).
 
 ## Saves
 Card files `BISLPS-00797-1` and `-2`, one 8 KB block each, written by `800444BC`, read by `8004487C`. **No checksum**
