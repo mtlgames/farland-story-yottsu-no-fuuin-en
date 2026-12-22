@@ -1,0 +1,10 @@
+# Cold boot -> title menu -> 最初から (New Game). The menu opens on 続きから (Continue), so move up first. The first
+# event starts at ~f1600; without tools/debug/event.lua that is the prologue movie.
+1200 -
+6 start
+194 -
+6 start
+120 -
+6 up
+60 -
+6 circle

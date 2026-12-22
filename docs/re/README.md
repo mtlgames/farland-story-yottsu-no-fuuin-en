@@ -1,15 +1,22 @@
 # Reverse-engineering notes
 
-One file per subsystem (text engine, pointers, compression, font, graphics). Mark every finding with how far it is
-proven, so a later session doesn't build on a guess:
+One file per subsystem. Every finding says how far it is proven, so a later session doesn't build on a guess:
 
 - **verified** - and how: a decoded known string, a corrupt-and-boot test, a breakpoint hit on the drawing path, a
   passing roundtrip test. Name the test or savestate.
-- **guess** - and why it seems likely (byte pattern, another game, an earlier patch's notes). Promote it to verified
-  before code depends on it.
+- **guess** - and why it seems likely. Promote it to verified before code depends on it.
 
-Addresses are for the dump in `rom.sha1` unless a note says otherwise.
+Addresses are RAM addresses for the dump in `rom.sha1`. The EXE (`SLPS_007.97`) loads at `80010000`, so
+file offset = address - `8000F800`. `tests/test_recon.py` proves the facts marked (test).
 
 | File | Covers | State |
 |---|---|---|
-| <text.md> | <encoding, control codes, pointer tables> | <verified / partly guessed> |
+| [files.md](files.md) | Disc, the EXE's file table, containers, LZSS, image and map formats, memory map, free space | verified; free space partly guessed |
+| [text.md](text.md) | Encoding, control codes, where every string lives and what points at it, printer, fonts, boxes | verified; a few screens' boxes unmeasured |
+| [scripts.md](scripts.md) | Scenario bytecode: which event shows which scene, how to start any event | decoding verified; some opcodes unnamed |
+| [graphics.md](graphics.md) | Survey of all Japanese drawn as graphics, incl. movies and the staff roll | complete for every image on the disc |
+| [names.md](names.md) | Cast, name sources, earlier versions and patches | sources listed; spellings are proposals |
+
+Tools: `tools/disc.py` (extract, file table), `tools/exeasm.py` (disassembly, xrefs), `tools/exe_strings.py`,
+`tools/formats.py` (containers, LZSS, images; `sweep DIR` renders everything), `tools/scripts_dis.py`,
+`tools/credits_pages.py`, `tools/debug/event.lua` (start any event), `tools/debug/canary.lua` (is this RAM free?).
