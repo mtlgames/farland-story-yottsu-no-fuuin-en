@@ -58,7 +58,8 @@ If you enjoy this translation, you can support my work on Ko-fi:
 ## Licence
 
 Tools and English translation: MIT. The original Japanese text in `script/` is TGL's and is included only so
-the translation can be checked against it. Farland Story is (c) TGL; this project is not affiliated with them.
+the translation can be checked against it. Farland Story: Yottsu no Fuuin is
+(c) 1997 NEC Home Electronics and TGL; this project is not affiliated with them.
 Do not share patched ROMs.
 
 The translation was made with extensive AI assistance (Claude by Anthropic). Corrections are very welcome.
