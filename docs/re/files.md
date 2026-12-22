@@ -26,6 +26,13 @@ and the unused `EF/YUKIN.SPT` and `SP/MEDUS2.DAT`. `800691FC` would rebuild the 
 Loader: `800690F0(id, buf)` load, `80069150(id)` size, `80069194` busy, `800685E4(n, lba)` open a stream.
 Whether some caller loads a file into a fixed-size buffer is **not checked** for every type; EVE files are streamed.
 
+## Rebuilding the disc (test: `test_build`, `test_build_moved`)
+`tools/build.py` packs `work/disc/tree` with mkpsxiso; without edits the image equals tracks 1-5 joined. `english()`
+there returns the changed files. A file that still fits its sectors stays at its LBA; a larger one moves behind the last
+movie, its old sectors are zeroed (valid sectors, not blank ones) and its table rows are rewritten. Nothing else
+moves. The disc has about 80,000 free sectors (160 MB) up to 74 minutes.
+`build.py --moved` grows and moves every file in the table except STR and XA; the warp scenes run on it.
+
 ## Containers and compression (verified: all files decode, images rendered and looked at)
 - **EVE** (test: 177 files rebuild byte-identical): `u32 count`, then `{u16 type, u16 sub, u32 size, data, pad to 4}`.
 
@@ -38,18 +45,18 @@ Whether some caller loads a file into a fixed-size buffer is **not checked** for
 
   A line is portrait, text, voice. The 45 `STxxSyy.EVE` files are audio only, except one that holds one line.
 - **LZSS** (`8005A61C(dst, src)`): `u24 size, u8 0 or 1`, then flag bytes LSB first: 1 = literal, 0 = `u16` with a
-  10-bit ring position and 4-bit length - 3. 1 KB ring, zero-filled, starts at 3EE.
+  10-bit ring position and 4-bit length - 3. 1 KB ring, zero-filled, starts at 3EE. This is Okumura's `LZSS.C` with
+  N = 1024: `tools/lzss.py` repacks all 3827 blocks on the disc byte-identical (test: `test_lzss`). The `u8` is 1 in
+  every one of them.
 - **SP3** (`8005B4D4`): `u32 sprite table, u32 image offset`; there `s16` number of 16-colour CLUTs, `u16` number of
   256-colour CLUTs, the CLUTs, `u16 count`, images `{u16 tpage, u8 x, y, w (words), h (0 = 256), LZSS}`.
 - **IMG** and EVE portraits: `u32, u16 w (words), u16 h`, 256-colour CLUT, LZSS at +208, 8bpp.
 - **SPT / DAT**: `u8 h`, LZSS of h * 248 bytes, 4bpp.
-- **MAP.DAT**: 32 `u32` offsets, each an LZSS block of 804 bytes: `u16 w, h`, 32x32 `u16` cell numbers.
+- **MAP.DAT**: 32 `u32` offsets (the last is the end of the file), each an LZSS block of 804 bytes: `u16 w, h`, 32x32 `u16` cell numbers.
 - **CEL**: 4-byte header, then 4 `u16` tiles per 16x16 cell. Tile t is at x = t // 32 * 8, y = t % 32 * 8 in the IMG
   (column by column). Tileset of each map: table `80097FE4`.
 - **BIN**: battle overlays, raw MIPS code with strings and tables in front (`text.md`).
 - **STR**: 256x240, 15 fps, with XA voice. ffmpeg decodes them.
-
-LZSS needs a compressor before any image can go back in; none written yet (phase 3 or 7).
 
 ## Memory map
 | Range | Use | State |

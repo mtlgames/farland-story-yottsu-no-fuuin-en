@@ -18,9 +18,14 @@ def track1():
     return next((ROOT / "rom").glob("*Track 1).bin"), None)
 
 
-def iso_files():
-    """{path: (LBA, size)} from the directory records."""
-    with open(track1(), "rb") as f:
+def stored_size(name):
+    """Bytes of a file as extracted and as the EXE's table counts them (STR and XA: 2336 per sector)."""
+    return (TREE / name).stat().st_size
+
+
+def iso_files(image=None):
+    """{path: (LBA, size)} from the directory records of the original, or of a built image."""
+    with open(image or track1(), "rb") as f:
         def sector(lba):
             f.seek(lba * SECTOR + DATA_AT)
             return f.read(2048)

@@ -20,4 +20,6 @@ One line each: the skill reference file it belongs in, then the fact. A retro gr
 - `emulator-qa.md` §Debug tool: a Lua `while` loop over game tables on frame 1 reads zeros and never ends; the run looks like an emulator that failed to start (empty log, no shots).
 - `emulator-qa.md` §PCSX-Redux: `memcard1.mcd` is written well after the game says the save is done; 400 more frames gave an all-zero card, 1500 a good one.
 - `emulator-qa.md`: with several projects on one machine, stop emulators only by the PID your own `emu.py` run printed; a process list doesn't show reliably whose they are.
+- `platform-ps1.md` §Disc rebuild: a grown file can go behind the last file of the data track (repeat its `<dir name>` with the `<file>` in it, in front of the closing empty sectors) with a `<dummy type="0">` at its old place; every other LBA stays, so the patch is small and savestates stay valid. mkpsxiso merges the repeated `<dir>`.
+- `platform-ps1.md` §Archives: an LZSS with a zero-filled ring starting at N - 18 is Okumura's `LZSS.C`; port it with its binary tree and blocks repack byte-identical (3827 of 3827 here, N = 1024). A longest-match search alone can pick another of several equal matches.
 - `emulator-qa.md` §Debug tool: quick warp before any debug tool exists: from a Lua frame hook, overwrite the New Game event's script pointer with another event's.

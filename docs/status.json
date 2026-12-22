@@ -23,8 +23,8 @@
     {
       "phase": 3,
       "name": "Identity build",
-      "check": "<identity test command>",
-      "passes": false
+      "check": "python -X utf8 tools/check.py test_build test_build_moved test_lzss",
+      "passes": true
     },
     {
       "phase": 4,

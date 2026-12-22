@@ -114,6 +114,29 @@ def spt_images(b):
     return out
 
 
+def lz_blocks(name, b):
+    """[(bytes, offset)] of every LZ block in a file of the disc, chosen by its extension (EVE: inside the chunk)."""
+    ext = name.rsplit(".")[-1]
+    if ext == "EVE":
+        return [(d, 0x208) for t, _, d, _ in eve_parse(b) if t == 1]
+    if ext == "IMG":
+        return [(b, 0x208)]
+    if name.endswith("MAP.DAT"):
+        return [(b, o) for o in struct.unpack_from("<32I", b) if o < len(b)]
+    if ext in ("SPT", "DAT", "PAC"):
+        return [(b, o + 1) for o, _, _, _ in spt_images(b)]
+    if ext != "SP3":
+        return []
+    o, out = struct.unpack_from("<I", b, 4)[0], []
+    n4, n8 = struct.unpack_from("<HH", b, o)
+    o += 4 + n4 * 32 + n8 * 512
+    n, o = struct.unpack_from("<H", b, o)[0], o + 2
+    for _ in range(n):
+        out.append((b, o + 6))
+        o = lz_dec(b, o + 6)[1]
+    return out
+
+
 def picture(w, h, bpp, pal, d):
     from PIL import Image
     if bpp == 4:

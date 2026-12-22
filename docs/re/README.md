@@ -18,7 +18,8 @@ file offset = address - `8000F800`. `tests/test_recon.py` proves the facts marke
 | [graphics.md](graphics.md) | Survey of all Japanese drawn as graphics, incl. movies and the staff roll | complete for every image on the disc |
 | [names.md](names.md) | Cast, name sources, earlier versions and patches | sources listed; spellings are proposals |
 
-Tools: `tools/disc.py` (extract, file table), `tools/exeasm.py` (disassembly, xrefs), `tools/exe_strings.py`,
+Tools: `tools/disc.py` (extract, file table), `tools/build.py` (pack, move files), `tools/lzss.py` (compressor),
+`tools/exeasm.py` (disassembly, xrefs), `tools/exe_strings.py`,
 `tools/formats.py` (containers, LZSS, images; `sweep DIR` renders everything), `tools/scripts_dis.py`,
 `tools/credits_pages.py`, `tools/decomp.py` (a function as pseudo-C), `tools/scenes.py` and `tools/debug/warp.lua`
 (any scene), `tools/debug/save.py` (memory cards), `tools/debug/canary.lua` (is this RAM free?).

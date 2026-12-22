@@ -3,9 +3,9 @@
 Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.json; other agents: `~/.claude/plugins/marketplaces/retro-translation/skills/translate-retro-game/SKILL.md`; the skill directory is what `python tools/skill.py` prints). Read it before ROM, text or QA work. One-time after cloning: `git config core.hooksPath tools/hooks`.
 
 ## Commands (run from repo root)
-- Build:    `python -X utf8 tools/build.py`        -> build/farland_en.bin + .cue (checks the dump against `rom.sha1` first; written in phase 3)
-- Check:    `python -X utf8 tools/check.py`  (every `tests/test_*.py` + text lint, run side by side; the pre-commit hook runs this)
-- Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/farland_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke` (ends on the title menu; until there is a build, run it on `rom/Farland Story - Yottsu no Fuuin (Japan).cue`)
+- Build:    `python -X utf8 tools/build.py`        -> build/farland_en.bin + .cue (checks the dump against `rom.sha1` first; `--identity` packs without edits and compares)
+- Check:    `python -X utf8 tools/check.py`  (every `tests/test_*.py` + text lint, run side by side; the pre-commit hook runs this; add test names to run only those)
+- Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/farland_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke` (ends on the title menu)
 - Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/farland_en.cue --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='name'" --frames 4000 --sheet` (scenes: `tools/debug/scenes.tsv`; string viewer, save editor and how it works: `docs/re/debug.md`; never ask the user to play to a scene)
 - Scenes:   `python -X utf8 tools/scenes.py` (proves every warp and edited save; states and shots in `work/states/`; about 15 min when `warp.lua` changed, else under a minute; `--only REGEX` for a few)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (xdelta patch against track 1 + verify; written in phase 9; never publish without the user)
