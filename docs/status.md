@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release is next. `build/farland_en.bin` holds everything and has passed QA in the emulator. The text is final (`docs/polish.md` is ticked).
+- **Phase:** 9. Release: passed. `release/Farland_Story_Yottsu_no_Fuuin_EN_v1.0.zip` is built and verified (not in git; `tools/release.py --version 1.0 --force` makes it again). Not published: that is the owner's step.
 - **Done:**
   - Phase 0 (2026-12-22): repo wired, tools fetched, original disc boots to the title menu, guard hook active.
   - Phase 1 (2026-12-22): recon written up in `docs/re/` (start at its README). `tests/test_recon.py` proves the facts marked (test) on the original disc; it extracts the disc to `work/disc/tree` when that is missing.
@@ -15,12 +15,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - The graphics text is redrawn by `tools/gfx.py` when the disc is built (`docs/re/graphics.md`).
   - Phase 7 (2026-12-23): spoken-only lines stand in the dialogue box with portrait or name (`tools/spoken.py`), subtitles and the English title card are drawn over the movies at run time (`tools/subtitles.py`), and a line stays until there was time to read it (`docs/re/engine.md`, last three sections; D19-D22). All 177 dialogue events play to their end untouched (`tools/runs.py OUT --events`), 3.3% longer than on the original. `tools/inserted.py` is the phase's check; its `tools/limits.py` compares every sector of the disc and every changed word of the EXE with the original.
   - Phase 8 (2026-12-23): `tools/tour.py` plays all 561 scenes with text (459 on the original) and lays every page of text beside the original's; an independent reviewer passed all sheets (`docs/visual-qa-brief.md` says what isn't a defect). Every string was shown or has a reason in `docs/text_unshown.tsv`. Found and fixed on the way: a second name lost in the list of trade partners, a line break lost at two-digit stage numbers, lines wiped before they could be read (D25), portraits of added speakers that stayed (D26), choices and prompts off centre (D24, D27), page breaks against the voice (D23). The tour also compares when each voice starts (769 lines, all with their text as in the original). `tools/qa.py` is the phase's check.
-- **Next:** phase 9, release (skill, `references/pipeline.md` §Release; `assets/release.py` is not copied yet):
-  - A changed text: `tools/review.py story` and `tools/translated.py` first, then `build.py`, `tour.py run`, `sheets`, `cover`, `qa.py --init`, the reviewer on what `qa_gate.py todo` lists, `qa.py`. A dialogue line replays a few scenes, any other text all of them (30-60 minutes).
-  - Agent playtesters (skill, `references/emulator-qa.md` §Agent playtest) on the release candidate. The tour starts each scene by warp: nobody has played stages through in a row yet.
+  - Phase 9 (2026-12-23): `tools/release.py` runs every gate and makes the patch for track 1 and the zip. A bot (`tools/campaign.py`) won all 25 stages in a row on the released disc, New Game to the staff roll. Agent playtesters played every stage on release candidates 1 and 2; each report is settled in `docs/bugs.md`. Changes after candidate 2: the dialogue font's "m" and two lines, reviewed and toured again, not replayed by a tester.
+- **Next:** publishing, when the owner says so (skill, `references/pipeline.md` §Publish). After that, player reports (GitHub issues). For any change:
+  - A changed text: `tools/review.py story` and `tools/translated.py` first, then `build.py`, `tour.py run`, `sheets`, `cover`, `qa.py --init`, the reviewer on what `qa_gate.py todo` lists, `qa.py`, `campaign.py run`, `release.py`. A dialogue line replays a few scenes, any other text all of them (4-20 minutes, by how busy the machine is).
   - `tools/runs.py --events` leaves out events 4, 35 and 62; the tour covers them.
+  - `work/playtest/` holds 36 GB of the testers' savestates (not in git). It can go once nobody needs the evidence for `docs/bugs.md`.
 - **Known hard parts for later phases:**
-  - Dialogue: 113 pixels, 5 lines a page, about 115 letters; lines are voiced and timed.
+  - Dialogue: 112 pixels, 5 lines a page, about 115 letters; lines are voiced and timed.
   - Attack names follow "X casts a spell!" directly: each starts with `\n[_][_]` (the lint checks it).
   - Battle sentences are built from pieces; where one piece serves two sentences, field `en_at` gives a place its own English.
   - The game relies on Japanese text filling its rows in two known places, the quantity list and the refused trade (both fixed). Compare every menu with the original side by side, not the English alone.

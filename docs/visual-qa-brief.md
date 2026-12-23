@@ -34,6 +34,8 @@ These are `ok`:
 - a small picture on the right that shows another moment than the left one, as long as the English one is complete;
 - a page of dialogue that is only punctuation ("?", "...!"): the original has those too;
 - a page that ends in the middle of a sentence and goes on on the next page ("page 1 of 2");
+- `ST09A_04`, "page 1 of 2" without a page 2: the script ends the line by clearing the box, so page 2 has no text, in the original
+  either (`tools/tour.py sheets` fails by itself when a page with text was never shown);
 - the ghostly map behind the half-transparent blue dialogue box, in both versions;
 - lines "(not shown in the original)": the Japanese game speaks them without text, the English one shows them on purpose. A
   name in front ("Knight: ") and no portrait is right there;

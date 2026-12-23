@@ -167,7 +167,7 @@
   "speaker": "店の人",
   "box": "event_lower",
   "jp": "なんでも、あんたらに対して討伐部隊が組織されたらしい",
-  "en": "I hear they've put together a force to hunt you down."
+  "en": "I hear a force has been put together to hunt you down."
  },
  {
   "id": "ST03S01_v03",
@@ -457,7 +457,7 @@
   "speaker": "店の人",
   "box": "event_lower",
   "jp": "ここはセイレーン族の住む街です",
-  "en": "This is the city where the Siren people live."
+  "en": "This is the village where the Siren people live."
  },
  {
   "id": "ST06S03_v01",
@@ -1187,7 +1187,7 @@
   "speaker": "ディヴァ",
   "box": "event_lower",
   "jp": "アーク",
-  "en": "\"Arc.\""
+  "en": "\"Arc."
  },
  {
   "id": "ST20A_v02",
@@ -1197,7 +1197,7 @@
   "speaker": "ディヴァ",
   "box": "event_lower",
   "jp": "起きろ",
-  "en": "\"Wake up.\""
+  "en": "Wake up.\""
  },
  {
   "id": "ST20C_v04",

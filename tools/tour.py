@@ -54,7 +54,10 @@ atk_QUEEN_001c atk_SATAN_001c atk_VALKY_0020 atk_WIZAR_0054 atk_WIZAR_0064
 80023858 8002389c 800238e0 80098584 8009858c 800985e4 8009865c 8009870c 80098774 800987e0 80098854 80098868 800988d0
 80098954 80098968 80098970 8001fcb0 8001fd90 8001fdc8 80021508 80021518 80098114 800990e0
 atk_CTHUL_0000 atk_SATAN_0000 80021b44
-""".split()
+atk_ARIS_0004 atk_BARD_0000 atk_BARD_0020 atk_BKNIG_0004 atk_CTHUL_0034 atk_DEMON_0004 atk_GIRU_0000 atk_GIRU_0014
+atk_HARPY_16a4 atk_MAGIC_001c atk_MAGIC_0030 atk_QUEEN_1ce0 atk_SACCU_0004 atk_SATAN_0038 atk_VALKY_0030 atk_WILL_007c
+atk_WILL_00c0 atk_YUKIO_0000 atk_YUKIO_0014 80021af8 80021b20 80021b2c
+""".split()                          # all attacks and stat lines: which of them a battle shows is chance, and differs by build
 SHOTS = 1                            # raise it when a change of pages.lua makes other pictures
 
 
@@ -107,12 +110,10 @@ def run_key(which, name, job):
     return f"{program_key(which)} {eve} {job}"
 
 
+@cache
 def movie_vars():
-    for ln in (ROOT / "work/build/engine/engine.sym").read_text(encoding="utf-8", errors="replace").splitlines():
-        a, _, name = ln.partition(" ")
-        if name.split(",")[0].lower() == "movie_vars":
-            return f"MOVIE_VARS=0x{a}"
-    sys.exit("no movie_vars in engine.sym: build first")
+    import engine
+    return f"MOVIE_VARS=0x{engine.assemble()[1]['movie_vars']:08X}"
 
 
 @cache

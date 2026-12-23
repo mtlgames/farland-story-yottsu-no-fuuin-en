@@ -27,6 +27,10 @@ as nothing, not as Japanese.
 right and down: BIG for the game's fonts 0 and 1, SMALL (line pitch 13, five lines) for dialogue. Digits are 8 pixels wide
 in BIG, so numbers stay in their columns. Everything else, two-byte characters too, goes the game's own way.
 
+The settings window never ends its second row: "Battle Animation / Off" in Japanese is exactly as wide as the window, so the
+third row starts by itself. English isn't, so `copy_next_row` puts a line break and one blank before the third label. All other
+callers of the game's copy routines were read: none relies on a full row.
+
 New bytes, never typed by hand (the codes in brackets are what `script/` uses):
 
 | Byte | Script | Meaning |
@@ -62,7 +66,7 @@ in the buffer no name is cut, and every buffer keeps its size.
 - The window printer clears the window only when its fifth argument isn't 0. At `8004A9DC` (trade refused) it was 0, and the
   Japanese worked because the prompt before it filled the line, which turned the page. The engine sets it.
 - `[w4]` is a speed for Japanese letters; the build halves it. Dialogue runs at 2 frames per letter (was 4).
-- Dialogue: 113 pixels, 5 lines, 767 bytes. The window can't grow: both portraits can stand beside it in 666 of the 1305
+- Dialogue: 112 pixels (113 fit, but cut the shadow of the last letter), 5 lines, 767 bytes. The window can't grow: both portraits can stand beside it in 666 of the 1305
   lines.
 
 ## Movies: subtitles and the title card

@@ -16,6 +16,7 @@ import re
 import struct
 import subprocess
 import sys
+import tempfile
 from pathlib import Path
 
 sys.path.append(str(Path(__file__).resolve().parent))
@@ -51,8 +52,12 @@ def u32(data, a, base=DELTA):
 
 def assemble():
     """The longer EXE with the engine in it, and its labels."""
-    folder = ROOT / "work/build/engine"
-    folder.mkdir(parents=True, exist_ok=True)
+    # a folder for each call: the tests run side by side, and in a shared one they read each other's half-written files
+    with tempfile.TemporaryDirectory(prefix="engine") as folder:
+        return assemble_in(Path(folder))
+
+
+def assemble_in(folder):
     exe = bytearray(DATA) + bytes(EXE_END - DELTA - len(DATA))
     struct.pack_into("<I", exe, 0x1C, EXE_END - 0x80010000)
     (folder / "exe.bin").write_bytes(exe)

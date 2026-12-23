@@ -55,6 +55,8 @@ What a stage waits for is in its table (`8009594C`, scripts.md): each row holds 
 | 19, 33 | unit n beat Arc (the defeat scenes) |
 | 22 | only once the row before it has come true |
 
+While variable `0EC0` is 1 (stage 1, the duel with Dokati; read by `800321AC`), nobody but Arc is offered Attack.
+
 Setting `800DD8F8` hangs the end of the player's turn: it says "the player is skipping this event".
 
 ## How the warp works

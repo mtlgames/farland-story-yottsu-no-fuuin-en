@@ -26,7 +26,7 @@ wrong; judge by context. They show in the same box as the others.
 has it. Running text: never break lines yourself, the build does it.
 
 ## The box
-113 pixels wide, 5 lines, about 23 letters a line, about 100 letters a page. `[c]` starts a new page.
+112 pixels wide, 5 lines, about 23 letters a line, about 100 letters a page. `[c]` starts a new page.
 - Codes `[k55]` (pause), `[c]`, `[w4]` (letter speed) time the text to the voice. Keep all, in order, each at the same point of
   the thought; no blank after `[c]`, normally one blank after a `[kN]` in mid-text (`Well. [k30]Let's go.`).
 - A page that can't hold its English: split it at a sentence or clause with an extra `[k40][c]`. That is better than losing

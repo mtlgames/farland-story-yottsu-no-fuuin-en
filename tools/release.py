@@ -5,7 +5,7 @@
 Stops at the first failure: docs/polish.md all ticked, READMEs filled in, build, the gates in STEPS (side by side), qa_gate
 on every work/qa/**/manifest.tsv, patch, re-apply to the clean original, patchaudit (no original data in the patch), zip
 (patch + README).
-From the skill's assets/release.py; changed here: gates() and the playtest step.
+From the skill's assets/release.py; changed here: gates(), the playtest step and TOURED.
 """
 import argparse, filecmp, glob, hashlib, os, re, shutil, subprocess, sys, tempfile, zipfile, zlib
 from concurrent.futures import ThreadPoolExecutor
@@ -19,6 +19,7 @@ GAME = "Farland_Story_Yottsu_no_Fuuin_EN"  # release/<GAME>_v1.0.xdelta, release
 # Track 1 alone: build/farland_en.bin holds all five tracks, and a patch against it would carry the music (tools/track1.py)
 ORIGINAL = "rom/Farland Story - Yottsu no Fuuin (Japan) (Track 1).bin"
 BUILT = "build/player/Farland Story - Yottsu no Fuuin (Japan) (Track 1).bin"
+TOURED = "build/farland_en.bin"  # the whole disc, which the tour plays; the step "smoke" cuts BUILT out of it, byte for byte
 ZIP_README = "docs/zip/README.md"  # the README that goes in the zip (filled in, like the repo's); {VERSION}, {BASE},
                               # {PATCHED} in it become the version and the original's and the build's size, CRC32, SHA-1
 XDELTA = "xdelta3"            # for discs, NDS and images over 16 MiB: path from the repo root, or on PATH;
@@ -99,7 +100,7 @@ def tour(scripts):
     for m in mans:
         rec = Path(m + ".build")  # tybo's named a frozen copy of the tour ROM, so the gate passed every later build
         named = rec.exists() and (Path(m).parent / rec.read_text(encoding="utf-8").rstrip("\n").split("\t", 1)[-1]).resolve()
-        ok = {p for _, b in images() for p in ((ROOT / b).resolve(), (ROOT / b).resolve().with_suffix(".cue"))}
+        ok = {p for b in (BUILT, TOURED) for p in ((ROOT / b).resolve(), (ROOT / b).resolve().with_suffix(".cue"))}
         if named and named not in ok:
             return f"{os.path.relpath(rec, ROOT)} names {named.name}, not {BUILT}: re-run qa_gate.py init --build <BUILT>"
         if subprocess.run(PY + [f"{scripts}/qa_gate.py", "check", m, str(Path(m).parent / "verdicts")], cwd=ROOT).returncode:

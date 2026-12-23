@@ -169,11 +169,12 @@ end
 
 local cannot, idle_turns = {}, 0
 local function act() -- one unit does one thing; false when nobody can do any more this turn
+  local duel = var(0xEC0) == 1 -- the game (800321AC) lets only Arc attack; his turn goes to the fight, not to a walk
   for _, g in ipairs(goals()) do
     for i = 0, 15 do
       local char = r8(U(i) + 0xC)
       if live(i) and r8(U(i) + 4) == 0 and not cannot[i .. (g.e and "a" or "w")] and not cannot[g.key]
-          and not (g.char and g.char ~= char) and not (g.no and g.no == char) then
+          and not (g.char and g.char ~= char) and not (g.no and g.no == char) and not (duel and not (g.e and char == 1)) then
         tries[g.key] = (tries[g.key] or 0) + 1
         local ok
         if g.e then

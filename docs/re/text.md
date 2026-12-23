@@ -112,6 +112,6 @@ read by the console's own card screen: keep it Shift-JIS full-width.
 `docs/boxes.tsv` has every box with its pixels, lines and a shot; field `box` in `script/` names the box of a string.
 `tools/boxes_check.py` holds the English to it. `tools/debug/warp.lua` logs the box of every string a run prints.
 
-Dialogue: 113 pixels are about 24 letters, a page about 115. The average line is 20 Japanese characters (about 45 English
+Dialogue: 112 pixels are about 24 letters, a page about 115. The average line is 20 Japanese characters (about 45 English
 letters), so most fit one page, the longest need `[c]` pages. Lines are voiced and timed with `[kN]`: English pages must
 keep each line's total time.
