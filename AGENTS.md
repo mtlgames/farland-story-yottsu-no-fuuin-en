@@ -17,6 +17,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Graphics: `python -X utf8 tools/gfx.py` (redrawn pictures beside the originals in `work/gfx/`; the build makes them itself). Speech: `tools/voices.py` (every voice as .wav, transcripts)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (every gate, then the xdelta patch for track 1 and the zip in `release/`; `--force` to make a version again; never publish without the user)
 - Campaign: `python -X utf8 tools/campaign.py run` (a bot plays New Game to the staff roll and leaves a state per stage for `docs/playtester-brief.md`; `check` is a release gate; needed again after every new build)
+- Human QA: `python -X utf8 "$(python tools/skill.py)/scripts/humanqa.py" serve --orca --rom build/farland_en.cue --strings build/strings.tsv --play-arg=--strings=build/strings.tsv --play-arg=--hook=tools/debug/humantext.lua --play-arg=--text-convert=tools/human_text.py:convert` in the background, and `humanqa.py watch` under Monitor (the user plays and reports with Page Down; skill: `references/human-qa.md`)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 - Setup:    `python -X utf8 tools/doctor_check.py` (phase-0 check)
 
